@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Stimuli-responsive delivery of pathogen-primed vesicles across the lung barrier reduces intracellular mycobacterial infection",
+                "desc": "Limited access of antimicrobial therapeutics to intracellular mycobacteria remains a major challenge in the treatment of pulmonary mycobacterial infections. Here we developed a nano-enabled delivery platform that enhances the pulmonary retention, distribution and controlled release of antibiotic-loaded extracellular vesicles (EVs) derived from mycobacteria-stimulated macrophages. The system exploits infection-associated reactive oxygen species to drive nanoparticle motility, reducing premature uptake by alveolar macrophages and promoting redistribution towards infected lung tissue. Near-infrared irradiation subsequently triggers EV release, increasing bioavailability at sites of infection. The delivered EVs carry both antimicrobial cargo and infection-associated host factors, enabling coordinated antimicrobial and immunomodulatory activity. In mouse models of pulmonary mycobacterial infection, nanoparticle-mediated EV delivery prolonged lung retention, enhanced uptake by interstitial macrophages, reduced mycobacterial burden and lung injury, and provided partial protection against rechallenge. These findings demonstrate that inflammation-responsive nanoparticle propulsion and externally controlled EV release enable the targeted delivery of therapeutic EVs against pulmonary mycobacterial infection. Stimuli-responsive nanoparticles ferry pathogen-primed extracellular vesicles across the lung barrier, enabling delivery to infected immune cells and improved control of intracellular mycobacterial infection.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02332-9/MediaObjects/41565_2026_2332_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41565-026-02332-9?error=cookies_not_supported&code=493a5b35-2836-4283-8bb6-8bb80c35d258",
+                "source": "Nature",
+                "date": "2026-11-30T11:42:07Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Brazilian federal environmental infraction records linked to establishment industry classification 1981 to 2025",
+                "desc": "We present a curated dataset of Brazilian federal environmental infraction notices issued to corporate entities, linked to establishment-level industry classification using Brazil’s National Classification of Economic Activities (CNAE). The release covers 1981–2025, comprises 225,635 corporate infraction records, and is provided as a primary analytical table containing infraction notice attributes, corporate identifiers, primary and secondary CNAE codes (with hierarchical descriptors), and municipality-level georeferencing. We document data extraction, identifier standardization, linkage procedures, and technical validation outputs quantifying match rates and CNAE coverage over time and across states. The dataset supports reuse in studies of environmental enforcement, sectoral profiling, and spatial–temporal patterns of corporate infractions in Brazil. Code, the frozen intermediate inputs, documentation, validation outputs and a dependency manifest are provided, so that the released records can be reproduced exactly; reconstruction from the live public sources is also documented, but yields marginally different totals because those sources are revised over time.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41597-026-08857-x/MediaObjects/41597_2026_8857_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41597-026-08857-x?error=cookies_not_supported&code=8a96cc4c-b232-4130-b64d-48bdae870abd",
+                "source": "Nature",
+                "date": "2026-11-30T11:42:06Z",
+                "priority": "MAJOR_ALERT"
+            },
+            {
+                "title": "Banks extend operating hours following cyberattacks",
+                "desc": "Some commercial banks in Ghana have announced extended operating hours in compliance with the Bank of Ghana's emergency measures following cyberattacks that",
+                "image": "https://www.citinewsroom.com/wp-content/uploads/2026/11/516796842_10163417253599923_3319981588036581879_n-1.jpg",
+                "url": "https://www.citinewsroom.com/2026/11/banks-extend-operating-hours-following-cyberattacks/",
+                "source": "CitiNewsroom.com",
+                "date": "2026-11-30T11:40:20Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Structural plasticity of a dissipative neuromorphic material enables temporal information processing",
+                "desc": "Information is processed in fundamentally different ways by a computer and a brain. Computers rely on transistors that carry out logic operations on data represented in discrete binary form. By contrast, information processing in the brain relies on analogue communication between neurons embedded in a network that is continuously remodelled under non-equilibrium, energy-dissipating conditions. Neuromorphic information processing ideally requires synthetic materials with the functional and structural plasticity of brain tissue. Here we show that dissipative self-assembly of redox-active nanoparticles produces an electroconductive material that leverages energy dissipation for temporal information processing. Application of electrical pulse sequences with a swing voltage of just 100 mV induces periodic cycles of material growth and shrinkage. This structural plasticity drives the formation of nanoparticle concentration profiles that dynamically evolve upon exposure to such sequences. This property enables the system to exhibit characteristics of habituation—a primary type of non-associative learning—and to process information stored in pulse sequences. The study shows that dissipative self-assembly improves temporal information processing by generating more complex concentration profiles, establishing this strategy as an attractive tool for the development of novel neuromorphic devices. Electrically fuelled dissipative self-assembly of redox-active nanoparticles generates a neuromorphic material with structural plasticity, enabling memory, habituation and processing of information stored in pulse sequences.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41565-026-02333-8/MediaObjects/41565_2026_2333_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41565-026-02333-8?error=cookies_not_supported&code=d710ade6-c875-4d3e-9818-9c5f2a3cfaf8",
+                "source": "Nature",
+                "date": "2026-11-30T11:40:11Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Fidelity Bank: Customers’ deposits safe despite cyber threats",
+                "desc": "Fidelity Bank has assured customers that their deposits remain safe despite recent cybersecurity threats, saying it temporarily shut down some digital banking",
+                "image": "https://www.citinewsroom.com/wp-content/uploads/2026/11/Fidelity-Bank-1.jpg",
+                "url": "https://www.citinewsroom.com/2026/11/fidelity-bank-customers-deposits-safe-despite-cyber-threats/",
+                "source": "CitiNewsroom.com",
+                "date": "2026-11-30T11:39:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Nasdaq Stock Market Sell-Off: 3 Companies With Enough Cash to Go Shopping",
+                "desc": "When the market falls, these companies get a chance to put their money to work at better prices.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcb3e3ee7cc459b18d7ca762c9d13f0b1be57d993-2120x1414.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2026/11/30/nasdaq-stock-market-sell-off-3-companies-with-enough-cash-to-go-shopping/",
+                "source": "The Motley Fool",
+                "date": "2026-11-30T11:32:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Van Hollen says he wants to reform ‘anti-democratic’ filibuster as Senate Democrats prepare to elect majority leader - live",
+                "desc": "Progressive senator from Maryland is running for Senate majority leader against Chuck Schumer",
+                "image": "https://i.guim.co.uk/img/media/e90b668e71cdbbfc68890fe897dd62dce5726ee8/844_0_6827_5464/master/6827.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=94f68743cf4a5eea3ab020024d64b5a0",
+                "url": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates?page=with%3Ablock-6b0d78498f088c275530f469",
+                "source": "The Guardian",
+                "date": "2026-11-30T11:30:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "First Thing: Democrats prepare to question Nvidia CEO over China chip affair",
+                "desc": "Jensen Huang is due to appear twice at the Capitol this week, with questions about his relationship with a suspected Chinese spy on the agenda",
+                "image": "https://i.guim.co.uk/img/media/c391870135454dbbbf3565642393a331d1fb82b6/206_426_3114_2491/master/3114.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=53bf6a38ff137dfdb4f14cbeefc454b3",
+                "url": "https://www.theguardian.com/us-news/2026/nov/30/first-thing-democrats-prepare-to-question-nvidia-ceo-over-china-chip-affair",
+                "source": "The Guardian",
+                "date": "2026-11-30T11:29:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ajman Bank, NBE arrange EGP 15.5bln financing for Horizon Egypt",
+                "desc": "The deal lifts Ajman Bank’s total portfolio in Egypt to about $1 billion",
+                "image": "https://media.zawya.com/prod/images/gm_preview/af7808a2d9ee-1397779988.webp",
+                "url": "https://www.zawya.com/en/capital-markets/ajman-bank-nbe-arrange-egp-15.5bln-financing-for-horizon-egypt-2640445",
+                "source": "Zawya",
+                "date": "2026-11-30T11:28:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The best Cyber Monday deals we’ve found so far",
+                "desc": "We’ve pulled together over a hundred great Cyber Monday deals on tech, including headphones, TVs, laptops, and more.",
+                "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
+                "source": "The Verge",
+                "date": "2026-11-30T11:27:20Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Commercial property executive urges Lagos to settle power, phasing and revenue plans before building Epe Airport",
                 "desc": "The argument shows that greenfield airports in hot, humid markets are won or lost on cooling load, phasing discipline and diversified income, which settle long-term operating economics well before any terminal opens.",
                 "image": "https://avi-go.com/images/logo/share_icon.png",
@@ -542,99 +632,99 @@
                 "source": "联合早报",
                 "date": "2026-11-28T09:01:17Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "existing conditions tops 22 billion yuan this year, yet nearly half of respondents are stuck at \"don't know which policy to buy\" — BigGo Finance",
-                "desc": "On November 26, Shuidibao, together with China Financial Media and the Insurance and Economic Development Research Center of the Chinese Academy of…",
-                "image": "https://img.biggo.com/RcnNRszMjL8LY1u4qURydBecmlY8UgHGxlMLDPlvrU8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzZlMmNiYmFlLTM4OGEtNDMxMS04MWZjLTdjYmFhYmExNTAwOF8xNzk1ODMwMDIxX2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/6e2cbbae-388a-4311-81fc-7cbaaba15008",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T01:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "China Evergrande New Energy Vehicle's Hong Kong Listing to Be Cancelled, Formal Delisting on December 14 Caps Nine",
-                "desc": "China Evergrande New Energy Vehicle announced that the Stock Exchange Listing Committee has decided to cancel its listing status after the company…",
-                "image": "https://img.biggo.com/e649H3JF6A5qHEOPbqAk84wXvEi2azHkjlhaSMZFPKs/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL3N0b2NrX2xpYnJhcnlfY292ZXJzLzIwMjYtMTEvNDg4NzYwODEtNjUzYS00ODA0LWJhMDAtMjQwZmIzZTA0Y2NiXzE3OTU4Mjk4ODBfZGVmYXVsdC53ZWJw.jpg",
-                "url": "https://finance.biggo.com/news/48876081-653a-4804-ba00-240fb3e04ccb",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T01:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "After the AI Trade Unwinds, US Stocks Are Trapped in a 'Fragile Equilibrium.' Goldman Sachs Says Credit Markets Hold the Key.",
-                "desc": "Goldman Sachs partner Bobby Molavi said in a new report that US stocks are in a \"rather delicate equilibrium\" after the crowded AI trade receded. The…",
-                "image": "https://img.biggo.com/JvZJCKyqen2j_xmrxvPtGelwguaErfUDSA7sb3SM5EM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2UyODQzM2MxLWYwM2EtNDkxNy05YjY4LTliNDQwMzMzNDZjZV8xNzk1ODMwMDQ0X2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/e28433c1-f03a-4917-9b68-9b44033346ce",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T01:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Two American Airlines planes clip wings while taxiing at Washington airport; FAA to probe",
-                "desc": "Two American Airlines planes clipped each other's wings on Friday while taxiing for departure at Ronald Reagan Washington National Airport in Washington",
-                "image": "https://static.toiimg.com/thumb/msid-136236375,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/world/us/two-american-airlines-planes-clip-wings-while-taxiing-at-washington-airport-faa-to-probe/articleshow/136236334.cms",
-                "source": "The Times of India",
-                "date": "2026-11-28T01:33:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Porsche convertible crashes into rear of garbage truck in 3-vehicle Jalan Besar accident",
-                "desc": "A Porsche Boxster convertible sports car crashed into the rear of a garbage truck after a three-vehicle accident in the evening of Thursday (Nov 26).The accident happened at about 7.55pm along Jalan Besar towards Bencoolen Street.Photographs of the aftermath seen by AsiaOne show the Porsche convertible with its front lodged into the rear of a Cora-operated garbage truck. The convertible...",
-                "image": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Nov2026/Jalan%20Besar%20porsche%20rubbish%20trucl%20acident.png?itok=xiOc0GFn",
-                "url": "https://www.asiaone.com/singapore/porsche-garbage-truck-accident-jalan-besar",
-                "source": "AsiaOne.com",
-                "date": "2026-11-28T01:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Pizza Hut Cofounder Dan Carney Dies At 95",
-                "desc": "Carney and his younger brother, Frank, launched the first Pizza Hut in Wichita, Kansas, back in 1958.",
-                "image": "https://img.huffingtonpost.com/asset/6b0a2a601800006e32d99981.jpeg?cache=SdeynQjhMx&ops=500_281%2Cscalefit_1200_630",
-                "url": "https://www.huffpost.com/entry/pizza-hut-cofounder-dan-carney-dies-at-95_n_6b0a2a2be4b01f494a03ee37",
-                "source": "HuffPost",
-                "date": "2026-11-28T01:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "US Black Friday Shopping Cools Sharply as NRF Forecasts First Post",
-                "desc": "US holiday shopping momentum is cooling as inflation squeezes household budgets and consumers trim gift lists, with some stores seeing more staff than…",
-                "image": "https://img.biggo.com/BiwKz7BS4eG_wh_SiuXG7XPUbrXsccBNv56SDjupOrk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzY2NTdjMjAwLTUyNzItNDBlYS1hNmIyLTQ5ZTIzZWNlNWM3NF8xNzk1ODI5NDI5X2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/6657c200-5272-40ea-a6b2-49e23ece5c74",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T01:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Mabuchi Motor (TSE:6592) Stock Looks Overvalued As Its 121% Five Year Run Continues",
-                "desc": "Mabuchi Motor has quietly turned into a strong long term performer, which naturally raises a question for anyone looking at the stock today. After such a solid run, the issue is whether the current share price is still aligned with the cash flows the business is expected to generate. Over the past 5 years the share price has gained 120.9%, so buyers today need to think hard about how much future cash flow performance is already reflected in that move. The group’s value story rests heavily on...",
-                "image": "https://s.yimg.com/lo/mysterio/api/1f3ae663873c4374378be34eb3fdb8223426a03573e5fa6daf38ac9420005d4a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F7eb46fcdb523360dadb6dfcfeb7a0c54.jpg",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/mabuchi-motor-tse-6592-stock-011334500.html",
-                "source": "Yahoo Finance",
-                "date": "2026-11-28T01:13:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Half Year Earnings Change The Bull Case For Man Wah Holdings (SEHK:1999)?",
-                "desc": "Man Wah Holdings released half-year results for the period ended 30 September 2026, reporting sales of HK$8,155.19 million and net income of HK$184.8 million, alongside an interim dividend of HK$0.025 per share with an ex-dividend date of 1 December 2026. The sharp gap between sales of HK$8,155.19 million and prior year profit of HK$1,145.58 million highlights pressure on Man Wah Holdings' earnings quality and cost structure, even as the board maintained an interim dividend. We will now look...",
-                "image": "https://s.yimg.com/lo/mysterio/api/1f80a20ef161059538c97f108e8d0ce1052cc145a0b5d7f01999d66add50e1b0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F5a6c6d89dc3e85a4519297be92b4af49.jpg",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/half-earnings-change-bull-case-011345824.html",
-                "source": "Yahoo Finance",
-                "date": "2026-11-28T01:13:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "KBC Ancora (ENXTBR:KBCA) Stock Could Be Overvalued After Its 202% Five Year Run",
-                "desc": "KBC Ancora has delivered a striking 5 year run for shareholders, so the immediate question is whether the current share price is still in step with the returns the business earns on its capital. With the stock recently closing at €90.20, the key issue for you is how that track record of value creation lines up with the latest intrinsic value signals from its Excess Returns model. Over the past 5 years KBC Ancora has returned 202.3%, which puts real weight on the question of whether the...",
-                "image": "https://s.yimg.com/lo/mysterio/api/090adb624358a29a9205b7230b1231356b0e97a63afce78420ad793b8fb14a5e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsimply_wall_st__316%2F7f825c94d3b28732b4c0ebb8edb2418e.jpg",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/kbc-ancora-enxtbr-kbca-stock-011336765.html",
-                "source": "Yahoo Finance",
-                "date": "2026-11-28T01:13:00Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Vets urged to do ‘duty’ by easing caregiver burdens",
+                "desc": "The plea to London Vet Show delegates came amid ongoing research on the challenges faced by owners whose pets live with conditions such as epilepsy.",
+                "image": "https://www.vettimes.com/favicon.ico",
+                "url": "https://www.vettimes.com/news/vets/small-animal-vets/vets-urged-to-do-duty-by-easing-caregiver-burdens",
+                "source": "Vet Times",
+                "date": "2026-11-30T11:43:48Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Novitec gives the Ferrari 296 Speciale a gold-plated exhaust",
+                "desc": "If your shiny new Ferrari 296 Speciale sounds a little too restrained, Novitec has a switch for that. Its optional exhaust valves let you turn up the twin-turbo V6 from the driver’s seat, and the lightweight Inconel exhaust can even be finished in ‘999’ fine gold.\nExposed-carbon trim and forged Vossen wheels, up to 22 inches at the rear, sharpen the look. Sports springs drop the car by around 30mm, while an optional lift raises the nose by 40mm at the touch of a button.\nThat should make the speed bumps on the way out of the car park a little less dramatic than the soundtrack.",
+                "image": "https://www.completecar.ie/img/news-in-brief/collections/nib-352954088743-10574bef47d17ebbc50a4ef196d32458/10-NOVITEC-F96Spec-Pic10.jpg",
+                "url": "https://www.completecar.ie/news-in-brief/298/novitec-gives-the-ferrari-296-speciale-a-gold-plated-exhaust",
+                "source": "CompleteCar.ie",
+                "date": "2026-11-30T11:42:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "UKG adds AI agents for payroll checks and HR requests",
+                "desc": "UKG's November quarterly release adds five AI agents to UKG Pro Pay that process payroll, audit results, flag anomalies and explain pay variances. People…",
+                "image": "https://uctoday.com/brand/in-brief-og.png",
+                "url": "https://uctoday.com/in-brief/ukg-adds-ai-agents-for-payroll-checks-and-hr-requests",
+                "source": "UC Today",
+                "date": "2026-11-30T11:40:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "GTA 6 update fixes crashes, Xbox issues, and major bugs",
+                "desc": "Rockstar's GTA 6 Title Update 930.087.001 (01.003.000) is out on PS5 and Xbox Series X|S, fixing crashes, story blockers, Xbox resume frame rates, and visual bugs.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Grand-Theft-Auto-6.jpg",
+                "url": "https://www.notebookcheck.net/GTA-6-update-fixes-crashes-Xbox-issues-and-major-bugs.1463251.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-11-30T11:35:00Z",
+                "priority": "MAJOR_ALERT"
+            },
+            {
+                "title": "Metro closes GameCentral after 16 years of coverage",
+                "desc": "Metro’s games closure is the latest example of the games media being downsized…",
+                "image": "https://www.videogameschronicle.com/files/2026/11/metro-gamecentra.jpg",
+                "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/",
+                "source": "Video Games Chronicle",
+                "date": "2026-11-30T11:33:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "T-Mobile Cyber Monday Deal: How to get the Apple iPhone Duo for free",
+                "desc": "How to get the Apple iPhone Duo for free on Cyber Monday. The Apple iPhone 18 Pro is free with T-Mobile (no trade-in required).",
+                "image": "https://helios-i.mashable.com/imagery/articles/00KDJycBNMgbEgUWw5nKQ00/hero-image.fill.size_1200x675.v1796026141.webp",
+                "url": "https://mashable.com/tech/free-apple-iphone-duo-cyber-monday-deal-2026",
+                "source": "Mashable",
+                "date": "2026-11-30T11:33:22Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Key GTA 6 Mission Has An Hilarious Fail State Most Players Never See",
+                "desc": "A mission in Chapter 2 of GTA 6 can end very differently if you don't know what you're doing, ruining one of the game's key moments.",
+                "image": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg?width=1280&format=jpg&auto=webp&quality=80",
+                "url": "https://www.ign.com/articles/gta-6-lets-you-completely-mess-up-one-of-the-most-hype-parts-of-the-game",
+                "source": "IGN",
+                "date": "2026-11-30T11:32:11Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Free Samsung Foldable Screen Protector Replacements End Later Today",
+                "desc": "Samsung is quietly stopping its free screen protector deal for foldable phone owners, leaving you with only a few hours to make the most of it.",
+                "image": "https://sm.pcmag.com/t/pcmag_au/news/f/free-samsu/free-samsung-foldable-screen-protector-replacements-end-late_9dfj.1200.jpg",
+                "url": "https://au.pcmag.com/mobile-phones/121126/free-samsung-foldable-screen-protector-replacements-end-later-today",
+                "source": "PCMag Australia",
+                "date": "2026-11-30T11:29:23Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Best Cyber Monday Nintendo Switch 2 Deals",
+                "desc": "Get your game on for less with these Cyber Monday deals on official Nintendo Switch 2 bundles, games, and accessories.",
+                "image": "https://media.wired.com/photos/6b00a8e85e9b91466a86b55b/191:100/w_1280,c_limit/The-Best-Black-Friday-Nintendo-Switch-2-Deals.jpg",
+                "url": "https://www.wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026/",
+                "source": "WIRED",
+                "date": "2026-11-30T11:26:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "31 Cyber Monday deals we’d actually buy, from Windows laptops and mini PCs to Xbox and gaming gear",
+                "desc": "Our editors picked the Cyber Monday discounts worth your attention across Windows PCs, Xbox, gaming, software, monitors, and accessories.",
+                "image": "https://cdn.mos.cms.futurecdn.net/tBjyQSoAghAuyMLxqaimKT-2000-80.jpg",
+                "url": "https://www.windowscentral.com/hardware/best-deals-for-black-friday-cyber-monday",
+                "source": "Windows Central",
+                "date": "2026-11-30T11:24:20Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Xbox Elite Series 3 Controller Leaks Again",
                 "desc": "Xbox should just go ahead and announce the Elite Series 3 controller, because the leaks seem to be nonstop. This time, a Reddit user posted photos and a video of a unit they picked up on Black Friday to r/Xbox and r/XboxController. The post calls it an \"Elite Series 3 prototype,\" and that can be...",
@@ -1174,99 +1264,99 @@
                 "source": "The Irish Sun",
                 "date": "2026-11-28T08:33:10Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Should space data centers run on solar panels, nuclear reactors or both?",
-                "desc": "The last few days we've been covering a series of papers by Dr. Slava Turyshev of NASA's Jet Propulsion Laboratory about the constraints surrounding the use of orbital data centers in space. One that has come up repeatedly is weight, and the solar panels used to power these data centers contribute a significant portion of that weight. So why not go with an alternative power source? Nuclear energy in space applications is having a bit of a moment currently—maybe it could provide the power needed for the orbital data center revolution?",
-                "image": "https://scx2.b-cdn.net/gfx/news/2026/should-space-data-cent.jpg",
-                "url": "https://phys.org/news/2026-11-space-centers-solar-panels-nuclear.html",
-                "source": "Phys.org",
-                "date": "2026-11-28T01:40:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
-                "desc": "With an official PC version potentially still months away, fans are getting impatient.",
-                "image": "https://s.yimg.com/lo/mysterio/api/cb99c43e97f33cb9cdb247e8138b4a85d0a029b620addd2d1c635f6246b7b7b8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F91548e53b46c3b18d143aebdbff9ee8b.jpg",
-                "url": "https://nz.news.yahoo.com/gamers-using-ai-leaked-files-013102346.html",
-                "source": "Yahoo News New Zealand",
-                "date": "2026-11-28T01:31:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
-                "desc": "With an official PC version potentially still months away, fans are getting impatient.",
-                "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/98a4/live/a2c48d10-e97d-11f1-99a1-253766e7ad8b.jpg",
-                "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
-                "source": "BBC",
-                "date": "2026-11-28T01:30:50Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The AI race to clone the world's biggest video game for PC",
-                "desc": "With an official PC version potentially still months away, fans are getting impatient.",
-                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/98a4/live/a2c48d10-e97d-11f1-99a1-253766e7ad8b.jpg",
-                "url": "https://www.bbc.com/news/articles/c64gn8pe5eeqo",
-                "source": "BBC",
-                "date": "2026-11-28T01:30:50Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Earn Cashback on PS5 Games in Sony's Black Friday Sale",
-                "desc": "Save this holiday season - Sony’s giving cashback if you purchase games included in its Black Friday PS Store promo this weekend. The offer – available ...",
-                "image": "https://images.pushsquare.com/16ada216f5bfc/1280x720.jpg",
-                "url": "https://www.pushsquare.com/news/2026/11/earn-cashback-on-ps5-games-in-sonys-black-friday-sale",
-                "source": "Push Square",
-                "date": "2026-11-28T01:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Splatoon 3 Version 12.0.1 Update Out Now, Here Are The Patch Notes",
-                "desc": "Includes a fix for Anarchy Battle - Last week, Nintendo released a major update for its team-based squid-shooter Splatoon 3, bumping the game up to Version 1...",
-                "image": "https://images.nintendolife.com/44b2b1eff4f0d/1280x720.jpg",
-                "url": "https://www.nintendolife.com/news/2026/11/splatoon-3-version-12-0-1-update-out-now-here-are-the-patch-notes",
-                "source": "Nintendo Life",
-                "date": "2026-11-28T01:29:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Samsung, LG Take Aim at US Black Friday with Premium TV Discounts of Up to $1,500",
-                "desc": "Samsung Electronics and LG Electronics have launched TV and home appliance discount promotions timed to US Black Friday. Samsung has cut the price of…",
-                "image": "https://img.biggo.com/UYgkpptXYoMRkO_9T2HR4fnKUfjzWi75FTZYZpiYkm0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2I4ZjkyMTlhLTA5OGMtNDRkYS1iZjlhLTM4NWIxYTYzMDQzNF8xNzk1ODI5MzE0X2RlZmF1bHQud2VicA.jpg",
-                "url": "https://finance.biggo.com/news/b8f9219a-098c-44da-bf9a-385b1a630434",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T01:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "pCloud confirms a cyberattack on its pCloud Pass password manager",
-                "desc": "pCloud said a cyberattack targeting its pCloud Pass password manager \"was promptly contained,\" but that \"a small number of pCloud Pass user email addresses wer…",
-                "image": "https://mlq.ai/media/news_images/pcloud-confirms-a-cyberattack-on-its-pcloud-pass-password-manager.jpg",
-                "url": "https://mlq.ai/news/pcloud-confirms-a-cyberattack-on-its-pcloud-pass-password-manager/",
-                "source": "MLQ.ai",
-                "date": "2026-11-28T01:00:36Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Esther McCarthy: Back in my day, Christmas was less stuff and no fuss",
-                "desc": "When did Christmas become this massive sinkhole of debt and expense?",
-                "image": "https://www.irishexaminer.com/cms_media/module_img/10604/5302248_4_org_iStock-1288724003.jpg",
-                "url": "https://www.irishexaminer.com/lifestyle-columnists/arid-41942202.html",
-                "source": "Irish Examiner",
-                "date": "2026-11-28T01:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Colm O'Regan: If I were in Ireland's Fittest Family, I know I'd be The Father Who Lets Everyone Down",
-                "desc": "I know if I were to play in the show I'd be the father who fell on his arse",
-                "image": "https://www.irishexaminer.com/cms_media/module_img/10604/5302365_6_org_IFF_master_0216x9_Donncha.jpg",
-                "url": "https://www.irishexaminer.com/lifestyle-columnists/arid-41942259.html",
-                "source": "Irish Examiner",
-                "date": "2026-11-28T01:00:00Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Trump to Gaza: How will Spain’s right-wing win change its foreign policy?",
+                "desc": "Analysts expect Spain’s new government to dance to a different foreign policy tune.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cda8266-1796004482.jpg?resize=1920%2C1440",
+                "url": "https://www.aljazeera.com/news/2026/11/30/trump-to-gaza-how-will-spains-right-wing-win-change-its-foreign-policy",
+                "source": "Al Jazeera",
+                "date": "2026-11-30T11:43:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Horn Review Monthly Publication 33rd Edition, December 2026",
+                "desc": "The 33rd edition of our flagship monthly publication, the Horn Review Magazine, explores the current dynamics defining the Horn's political and security landscape. Al-Burhan's formative experience at Al-Fashaga turned a border dispute into a personalised rivalry between Khartoum and Addis Ababa. In Asmara, discontent among…",
+                "image": "https://hornreview.org/wp-content/uploads/2026/11/gnghnghnghn.jpg",
+                "url": "https://hornreview.org/2026/11/30/horn-review-monthly-publication-33rd-edition-december-2026/",
+                "source": "horn review",
+                "date": "2026-11-30T11:42:30Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Somalia’s Security Realignment and the Imperative for Ethiopia",
+                "desc": "Somalia’s security transition is not primarily a technical handover of military responsibility. It is a political realignment in which the multilateral framework that has underpinned the country since 2007 is contracting, Al-Shabaab is exploiting the resulting gaps and competing external patrons are embedding themselves in…",
+                "image": "https://hornreview.org/wp-content/uploads/2026/11/Hornreview-77-1.png",
+                "url": "https://hornreview.org/2026/11/30/somalias-security-realignment-and-the-imperative-for-ethiopia/",
+                "source": "horn review",
+                "date": "2026-11-30T11:42:07Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump says Israel should avoid attacks on Iran until new government is formed, reports Axios",
+                "desc": "US President Donald Trump has said that Israel should refrain from launching any fresh military strikes against Iran until a stable government with a clear mandate is formed, signalling that Israel's caretaker Prime Minister Benjamin Netanyahu does not currently have Washington's backing for renewed military action, Axios reported.",
+                "image": "https://d3lzcn6mbbadaf.cloudfront.net/media/details/__sized__/ANI-20261130113952-thumbnail-320x180-70.jpg",
+                "url": "https://www.aninews.in/news/world/us/trump-says-israel-should-avoid-attacks-on-iran-until-new-government-is-formed-reports-axios20261130171011/",
+                "source": "ANI News",
+                "date": "2026-11-30T11:40:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Famous politician's body exhumed in France, reopening 47-year-old cold case",
+                "desc": "On October 30, 1979, the body of Robert Boulin, seen as a potential prime minister by some, was found in a pond west of Paris.",
+                "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/30/cff69674-3c5b-49c4-a2c2-3bfa37a638bd/thumbnail/1200x630/5b92f5e65ad03c2c2d9ce67dc1aa0f28/gettyimages-1228684171.jpg",
+                "url": "https://www.cbsnews.com/news/robert-boulin-exhumed-cold-cold-case-reopened-france/",
+                "source": "CBS News",
+                "date": "2026-11-30T11:36:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Danish Resilience Agency unveils new crisis advice leaflet",
+                "desc": "Denmark's Resilience Agency, SAMSIK, has updated its guidance for how people in Denmark should prepare for a serious crisis with a new leaflet: Be Prepared for a Crisis.",
+                "image": "https://assets.thelocal.com/cdn-cgi/rs:fill:1200:675/quality:75/plain/https://apiwp.thelocal.com/wp-content/uploads/2026/11/watermarks-logo-20261130-121807-L-1920x1279web.jpg@webp",
+                "url": "https://www.thelocal.dk/20261130/danish-resilience-agency-unveils-new-crisis-advice-leaflet",
+                "source": "The Local Denmark",
+                "date": "2026-11-30T11:35:37Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Iran calls for expanded international cooperation in UNESCO’s key areas",
+                "desc": "TEHRAN – Hassan Fartousi, secretary general of Iran’s National Commission for UNESCO, has highlighted the multidisciplinary scope of UNESCO’s activities and stressed the need to strengthen international cooperation in education, science, culture, artificial intelligence, climate action, and the protection of cultural heritage.",
+                "image": "https://media.tehrantimes.com/d/t/2026/11/30/4/6284296.jpg?ts=1796038121230",
+                "url": "https://www.tehrantimes.com/news/532689/Iran-calls-for-expanded-international-cooperation-in-UNESCO-s",
+                "source": "Tehran Times",
+                "date": "2026-11-30T11:35:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Former Philippines president Rodrigo Duterte led 'criminal campaign' to murder his own people, ICC hears as trial begins",
+                "desc": "Old wounds have resurfaced for residents in Davao City as the trial of former Philippines president Rodrigo Duterte for alleged crimes against humanity begins.",
+                "image": "https://live-production.wcms.abc-cdn.net.au/ac42d351b961c760b8e8e553be14402b?impolicy=wcms_watermark_news&cropH=2716&cropW=4829&xPos=0&yPos=127&width=862&height=485&imformat=generic",
+                "url": "https://www.abc.net.au/news/2026-11-30/rodrigo-duterte-icc-trial-begins/107444604",
+                "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+                "date": "2026-11-30T11:33:58Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Japan’s crown prince suggests a retirement system for aging Imperial family as he turns 61",
+                "desc": "Japan’s Crown Prince Akishino proposed a retirement system for the steadily aging and shrinking Imperial family, including his own, as he marked his 61st birthday Monday.",
+                "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261130-japan-akishino-mb-1128-d57f93.jpg",
+                "url": "https://www.nbcnews.com/world/japan/japans-crown-prince-suggests-retirement-system-aging-imperial-family-t-rcna611946",
+                "source": "NBC News",
+                "date": "2026-11-30T11:33:18Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Japan's crown prince suggests a retirement system for aging Imperial family",
+                "desc": "Japan's Crown Prince Akishino has proposed a retirement system for the aging Imperial family",
+                "image": "https://i.abcnewsfe.com/a/3b4ab826-155c-4719-bd2d-00186cae5468/wirestory_e692a51b23de6ee7f48ce4c57ce81d9b_16x9.jpg?w=1600",
+                "url": "https://abcnews.com/Lifestyle/wireStory/japans-crown-prince-suggests-retirement-system-aging-imperial-138527262",
+                "source": "ABC News - Breaking News, Latest News and Videos",
+                "date": "2026-11-30T11:30:49Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Sania Nishtar: Advancing an African Vision for Health Sovereignty Through Stronger Country Ownership",
                 "desc": "Sania Nishtar: Advancing an African Vision for Health Sovereignty Through Stronger Country Ownership / Alex de Jonquieres, cancer, Continental Immunization",
@@ -1806,98 +1896,8 @@
                 "source": "Afghanistan International",
                 "date": "2026-11-28T08:38:17Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Two American Airlines planes clip wings while taxiing at Washington airport; FAA to probe",
-                "desc": "Two American Airlines planes clipped each other's wings on Friday while taxiing for departure at Ronald Reagan Washington National Airport in Washington",
-                "image": "https://static.toiimg.com/thumb/msid-136236375,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/world/us/two-american-airlines-planes-clip-wings-while-taxiing-at-washington-airport-faa-to-probe/articleshow/136236334.cms",
-                "source": "The Times of India",
-                "date": "2026-11-28T01:33:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Britain's Princess Catherine climbs mountains, fights cancer in intimate documentary Heal",
-                "desc": "It provides the most intimate glimpse yet into the private life of Princess Catherine and her family, including the toll her cancer took on her physically and mentally.",
-                "image": "https://dam.mediacorp.sg/image/upload/s--C1B6wNaB--/c_crop,h_450,w_800,x_0,y_54/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-11-27T220220Z_2_LYNXNPEMAQ1RD_RTROPTP_3_BRITAIN-ROYALS-KATE.JPG?itok=DcIIYp55",
-                "url": "https://cnalifestyle.channelnewsasia.com/entertainment/princess-catherine-cancer-documentary-heal-592386",
-                "source": "CNA Lifestyle",
-                "date": "2026-11-28T01:32:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Africa: Illegal Gold Mining Thrives, Perpetuates Conflict",
-                "desc": "Authorities are struggling to halt illegal gold mining, which costs the continent more than $30 billion annually.",
-                "image": "https://www.eurasiareview.com/wp-content/uploads/2024/01/b-36.jpeg",
-                "url": "https://www.eurasiareview.com/28112026-africa-illegal-gold-mining-thrives-perpetuates-conflict/",
-                "source": "Eurasia Review",
-                "date": "2026-11-28T01:30:04Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Spain's Sanchez makes final appeal to voters before election",
-                "desc": "Spanish Prime Minister Pedro Sanchez told people to turn out in large numbers so the country does not go \"backwards.\" Polls suggest an end to his eight-year leftist leadership of Spain.",
-                "image": "https://static.dw.com/image/80082782_6.jpg",
-                "url": "https://www.dw.com/en/spains-sanchez-makes-final-appeal-to-voters-before-election/a-80082783",
-                "source": "DW.com",
-                "date": "2026-11-28T01:10:35Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Thousands of Puerto Ricans join ‘Day of National Outrage’ protest",
-                "desc": "Anger and frustration erupt over record-high electricity rates, surging cost of living and deteriorating basic services.",
-                "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26331708903788-1795825299.jpg?resize=1920%2C1440",
-                "url": "https://www.aljazeera.com/news/2026/11/28/thousands-of-puerto-ricans-join-day-of-national-outrage-protest",
-                "source": "Al Jazeera",
-                "date": "2026-11-28T01:08:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Waste and the Circular Economy from COP31 to the Global Plastics Treaty",
-                "desc": "COP31 was the first to elevate waste and circular economy as a Presidential priority. So what did it deliver on waste and the circular economy? What does the collapse of the broader negotiations mean for negotiations of the new global treaty on plastics that resume in March 2027?",
-                "image": "https://www.unsw.edu.au/content/dam/images/law/general/research/2024-09-law-research-sdr/2024-10-plastic-on-beach.cropimg.width=700.crop=landscape.png",
-                "url": "https://www.unsw.edu.au/research/centre-for-sustainable-development-reform/expert-insights/waste-and-circular-economy-cop31-to-global-plastics-treaty",
-                "source": "UNSW Sydney",
-                "date": "2026-11-28T01:07:49Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "US Iran war: Iranian Navy chief says breaking through enemy blockade in Hormuz is underway",
-                "desc": "Iran's Navy Commander Admiral Shahram Irhas has criticized the US naval blockade against Iran, claiming it indicates failure. He stated that Iran's operations aimed at breaking the blockade are presently ongoing despite US efforts. Irhas alleged that Iranian forces had previously targeted the USS Abraham Lincoln aircraft carrier. He also mentioned successful recapturing of oil tankers seized by US Navy forces during the conflict.",
-                "image": "https://img.etimg.com/thumb/msid-136236205,width-1200,height-900,imgsize-69374,overlay-economictimes/articleshow.jpg",
-                "url": "https://economictimes.indiatimes.com/news/international/world-news/us-iran-war-iranian-navy-chief-says-breaking-through-enemy-blockade-in-strait-of-hormuz-is-underway/articleshow/136236146.cms?from=mdr",
-                "source": "The Economic Times",
-                "date": "2026-11-28T00:59:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "ASEAN and Chongqing: Gateways to Each Other, Connecting the World丨Video",
-                "desc": "2026 marks the fifth anniversary of the China-ASEAN Comprehensive Strategic Partnership. China and ASEAN have long been each other's largest trading partners, with bilateral trade exceeding 1 trillion U.S. dollars for the first time in 2025.",
-                "image": "https://source.ichongqing.info/2026/11/1d1b4b3d5221985a03b363f8f07cbdad1795827147.png",
-                "url": "https://www.ichongqing.info/2026/11/28/asean-and-chongqing-gateways-to-each-other-connecting-the-world%E4%B8%A8video/",
-                "source": "iChongqing",
-                "date": "2026-11-28T00:58:43Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Army deems lead azide detonation a success but criticism lingers over notification",
-                "desc": "The dust may be settling after the Army detonated the nation's aging stockpile of lead azide to keep the material from spontaneously exploding, but criticism lingers over how it communicated its plans.",
-                "image": "https://ca-times.brightspotcdn.com/dims4/default/13e6248/2147483647/strip/true/crop/5966x3132+0+422/resize/1200x630!/quality/75/?url=https%3A%2F%2Fcalifornia-times-brightspot.s3.amazonaws.com%2F3d%2F58%2F823cb1ee470f8dccd1a253b54ae5%2F4cc4c0d6c0f34522af4ee357758766b9.jpg",
-                "url": "https://www.latimes.com/world-nation/story/2026-11-27/army-deems-lead-azide-detonation-success-but-criticism-lingers-over-notification",
-                "source": "Los Angeles Times",
-                "date": "2026-11-28T00:52:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'This is for the kiddies' and 'Benefits and pensions chaos'",
-                "desc": "The Princess of Wales opening up on her \"cancer battle\" and a cyber incident hitting the pensions department lead Saturday's papers.",
-                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/71d1/live/110ecd50-eabc-11f1-a094-5fdc692f3e33.jpg",
-                "url": "https://www.bbc.com/news/articles/ck792l9q07xro",
-                "source": "BBC",
-                "date": "2026-11-28T00:38:55Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-11-30T10:39:30.785824Z"
+    "lastGlobalSync": "2026-11-30T23:44:29.873448Z"
 }
