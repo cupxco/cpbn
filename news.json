@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Monash IVF in trading halt over 'material' data breach",
+                "desc": "Australia's second-largest fertility provider has been targeted in a cyber attack but has not yet said what information may have been accessed.",
+                "image": "https://live-production.wcms.abc-cdn.net.au/8a6ce5c8d36614603fd0dd9937459468?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+                "url": "https://www.abc.net.au/news/2026-12-03/monash-ivf-trading-halt-over/107456106",
+                "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+                "date": "2026-12-03T01:51:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years",
+                "desc": "Coins found on the body show the man died between 1925 and the 1950s but police are yet to identify him",
+                "image": "https://i.guim.co.uk/img/media/73d52ed0d8d87d98cf444d1614f5e6af92274d6c/571_0_2852_2281/master/2852.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f374ef462b973520b92809e685e7077b",
+                "url": "https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal",
+                "source": "The Guardian",
+                "date": "2026-12-03T01:49:43Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Shell decides to go ahead with four gas fields in Malaysia",
+                "desc": "Shell on Thursday announced that it has decided to proceed with the development of four gas fields off the coast of Bintulu, Sarawak.",
+                "image": "https://assets.theedgemarkets.com/Shell_reuters_4.jpg",
+                "url": "https://theedgemalaysia.com/node/828309",
+                "source": "The Edge Malaysia",
+                "date": "2026-12-03T01:44:58Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hourly electricity load projections for the United States under future weather and electrification scenarios",
+                "desc": "Hourly electricity load projections underpin resource adequacy assessment, integrated resource planning, and production cost modeling. Most public projections hold either the technology mix or the weather year fixed, and do not capture the combined effect of electrification and multi-decadal climate trends. Sup3rLoad is a dataset of hourly electricity load for the contiguous United States that varies jointly with electrification and weather. It spans 2 electrification scenarios, 5 CMIP6 Earth system models (Sup3rCC, SSP2-4.5), 6 scenario years between 2025 and 2050, 60 weather years (2000 through 2059), 14 end-use subsectors, and 48 states plus the District of Columbia, stored in a NetCDF4 file. Hourly profiles for weather-sensitive subsectors (heating, cooling, light-duty electric vehicle charging, and data center cooling) were produced by training neural network regressions on building-energy simulations, applying them to downscaled weather projections, and integrating the results through a bottom-up stock-turnover energy-demand model calibrated to state-level electricity sales and hourly system load patterns. Accompanying files provide annual technology stocks, energy demand, and demand drivers by subsector.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41597-026-08915-4/MediaObjects/41597_2026_8915_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41597-026-08915-4?error=cookies_not_supported&code=0e87dc40-be30-416d-9818-942bd321b5f0",
+                "source": "Nature",
+                "date": "2026-12-03T01:43:15Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+                "desc": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier",
+                "image": "https://i.guim.co.uk/img/media/f13d0d683105629c255ca0574b4a62a168076efa/247_0_2893_2314/master/2893.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fadbe50d3662c3963b5dd4a779e5bd0a",
+                "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+                "source": "The Guardian",
+                "date": "2026-12-03T01:39:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Lunit Lists Medical Generative AI 'FMS' on Microsoft Marketplace, Launching Full",
+                "desc": "Lunit has begun selling its Foundation Model Service (FMS), a medical generative AI platform co-developed with Microsoft, on the Microsoft Marketplace…",
+                "image": "https://img.biggo.com/iNCfQuqcGBVwJEnH2YGxcgKVSq1NnR2687DKwV6GQXY/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2JiZmY4MzQ3LTkyNWItNGJmZC05YTVhLTg2NDE3NjE4ZWQ0MV8xNzk2MjYyMjcwX2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/bbff8347-925b-4bfd-9a5a-86417618ed41",
+                "source": "BigGo Finance",
+                "date": "2026-12-03T01:37:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ticketmaster reveals how it helps event organizers set dynamic prices",
+                "desc": "A company official told MPs it allows for dynamic pricing on its platform, but does not engage in algorithmic pricing",
+                "image": "https://www.vmcdn.ca/f/files/trillium/cp175912504.jpg;w=1200;h=800;mode=crop",
+                "url": "https://www.sootoday.com/local-news/ticketmaster-reveals-how-it-helps-event-organizers-set-dynamic-prices-13086138",
+                "source": "SooToday.com",
+                "date": "2026-12-03T01:35:29Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Yen Slides Past 161, Nearing Intervention Line; Japanese, U.S. Finance Chiefs to Hold Emergency Call Tonight on FX",
+                "desc": "The yen weakened to as low as 161.48 per dollar on Wednesday, its weakest since late July and closing in on the 162 level. Japanese Finance Minister…",
+                "image": "https://img.biggo.com/vgX8CvQXXlMOdJ6PVs-mNUo7Er5Hx8inTnbwWTM92Wg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzEyODA4MzE2LTI2OTAtNDJmNi1hMDcwLWU5M2M1ZmJlN2I3NV8xNzk2MjYyMDM5X2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/12808316-2690-42f6-a070-e93c5fbe7b75",
+                "source": "BigGo Finance",
+                "date": "2026-12-03T01:35:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "What's going on with the TVS group?",
+                "desc": "The legal battle within the TVS Motors family and what it means for public shareholders.",
+                "image": "https://cdn.finshots.app/images/2026/12/TVS-Family-V2.jpg",
+                "url": "https://finshots.in/archive/whats-going-on-with-the-tvs-group/",
+                "source": "Finshots",
+                "date": "2026-12-03T01:32:22Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Review: OCBC VOYAGE Card",
+                "desc": "The OCBC VOYAGE isn't the most exciting, but it's the cheapest S$120K card, and the only one still offering unlimited lounge visits. If you spend enough for an annual fee waiver, why not?",
+                "image": "https://milelion.com/wp-content/uploads/2022/09/ocbc-voyage-card-hero.jpg",
+                "url": "https://milelion.com/2026/12/03/review-ocbc-voyage-card/",
+                "source": "The MileLion",
+                "date": "2026-12-03T01:30:56Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Billionaire businessman and philanthropist Warren Buffett dies",
                 "desc": "Billionaire investor and former chairman and chief executive of Berkshire Hathaway, Warren Buffett, has died. Buffett was 96. Berkshire Hathaway extended...",
                 "image": "https://www.nzherald.co.nz/resizer/v2/JNI4JZYZTFNP3NUBN33YRZWV6I.jpg?auth=4ef46e188377d8b7b38adb4ca8da97b3545fbc6aefd597143705776b441ebace&width=1200&height=675&quality=70&smart=true",
@@ -542,99 +632,99 @@
                 "source": "BigGo Finance",
                 "date": "2026-11-29T07:05:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Siblings quit 6-figure jobs to sell curry rice",
-                "desc": "SINGAPORE – Before Tay Jia Ling, 36, launched a food business selling curry rice, she prepared herself to go without a salary for the next few years. This meant being free of debt, so she sold a condominium she co-owned with her former boyfriend and paid off her car loan to be free of monthly repayments.Her business partner and brother,...",
-                "image": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Nov2026/281126_curry_rice.jpg?itok=cDF4ZwuW",
-                "url": "https://www.asiaone.com/lifestyle/siblings-quit-6-figure-jobs-sell-curry-rice",
-                "source": "AsiaOne.com",
-                "date": "2026-11-28T23:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ho Chi Minh City surpasses Bangkok, Hong Kong in list of world's 20 best shopping cities",
-                "desc": "Ho Chi Minh City ranked seventh in a list of world's 20 best shopping cities as voted by British magazine Time Out, ahead of regional hubs such as Bangkok and Hong Kong. - VnExpress International",
-                "image": "https://vcdn1-english.vnecdn.net/2026/11/28/wm1img1870jpg17957566911795757-7702-2143-1795838996.png?w=680&h=0&q=100&dpr=1&fit=crop&s=bEoqE-fRg_Wxub8JR_vEgw",
-                "url": "https://e.vnexpress.net/news/travel/places/ho-chi-minh-city-surpasses-bangkok-hong-kong-in-list-of-world-s-20-best-shopping-cities-5149929.html",
-                "source": "VnExpress International",
-                "date": "2026-11-28T23:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Produce Humanoids, With Parts Supply Chains the Deciding Battleground — BigGo Finance",
-                "desc": "With South Korea's Samsung Electronics set to unveil its first self-developed humanoid at CES 2027 in Las Vegas next January, its mass-production and…",
-                "image": "https://img.biggo.com/XB5clUCdARsZRVDN3_KnX5-cTYZ5XicWZJO5hXByarE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2Q2NzBhZDBiLWFlYWMtNGJkYS1iODA0LTY3ZjM0MjI5NDYyM18xNzk1OTA2ODM0X2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/d670ad0b-aeac-4bda-b804-67f342294623",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T22:55:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "New York Bans AI Toys That Form Emotional Relationships With Children",
-                "desc": "New York has given toy manufacturers and retailers until Feb. 22, 2027, before a five-year ban on children's toys equipped with artificial intelligence companio",
-                "image": "https://assets.staticimg.com/@kudos/runtime/1.0.1/assets/og-ea52b6f9440e857c.jpg",
-                "url": "https://www.kucoin.com/news/flash/new-york-bans-ai-toys-that-form-emotional-relationships-with-children",
-                "source": "KuCoin",
-                "date": "2026-11-28T22:53:09Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Here's Why the Real Bull Case for Take-Two Interactive Comes After the Launch of Grand Theft Auto VI (GTA 6).",
-                "desc": "It's not the one-day sales of GTA 6 that can create the biggest gains for Take-Two shareholders.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F08ed5a15579888212b9a6b5e50f383cfef12d6f7-1290x860.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/11/28/here-s-why-the-real-bull-case-for-take-two-interactive-comes-after-the-launch-of-grand-theft-auto-vi-gta-6/",
-                "source": "The Motley Fool",
-                "date": "2026-11-28T22:47:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Sber open-sources GigaChat 4, a 708B model with a 1M-token context",
-                "desc": "Sber's GigaChat team released GigaChat 4 on Nov. 26: two open-weight mixture-of-experts models with 708 billion and 37 billion total parameters, both with a na…",
-                "image": "https://mlq.ai/media/news_images/sber-open-sources-gigachat-4-a-708b-model-with-a-1m-token-context.jpg",
-                "url": "https://mlq.ai/news/sber-open-sources-gigachat-4-a-708b-model-with-a-1m-token-context/",
-                "source": "MLQ.ai",
-                "date": "2026-11-28T22:43:45Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "What Smart People Are Saying About Leopold Aschenbrenner's Letter",
-                "desc": "Some tech CEOs and investing gurus are calling it genius. Others are calling it bunk.",
-                "image": "https://i.insider.com/6b0b55f4d6c5d341c9b4e172?width=1200&format=jpeg",
-                "url": "https://www.businessinsider.com/leopold-aschenbrenner-investor-letter-reaction-tech-investors-elon-musk-2026-11",
-                "source": "Business Insider",
-                "date": "2026-11-28T22:42:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "EASA orders H160 cockpit window checks after finding in-flight loss risk",
-                "desc": "The European Union Aviation Safety Agency (EASA) has issued Emergency Airworthiness Directive 2026-0226-E for all serial numbers of Airbus Helicopters' H160-B,…",
-                "image": "https://mlq.ai/media/news_images/easa-orders-h160-cockpit-window-checks-after-finding-in-flight-loss-risk.jpg",
-                "url": "https://mlq.ai/news/easa-orders-h160-cockpit-window-checks-after-finding-in-flight-loss-risk/",
-                "source": "MLQ.ai",
-                "date": "2026-11-28T22:41:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "UK AISI: AI agent monitor tests can mislead, with miss rates of 0.2% to 23%",
-                "desc": "The UK AI Security Institute's Red Team says the standard way developers test the AI monitors that watch autonomous agents can give false confidence. In a case…",
-                "image": "https://mlq.ai/media/news_images/uk-aisi-ai-agent-monitor-tests-can-mislead-with-miss-rates-of-02-to-23.jpg",
-                "url": "https://mlq.ai/news/uk-aisi-ai-agent-monitor-tests-can-mislead-with-miss-rates-of-02-to-23/",
-                "source": "MLQ.ai",
-                "date": "2026-11-28T22:36:20Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Content Is Made in South Korea, but Tencent Reaps the Distribution Profits: How K",
-                "desc": "Chinese platforms led by Tencent have effectively monopolized the distribution of South Korean-made games, music and dramas within China, cementing a…",
-                "image": "https://img.biggo.com/a2lLkOfnctxXfNSzPWQGoz6cSEjq91gWyHkG9r3vtjY/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2I4ZGFhNGRmLTgxOGEtNDQ1NS04NWQzLWRjODhkM2M5Y2FlNl8xNzk1OTA1NzcxX2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/b8daa4df-818a-4455-85d3-dc88d3c9cae6",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T22:35:00Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Entry-level wide-screen smartphones unveiled with Android 17 and up to 6,500 mAh batteries",
+                "desc": "Doogee has unveiled the Wide Lite and Wide Mini with 6.18-inch and 5.26-inch 90 Hz displays, respectively, and batteries of up to 6,500 mAh. Both smartphones will be showcased at Gitex Global 2026.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/doogee-wide-mini-smartphone.png",
+                "url": "https://www.notebookcheck.net/Entry-level-wide-screen-smartphones-unveiled-with-Android-17-and-up-to-6-500-mAh-batteries.1465322.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-03T01:37:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sana Mediterranean enhances visual offering with Fusion Signage across all six locations",
+                "desc": "Mediterranean food group Sana Mediterranean has moved away from static and printed signage, implementing Fusion Signage across its six Sydney locations to manage menus, promotions and brand content from a single central platform. With features built...",
+                "image": "https://img.influencing.com/misc/316/545/901/o.jpeg",
+                "url": "https://prwire.com.au/pr/132734/sana-mediterranean-enhances-visual-offering-with-fusion-signage-across-all-six-locations-1",
+                "source": "PRwire.com.au",
+                "date": "2026-12-03T01:36:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Google Adds \"Expert\" Protections to Android; Scam Call Defenses Launch in Japan",
+                "desc": "Google announced it is significantly expanding the security features of its Android smartphone operating system. It is adding \"Expert features\" to its…",
+                "image": "https://img.biggo.com/-VA37y1Fk_4V722hfXpkOUzTicZyz5s2dVpU5JU3BSM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzU5NjM1MGI0LTg2ZDUtNDhhNS05YzVmLWNhNDEwYTExNjQ0Yl8xNzk2MjYyMDM0X2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/596350b4-86d5-48a5-9c5f-ca410a11644b",
+                "source": "BigGo Finance",
+                "date": "2026-12-03T01:36:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Xbox Wraps Up 2026 with a Stacked December Game Pass Lineup and a Nostalgic Gears of War: E",
+                "desc": "December is usually the month when the gaming industry puts its feet up, pours a festive drink, and waits for...",
+                "image": "https://www.wavefm.com.au/wp-content/uploads/sites/6/2026/12/20261203-gamepass-feature.jpg",
+                "url": "https://www.wavefm.com.au/trending/gaming/xbox-wraps-up-2026-with-a-stacked-december-game-pass-lineup-and-a-nostalgic-gears-of-war-e-day-update/",
+                "source": "Wave 96.5",
+                "date": "2026-12-03T01:32:31Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Xbox Wraps Up 2026 with a Stacked December Game Pass Lineup and a Nostalgic Gears of War: E",
+                "desc": "December is usually the month when the gaming industry puts its feet up, pours a festive drink, and waits for...",
+                "image": "https://www.4cc.com.au/wp-content/uploads/sites/25/2026/12/20261203-gamepass-feature.jpg",
+                "url": "https://www.4cc.com.au/trending/gaming/xbox-wraps-up-2026-with-a-stacked-december-game-pass-lineup-and-a-nostalgic-gears-of-war-e-day-update/",
+                "source": "4CC",
+                "date": "2026-12-03T01:27:12Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Apple shines a light on the lives and love of parents with disabilities",
+                "desc": "Apple is shining a light on the everyday experiences of parents with disabilities in its latest accessibility campaign, marking International Day of Persons with Disabilities on 3 December.",
+                "image": "https://marketing-interactive-assets.b-cdn.net/article_images/apple-shines-a-light-on-the-lives-and-love-of-parents-with-disabilities/1796261104_apple%20%289%29.jpg",
+                "url": "https://www.marketing-interactive.com/apple-shines-a-light-on-the-lives-and-love-of-parents-with-disabilities",
+                "source": "Marketing-Interactive",
+                "date": "2026-12-03T01:26:21Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Links International Launches LN1315W Compact PC with 13th",
+                "desc": "Links International has released the LN1315W, a compact PC powered by Intel's 13th-generation Core i3-1315U, priced at ¥109,800 (approx. $680). It…",
+                "image": "https://img.biggo.com/LB3xpXrUgPhe_eVChmri8B9aWJ2U15pd-y9nLhKKg-E/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzgzYzJlYjlkLTMyYzgtNGZkMS04MzgxLTA3MzQyMDAwZDI4YV8xNzk2MjYxMzIxX2RlZmF1bHQud2VicA.jpg",
+                "url": "https://finance.biggo.com/news/83c2eb9d-32c8-4fd1-8381-07342000d28a",
+                "source": "BigGo Finance",
+                "date": "2026-12-03T01:25:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Rugged Nitecore Summit 10 power bank remains usable even at -40°F",
+                "desc": "Nitecore's new Summit 10 is an all-weather power bank designed to deliver plenty of power even at low temperatures. Its capacity rating is less straightforward. The stated mAh figure doesn't reflect the actual capacity in mAh and is used to make comparisons with other power banks easier.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Screenshot-2026-12-03-at-01.35.46.png",
+                "url": "https://www.notebookcheck.net/Rugged-Nitecore-Summit-10-power-bank-remains-usable-even-at-40-F.1465939.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-03T01:09:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Financial Mail 3 December 2026",
+                "desc": "New revelations emerge in the Dimension Data scandal",
+                "image": "https://images.newsteam.io/image/400/GbSdY1y2zcmEx8aJsN6v4KnbxGFQBNFnYEbxFQWsxtJkVCEVqMDFfDJreXji6m42rkCsXVgi1fCxMDQZe9Nwec7nQeSGCaVh9Ra5MvruY6rv1NuyrBfqYf4qNF7AnYAFbe4Y2VSfUjSoqJ7KsFS8o",
+                "url": "https://fm.co.za/e-editions/2026-12-02-financial-mail-3-december-2026/",
+                "source": "Financial Mail",
+                "date": "2026-12-03T01:06:36Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Casio launches a limited-edition G-Shock DW-5600 with a colorful gradient dial",
+                "desc": "Casio and Hong Kong streetwear label CLOT have unveiled a limited-edition G-Shock DW-5600 that features a pink-to-blue gradient around the digital display. The watch goes on sale December 4, with pricing and exact regional availability still unconfirmed.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Casio-DW-5600CLOT26-2_02.jpg",
+                "url": "https://www.notebookcheck.net/Casio-launches-a-limited-edition-G-Shock-DW-5600-with-a-colorful-gradient-dial.1465068.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-03T01:05:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "The legendary Nikon D850 reportedly reaches end of the line",
                 "desc": "Nearly a decade after its release, this workhorse camera is still widely regarded as the pinnacle of DSLR technology.",
@@ -1174,99 +1264,99 @@
                 "source": "Yahoo Lifestyle Australia",
                 "date": "2026-11-29T06:22:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "New Ugreen 100W AVS charger with display and retractable cable appears",
-                "desc": "A new Ugreen 100W 3-Port Charger with Retractable Cable has appeared on Amazon for $99.99. It's designed to charge three devices at once using the built-in USB-C cable, a USB-C port, and a USB-A port. The charger also displays power output and supports AVS charging on the latest iPhones.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Ugreen-100W-3-Port-Charger-with-Retractable-Cable.jpg",
-                "url": "https://www.notebookcheck.net/New-Ugreen-100W-AVS-charger-with-display-and-retractable-cable-appears.1462083.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-11-28T22:44:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Apple’s AirPods hit their lowest price ever after Black Friday",
-                "desc": "Apple AirPods hit an all-time low price under $150 for Black Friday. Snag top features like Live Translation before the deal disappears.",
-                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/11/AdobeStock_1726954822_Editorial_Use_Only.jpeg?quality=75&strip=all&w=1200",
-                "url": "https://nypost.com/2026/11/28/shopping/last-call-apples-airpods-just-hit-their-lowest-price-ever-after-black-friday/",
-                "source": "New York Post",
-                "date": "2026-11-28T22:31:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How To Get Warnings About Speed Cameras In Android Auto",
-                "desc": "These are the settings to look for in Google Maps and Waze.",
-                "image": "https://s.yimg.com/lo/mysterio/api/ea772efa9de081d7ce92070a1bc8077095fb1bc8479278cc397cb50b29b32666/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fengadget_100%2Fd7ad7f0126df04d4a4af336114b0cb9a.jpg",
-                "url": "https://autos.yahoo.com/general/articles/warnings-speed-cameras-android-auto-223000541.html",
-                "source": "Yahoo Autos",
-                "date": "2026-11-28T22:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How To Get Warnings About Speed Cameras In Android Auto",
-                "desc": "These are the settings to look for in Google Maps and Waze.",
-                "image": "https://www.engadget.com/img/gallery/how-to-get-warnings-about-speed-cameras-in-android-auto/l-intro-1795365725.jpg",
-                "url": "https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto/",
-                "source": "Engadget",
-                "date": "2026-11-28T22:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Acer's $419.99 Swift Air 14 Slashes $280 Off, Undercutting Apple's $700 MacBook Neo",
-                "desc": "Acer's Swift Air 14 is on sale at Best Buy for $419.99, $280 below its $699.99 list price, undercutting Apple's $700 MacBook Neo by about 40%. The…",
-                "image": "https://img.biggo.com/izqIrl9aXfLrAW06onBZEEHod5wtRcmxxfQZTfhdVJE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzA5ODUzMDEzLTlhMGYtNGZjNC1iZmQ0LTAzY2EyNjliNTY5Ml8xNzk1OTA0ODEzX2RlZmF1bHQud2VicA.jpg",
-                "url": "https://finance.biggo.com/news/09853013-9a0f-4fc4-bfd4-03ca269b5692",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T22:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "120 fps, but Latency and Cut Visuals Raise Questions — BigGo Finance",
-                "desc": "A homebrew developer has demonstrated Grand Theft Auto VI running at 4K and 120 fps on a jailbroken PS5 Pro, well past the 30 fps cap Rockstar Games…",
-                "image": "https://img.biggo.com/5LXPil-12EZCi2M-gmDv_EmKMfCmNhdpswCThH1kcRE/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2FhYWM1ODFhLTg3ZDYtNGEzMC1iZWYxLTg5YWE0M2UyMTdiY18xNzk1OTA0OTQwX2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/aaac581a-87d6-4a30-bef1-89aa43e217bc",
-                "source": "BigGo Finance",
-                "date": "2026-11-28T22:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Fortnite Officially Teases Its Biggest Live Event Yet with Surprise Guest",
-                "desc": "Epic Games will reveal the identity of Captain X before he performs a one-of-a-kind live show during Fortnite's Out of Time event.",
-                "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/fortnite-override-1.jpg?w=1600&h=900&fit=crop",
-                "url": "https://www.polygon.com/fortnite-out-of-time-event-teaser-captain-x-reveal/",
-                "source": "Polygon.com",
-                "date": "2026-11-28T22:15:38Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Aldi Just Dropped the Perfect Bag for This Year's Holiday Hauls",
-                "desc": "'Tis the season in Aldi style.",
-                "image": "https://s.yimg.com/lo/mysterio/api/1813b9352502576d5b3f71503c3b5fa054cd66870dcd2af720d569e9034dd437/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdengarden_105%2F6da303d42c0f9c6717cfc20b8a6b2539.jpg",
-                "url": "https://shopping.yahoo.com/gift-ideas/articles/aldi-just-dropped-perfect-bag-221500846.html",
-                "source": "Yahoo",
-                "date": "2026-11-28T22:15:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Nintendo Switch 2 \"Choose Your Game\" Bundle Is Back in Stock for Black Friday",
-                "desc": "Choose between Pokemon Pokopia, Donkey Kong Banana, and Mario Kart World.",
-                "image": "https://sm.ign.com/t/ign_ap/deal/t/the-ninten/the-nintendo-switch-2-choose-your-game-bundle-is-back-in-sto_z5j8.1200.jpg",
-                "url": "https://sea.ign.com/donkey-kong-bananza/252551/the-nintendo-switch-2-choose-your-game-bundle-is-back-in-stock-for-black-friday",
-                "source": "IGN Southeast Asia",
-                "date": "2026-11-28T22:14:32Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "COLUMN: Apparently the GTA flu had nothing to do with Toronto",
-                "desc": "In this week's Everything King, Wendy gets an education in gaming and acronyms, but has decided not to 'yuck anyone's yum'",
-                "image": "https://www.vmcdn.ca/f/files/barrietoday/images/entertainment/gaming/20261124gta6-2.png;w=1200;h=800;mode=crop",
-                "url": "https://www.orilliamatters.com/local-news/column-apparently-the-gta-flu-had-nothing-to-do-with-toronto-13053796",
-                "source": "OrilliaMatters.com",
-                "date": "2026-11-28T22:03:10Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "US appeals court clears the way for Nidal Hasan’s execution",
+                "desc": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20101115__Was3545141__v1001__HighRes__FilesUsShootingCrime-1791281952.jpg?resize=1200%2C675",
+                "url": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution",
+                "source": "Al Jazeera",
+                "date": "2026-12-03T01:52:18Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Shenzhen turns into dynamic growth blueprint",
+                "desc": "The story of Shenzhen's transformation over the past four decades is inextricably linked to the broader narrative of Asia-Pacific economic integration. As the host city for the recent 33rd Asia-Pacific Economic Cooperation Economic Leaders' Meeting, Shenzhen, Guangdong province, serves as a living testament to the power of open markets, continuous innovation, and cross-border cooperation.",
+                "image": "http://img2.chinadaily.com.cn/images/202612/03/6b10cadbe4b03ebf7464dd96.png",
+                "url": "https://www.chinadaily.com.cn/a/202612/03/WS6b10cadbe4b03ebf851a00c1.html",
+                "source": "China Daily",
+                "date": "2026-12-03T01:50:18Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Chinese envoy calls for de-escalation in Yemen at UN Security Council",
+                "desc": "China has called for de-escalation, a political solution, balanced development and security, and a n",
+                "image": "https://image.bastillepost.com/640x/wp-content/uploads/global/2026/12/8511098_1796272636002_a_FB.jpg",
+                "url": "https://www.bastillepost.com/global/article/6420099-chinese-envoy-calls-for-de-escalation-in-yemen-at-un-security-council",
+                "source": "巴士的報",
+                "date": "2026-12-03T01:50:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years",
+                "desc": "Coins found on the body show the man died between 1925 and the 1950s but police are yet to identify him",
+                "image": "https://i.guim.co.uk/img/media/73d52ed0d8d87d98cf444d1614f5e6af92274d6c/571_0_2852_2281/master/2852.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f374ef462b973520b92809e685e7077b",
+                "url": "https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal",
+                "source": "The Guardian",
+                "date": "2026-12-03T01:49:43Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "What Southeast Asia’s 2026 haze teaches us about sustainable cities and how youths can respond",
+                "desc": "\"Sustainable cities must also be resilient cities, able to protect residents and minimise disruption during environmental challenges,\" the author highlights.",
+                "image": "https://asianews.network/wp-content/uploads/2026/12/f2fd6ac802e6bdc4ef3cd73a9af562c6295a6fd30982967e729a2eaa9ddb8ef0.webp",
+                "url": "https://asianews.network/what-southeast-asias-2026-haze-teaches-us-about-sustainable-cities-and-how-youths-can-respond/",
+                "source": "Asia News Network",
+                "date": "2026-12-03T01:49:22Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "How AOC’s Christmas song choice split and confused MAGA",
+                "desc": "Right-wing influencers accused the New York Democrat of snubbing ‘classical American’ holiday music",
+                "image": "https://static.independent.co.uk/2026/12/03/01/2305111071..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+                "url": "https://www.independent.co.uk/news/world/americas/us-politics/aoc-christmas-song-maga-b3095829.html",
+                "source": "The Independent",
+                "date": "2026-12-03T01:45:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "China’s recent space test adds to orbital weapon drumbeat",
+                "desc": "The test comes a month after the U.S. disclosed the existence of its own orbital space weapons.",
+                "image": "https://cdn.defenseone.com/media/img/cd/2026/12/02/GettyImages_1322287867/open-graph.jpg",
+                "url": "https://www.defenseone.com/threats/2026/12/chinas-recent-space-test-adds-orbital-weapon-drumbeat/417530/",
+                "source": "Defense One",
+                "date": "2026-12-03T01:44:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Saudi Arabia executes 4 Bangladeshis for kidnapping, rape of Saudi woman in Riyadh",
+                "desc": "Saudi Arabia has executed four Bangladeshi nationals convicted of kidnapping, armed robbery and sexually assaulting a Saudi woman in Riyadh, Bangladesh’s",
+                "image": "https://static.toiimg.com/thumb/msid-136396977,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+                "url": "https://timesofindia.indiatimes.com/world/middle-east/saudi-arabia-executes-4-bangladeshis-for-kidnapping-rape-of-saudi-woman-in-riyadh/articleshow/136396901.cms",
+                "source": "The Times of India",
+                "date": "2026-12-03T01:44:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+                "desc": "Naftali Bennett’s decision complicates Gadi Eisenkot’s bid to remove Benjamin Netanyahu from power.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b109856-1796249686.jpg?resize=1920%2C1440",
+                "url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties",
+                "source": "Al Jazeera",
+                "date": "2026-12-03T01:43:47Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony",
+                "desc": "Tim Teter reportedly was forthright with answers that at times differed from Jensen Huang’s testimony a day earlier",
+                "image": "https://i.guim.co.uk/img/media/f13d0d683105629c255ca0574b4a62a168076efa/247_0_2893_2314/master/2893.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fadbe50d3662c3963b5dd4a779e5bd0a",
+                "url": "https://www.theguardian.com/technology/2026/dec/02/nvidia-tim-teter-jenson-huang",
+                "source": "The Guardian",
+                "date": "2026-12-03T01:38:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Opposition TDs walk out of Dáil over 'triple lock' changes",
                 "desc": "Opposition TDs have walked out of the Dáil over proposed changes to Ireland's \"triple lock\" rules.",
@@ -1806,98 +1896,8 @@
                 "source": "Yahoo",
                 "date": "2026-11-29T07:00:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Deutsche Bank financed deal linked to Myanmar junta, leaked documents show",
-                "desc": "This is despite the bank's own sanctions team flagging the deal.",
-                "image": "https://s.malaysiakini.com/i/mRyb6D4xDVLp-aVmaJf7Kt_Z0VU=/1200x0/filters:strip_exif()/file/attachments/890/image8_323686.jpeg",
-                "url": "https://www.malaysiakini.com/news/889909-deutsche-bank-financed-deal-linked-to-myanmar-junta-leaked-documents-show",
-                "source": "Malaysiakini",
-                "date": "2026-11-28T23:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Salahuddin Kasem Khan wins Asia’s top entrepreneur-philanthropist award",
-                "desc": "The “Asia’s Best Entrepreneur Philanthropist Icon’ award was presented to Salahuddin Kasem Khan, a Bangladeshi industrialist and chief executive officer of AK Khan Foundation, at the ACE ICONS Awards 2026 ceremony held at the Perdana Leadership Foundation in Putrajaya, Malaysia, on November 26, said a press release.",
-                "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Salahuddin-Kasem-Khan.jpg",
-                "url": "https://www.thedailystar.net/news/bangladesh/news/salahuddin-kasem-khan-wins-asias-top-entrepreneur-philanthropist-award-4335621",
-                "source": "The Daily Star",
-                "date": "2026-11-28T22:57:16Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nigerian, Rwandan, Zimbabwean Designers Win Leather Awards",
-                "desc": "Fifteen finalists competed in apparel, accessories and footwear at a leather design showcase held alongside a fashion week in Addis Ababa.",
-                "image": "https://images.highwise.com/stories/450095-1795905008969.jpg",
-                "url": "https://wisevoter.com/world/2026/11/28/african-leather-designers-win-continental-showcase-awards",
-                "source": "Wisevoter",
-                "date": "2026-11-28T22:50:07Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Veterans Win Inquiry Into Cold War Nukes Tests",
-                "desc": "Britain's prime minister has authorized an inquiry into the impact of nuclear weapons tests on military veterans after a 40-year campaign by survivors who say they were used...",
-                "image": "https://cdn.newser.com/image/1726887-12-20261128172003.jpeg",
-                "url": "https://www.newser.com/story/400690/nuclear-test-veterans-have-waited-too-long-for-the-truth.html",
-                "source": "Newser",
-                "date": "2026-11-28T22:50:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Congress in near isolation as INDIA bloc allies take divergent path on bill",
-                "desc": "NEW DELHI: An opposition leader described the meeting of the INDIA bloc Saturday morning as uneventful and reconciled to the passage of the delimitation",
-                "image": "https://static.toiimg.com/thumb/msid-136257355,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/india/congress-in-near-isolation-as-india-bloc-allies-take-divergent-path-on-bill/articleshow/136257319.cms",
-                "source": "The Times of India",
-                "date": "2026-11-28T22:49:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chaim Sholom Dovber Goldman, 13, OBM",
-                "desc": "Chaim Sholom Dovber Goldman, a 13-year-old boy from a Chabad family in Beit Shemesh, Israel, passed away on Shabbos, a week after suffering critical injuries in a fall.",
-                "image": "https://collive.com/wp-content/uploads/2026/11/chaim-sholom-dovber-goldman-obm.jpg",
-                "url": "https://collive.com/chaim-sholom-dovber-goldman-13-obm/",
-                "source": "COLlive",
-                "date": "2026-11-28T22:45:31Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Trump erupts at Fox host for not using ‘SI’ when talking about artificial intelligence",
-                "desc": "Trump has pushed for ‘SI’ since September, when he ordered federal agencies to adopt it in official communications",
-                "image": "https://static.independent.co.uk/2026/11/28/22/2306499008..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-                "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-super-artificial-intelligence-fox-b3093332.html",
-                "source": "The Independent",
-                "date": "2026-11-28T22:45:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Tension mounts in Bagerhat as AL, BNP supporters take stand on both sides of Madhumati river",
-                "desc": "Police fire blank rounds to disperse groups near Abul Khayer Bridge; no direct clash reported",
-                "image": "https://www.thedailystar.net/sites/default/files/styles/social_share/public/2026-11/Bagerhat-web.jpg",
-                "url": "https://www.thedailystar.net/news/politics/news/tension-mounts-bagerhat-al-bnp-supporters-take-stand-both-sides-madhumati-river-4335276",
-                "source": "The Daily Star",
-                "date": "2026-11-28T22:44:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "At risk of losing power, Israel's Netanyahu offers to form unity government with rival",
-                "desc": "Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former ​military chief may be close to forming ​an opposition-backed coalition intent on ousting Netanyahu.",
-                "image": "https://i.cbc.ca/ais/54889fd7-560c-4fe7-bc2b-c1ebf24b2650,1795905215924/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C2560%2C1440%29%3BResize%3D620",
-                "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662",
-                "source": "CBC",
-                "date": "2026-11-28T22:42:26Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Binyamin Netanyahu offers to step aside in unity deal with main rival Gadi Eisenkot",
-                "desc": "Apparent concession reflects pressure the Israeli leader faces as opponents gather momentum to replace him, analysts say",
-                "image": "https://www.irishtimes.com/resizer/v2/QBHAOFLXY7WEOVAPC5UX6XALTE.jpg?smart=true&auth=976efa27604d836826b2d35262fb8acc42dbe797d3c0cb25dd8990dc1801692c&width=1200&height=630",
-                "url": "https://www.irishtimes.com/world/middle-east/2026/11/28/binyamin-netanyahu-offers-to-step-aside-in-unity-deal-with-main-rival-gadi-eisenkot/",
-                "source": "The Irish Times",
-                "date": "2026-11-28T22:40:59Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-02T11:20:57.378772Z"
+    "lastGlobalSync": "2026-12-03T13:52:38.849109Z"
 }
