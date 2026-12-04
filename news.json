@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Woolworths hack: cyber criminal attack compromises personal details of up to 14 million Australians",
+                "desc": "Supermarket chain’s Everyday Rewards app taken offline after data breach as Dan Murphy’s, DoorDash and Monash IVF also reportedly affected by hacks",
+                "image": "https://i.guim.co.uk/img/media/17665005d59fa55e93640c57ab44fd24c7e94c7c/443_0_4425_3541/master/4425.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2890574c990b56849f78dc27734ab2ab",
+                "url": "https://www.theguardian.com/business/2026/dec/04/personal-details-of-up-to-14m-australians-compromised-in-cyber-criminal-hack-on-woolworths",
+                "source": "The Guardian",
+                "date": "2026-12-04T05:27:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "How Warren Buffett made philanthropy the billionaire endgame",
+                "desc": "Buffett donated more than $76bln in Berkshire Hathaway shares after his 2006 pledge",
+                "image": "https://assets.zawya.com/prod/assets/favicon-96x96.fe585125.png",
+                "url": "https://www.zawya.com/en/insights/how-warren-buffett-made-philanthropy-the-billionaire-endgame-2780868",
+                "source": "Zawya",
+                "date": "2026-12-04T05:27:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "BYD Expands Hungary Footprint: Szeged Plant to Start Production in 2027 with Annual Capacity of Up to 300,000 Vehicles",
+                "desc": "BYD announced it is expanding its investment in Hungary. Chairman Wang Chuanfu held talks with Hungarian Prime Minister Peter Magyar to discuss the…",
+                "image": "https://img.biggo.com/mSajBktwun6rwxUsTxaTb5_FgiiLvDWKEbfM3tuuGbg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2YxNDAwMzQ1LTlhY2YtNDk2MS1iMTZkLTJjOWEyMTgwZWMxY18xNzk2MzYyMzQ0X2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/f1400345-9acf-4961-b16d-2c9a2180ec1c",
+                "source": "BigGo Finance",
+                "date": "2026-12-04T05:25:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "South Korea's Central Bank and FSS Warn GDP Could Shrink 2.5% by 2028 If Extreme Weather Strikes",
+                "desc": "South Korea's Bank of Korea, Financial Supervisory Service and Korea Meteorological Administration jointly released the results of a short-term…",
+                "image": "https://img.biggo.com/wWMAnN7iSdSjrogCfbBjL2qCz4HKiFEd9XQLvMY4dh4/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL3N0b2NrX2xpYnJhcnlfY292ZXJzLzIwMjYtMTIvZDRmYjNlMzUtOTg2My00OTg2LWIzZGMtNzgyY2U4ODQyZWJiXzE3OTYzNjIyMDFfZGVmYXVsdC53ZWJw.jpg",
+                "url": "https://finance.biggo.com/news/d4fb3e35-9863-4986-b3dc-782ce8842ebb",
+                "source": "BigGo Finance",
+                "date": "2026-12-04T05:25:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Zero1 customers' personal information affected by data security incident",
+                "desc": "Mobile service provider Zero1 said affected customer details including names, dates of birth, mobile numbers, email addresses and residential addresses.",
+                "image": "https://dam.mediacorp.sg/image/upload/s--ycLcfYbo--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/04/zero1_website.png?itok=JWZ-WHo7",
+                "url": "https://www.channelnewsasia.com/singapore/zero1-cybersecurity-incident-customer-data-affected-6604231",
+                "source": "CNA",
+                "date": "2026-12-04T05:18:03Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Shane Jones claims he supported lending $30m to keep Kaitāia timber mills afloat but was outvoted",
+                "desc": "Caretaker Regional Development Minister Shane Jones says he supported lending up to $30 million to keep Kaitāia's two timber mills afloat but was outvoted by other ministers.",
+                "image": "https://media.rnztools.nz/rnz/image/upload/s--B3pkRjFZ--/t_tohu-badge-facebook/f_auto/q_auto/4JJ8L1O_Bridge_260827_5_jpg",
+                "url": "https://www.rnz.co.nz/news/politics/3007559/shane-jones-claims-he-supported-lending-30m-to-keep-kaitaia-timber-mills-afloat-but-was-outvoted",
+                "source": "RNZ",
+                "date": "2026-12-04T05:16:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Developer Landmark step closer to tracking down more than $19m in missing deposits",
+                "desc": "Developer Landmark alleges only part of the deposits held in trust from almost 300 buyers were transferred to other lawyers as directed after the company changed firms.",
+                "image": "https://live-production.wcms.abc-cdn.net.au/d62e69a1905bab8e429d8dd98ad15391?impolicy=wcms_watermark_news&cropH=3942&cropW=7008&xPos=0&yPos=99&width=862&height=485&imformat=generic",
+                "url": "https://www.abc.net.au/news/2026-12-04/developer-landmark-closer-getting-answers-to-missing-deposits/107462628",
+                "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+                "date": "2026-12-04T05:12:08Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Dharavi redevelopment: Supreme Court dismisses UAE firm's plea against award of tender to Adani",
+                "desc": "A Bench comprising Justices MM Sundresh and PB Varale pronounced the verdict today.",
+                "image": "https://media.assettype.com/barandbench%2F2024-12-20%2Fs6eg16zn%2F05.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+                "url": "https://www.barandbench.com/news/litigation/dharavi-redevelopment-supreme-court-dismisses-uae-firms-plea-against-award-of-tender-to-adani",
+                "source": "Bar and Bench",
+                "date": "2026-12-04T05:11:29Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Man jailed and fined for driving around with device blasting more than 11,000 WhatsApp phishing messages",
+                "desc": "Enticed by the highest salary he had ever been offered in his life, 28-year-old delivery driver Lie Dao Jing accepted a job that promised him \"fast cash\".",
+                "image": "https://dam.mediacorp.sg/image/upload/s--L6Tsedna--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/WhatsApp_Usernames_26287.jpg?itok=6BqWQIlU",
+                "url": "https://www.channelnewsasia.com/singapore/whatsapp-scam-message-crime-6604181",
+                "source": "CNA",
+                "date": "2026-12-04T05:11:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Palmerston North’s Cafe 116 forced to turn customers away after water cut off without notice",
+                "desc": "A Palmerston North cafe has hit out at its council after losing business when its water supply was abruptly cut off. Cafe 116 owner Piyush Dua said they lost...",
+                "image": "https://www.nzherald.co.nz/resizer/v2/JC5DMRQLBNHNHHLADS3B7UDK6Y.png?auth=3a6b6747576d9c7393f64dc7b1ecc58f50453c52241084a36a4d632c22e54331&width=1200&height=675&quality=70&focal=453%2C141&smart=false",
+                "url": "https://www.nzherald.co.nz/business/palmerston-norths-cafe-116-forced-to-turn-customers-away-after-water-cut-off-without-notice/G5MK3JSE2NF6FOIHAUISSYW4EM/",
+                "source": "NZ Herald",
+                "date": "2026-12-04T05:10:11Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "A 21,006-foot gas well in East Texas started out as a hole drilled 67 years ago, and a small oil company reopened it, reamed it wider and cleaned it out nearly 4 miles down, finding 434-degree rock 11",
                 "desc": "Empire Petroleum reopened a Texas gas well first drilled in 1959 and cleaned it out to 21,006 feet for about $4.4 million, logging 434 F rock and gas shows.",
                 "image": "https://www.autonocion.com/us/wp-content/uploads/2026/12/empire-petroleum-pumpjack-texas-dusk.jpg",
@@ -542,99 +632,99 @@
                 "source": "BigGo Finance",
                 "date": "2026-11-29T22:25:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Can Nebius Reach $500 per Share by 2030?",
-                "desc": "Nebius has a clear path to 100% year-over-year revenue growth for multiple years, and GAAP profitability may arrive sooner than people expect.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa533dc9cb96847533fce0fefa87c30eb7f0ce7b2-2560x1439.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/11/29/can-nebius-reach-usd500-per-share-by-2030/",
-                "source": "The Motley Fool",
-                "date": "2026-11-29T13:36:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "SharpLink's Chalom Sees Ether, Bitcoin Rebound Once Anthropic IPO Cash Drain Ends",
-                "desc": "SharpLink CEO Joseph Chalom expects Ethereum and Bitcoin to rally once liquidity normalizes after the Anthropic IPO, arguing that investors have been…",
-                "image": "https://img.biggo.com/pvTLrr_5EHibHna7_gH58eJ4qhxJAw9rJzYUztyU73o/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExLzVhMmIzNTBiLWRlZWQtNDJmYS1iZjBiLTM0NjQxOTczZmE3Zl8xNzk1OTU5NDkwX2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/5a2b350b-deed-42fa-bf0b-34641973fa7f",
-                "source": "BigGo Finance",
-                "date": "2026-11-29T13:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "WhatsApp to introduce eSIM service for international travellers",
-                "desc": "WhatsApp has announced plans to introduce an eSIM service that will allow users travelling abroad to buy and install mobile data plans directly through the messaging platform.",
-                "image": "https://cdn.punchng.com/wp-content/uploads/2026/11/29143001/Whatsapp4_1795959001-1200x630.webp",
-                "url": "https://punchng.com/whatsapp-to-introduce-esim-service-for-international-travellers/",
-                "source": "Punch Newspapers",
-                "date": "2026-11-29T13:33:57Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ghana digital payment disruptions: Ghanaians express frustration ova inability to assess online transactions as banks experience downtime",
-                "desc": "Bank customers for Ghana dey frustrated ova digital shutdown wey affect online transaction and oda tins.",
-                "image": "https://ichef.bbci.co.uk/news/1200/branded_pidgin/2159/live/cce26390-eb91-11f1-a094-5fdc692f3e33.png",
-                "url": "https://www.bbc.com/pidgin/articles/cjn50qg7pd1po",
-                "source": "BBC",
-                "date": "2026-11-29T13:29:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "XRP Ledger's Privacy Upgrade Stalls at 62.86% as Validators Withhold Seven Votes",
-                "desc": "ConfidentialTransfer, the XRP Ledger amendment that would add encrypted, selectively disclosable transactions, holds 22 of 35 trusted validator votes,…",
-                "image": "https://img.biggo.com/vC86th8eedR2wLkUKpY6FSUnUCZEJeeUVlUOHrcagio/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2MzZDhiMGYzLTg1NmMtNDYyZi1hNTYwLWM0M2FlZGQxMDIzY18xNzk1OTU4OTIwX2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/c3d8b0f3-856c-462f-a560-c43aedd1023c",
-                "source": "BigGo Finance",
-                "date": "2026-11-29T13:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "1, Moving Reactor Closer to Body to Cut Weight — BigGo Finance",
-                "desc": "NASA on November 24, 2026, disclosed design changes and an operating plan for its reactor-equipped interplanetary spacecraft \"SR-1 Freedom.\" The…",
-                "image": "https://img.biggo.com/Fzx1aWPqj7C9PCCv-za6PBAKZfaKx9Ya087nVbWPREo/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2EyYzc3YTk4LWJiZjUtNGY1Mi04ZjdiLTVjOGZlMmRmNGUzYV8xNzk1OTU5MDU0X2RlZmF1bHQud2VicA.jpg",
-                "url": "https://finance.biggo.com/news/a2c77a98-bbf5-4f52-8f7b-5c8fe2df4e3a",
-                "source": "BigGo Finance",
-                "date": "2026-11-29T13:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "2027 outlook as Canada's Big Six report Q4 results",
-                "desc": "The outlook for next year is likely to be a focal point for investors as fourth-quarter earnings reports start rolling in from Canada’s largest lenders this week.",
-                "image": "https://www.cp24.com/resizer/v2/HDLBBQPNIQQJJRBBYQFXLJ3BFI.jpg?smart=true&auth=a2ec9b8e263795cd4dc38c3df5819cbd632a1629fbb5afb98d8b4231ef57d645&width=1200&height=630",
-                "url": "https://www.cp24.com/news/canada/2026/11/29/analysts-expect-capital-markets-softness-in-bank-earnings-outlooks-in-focus/",
-                "source": "CP24",
-                "date": "2026-11-29T13:23:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Great News for Tesla Investors (and Why Its Robotaxi Service Could Hugely Scale Up in 2027)",
-                "desc": "The early release of its v15 full self-driving software to consumers is a major win for Tesla and signals that the software is in place for a robotaxi ramp-up.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc04f487d4ad8c1ecbd42b1807cf400ce29be876c-3840x2160.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/11/29/great-news-for-tesla-investors-and-why-its-robotaxi-could-hugely-scale-up-in-2027/",
-                "source": "The Motley Fool",
-                "date": "2026-11-29T13:15:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Michael Dell sends, 'We can do better America' message on Trump Accounts; says: Over 90% of the 25 million investment accounts Susan and I funded are ...",
-                "desc": "Dell Technologies founder Michael Dell has issued a fresh appeal to the American parents to activate the government-backed Trump Accounts for their",
-                "image": "https://static.toiimg.com/thumb/msid-136268105,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-sends-we-can-do-better-america-message-on-trump-accounts-says-over-90-of-the-25-million-investment-accounts-susan-and-i-funded-are-/articleshow/136268074.cms",
-                "source": "The Times of India",
-                "date": "2026-11-29T13:14:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How to file claim before deadline",
-                "desc": "GoodRx users may be eligible for money from a class-action settlement, and the deadline to file is coming up. Here's what to know.",
-                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/18/USAT/92841037007-getty-images-2058799987.jpg?crop=2997,1686,x0,y0&width=2997&height=1686&format=pjpg&auto=webp",
-                "url": "https://www.usatoday.com/story/money/personal-finance/income/2026/11/29/goodrx-settlement-claim-deadline-money/92955645007/",
-                "source": "USA Today",
-                "date": "2026-11-29T13:12:23Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Galaxy A07 5G vs Redmi 15 5G: Updates or Battery?",
+                "desc": "Galaxy A07 5G vs Redmi 15 5G in 2026: Redmi is ₹4,500 cheaper with a sharper screen and 7,000mAh, but Samsung's updates run about 2.4 years longer.",
+                "image": "https://memeburn.com/wp-content/uploads/2026/12/Galaxy-A07-5G-vs-Redmi-15-5G-Redmi-Gives-You-a-Better-Phone-for-₹4500-Less.-Samsung-Keeps-It-Updated-Years-Longer.jpg",
+                "url": "https://memeburn.com/galaxy-a07-5g-vs-redmi-15-5g/",
+                "source": "Memeburn",
+                "date": "2026-12-04T05:25:40Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Inch QHD Gaming Monitor With 200Hz Refresh at $180 — BigGo Finance",
+                "desc": "Japannext has launched the JN-IPS27G200Q, a 27-inch QHD gaming monitor with a 200Hz peak refresh rate, 1ms MPRT response time and HDR support, priced…",
+                "image": "https://img.biggo.com/DQcdhvx028bZLP4bHfi0A2JVt7VxO3GT-aHuQRzcxG4/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzVkNzA5ZDc3LWQzYWMtNDFmZC1iZDQ2LTljYzk4Y2MyNTA4ZV8xNzk2MzYyMTE4X2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/5d709d77-d3ac-41fd-bd46-9cc98cc2508e",
+                "source": "BigGo Finance",
+                "date": "2026-12-04T05:25:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "HEMT: High Electron Mobility Transistor Explained",
+                "desc": "What a HEMT is: the 2DEG channel, AlGaN/GaN structure, HEMT vs MOSFET, normally-off routes and how trapping is measured, from a 2021 review.",
+                "image": "https://casrai.org/api/og?title=HEMT%3A%20High%20Electron%20Mobility%20Transistor%20Explained&eyebrow=Guide&type=guide",
+                "url": "https://casrai.org/guides/hemt",
+                "source": "CASRAI",
+                "date": "2026-12-04T05:19:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "SSIM: Structural Similarity Index, Formula & PSNR",
+                "desc": "SSIM explained: the formula, a worked example, how it differs from PSNR, what a good score is, and the scikit-image settings that match Wang et al. (2004).",
+                "image": "https://casrai.org/api/og?title=SSIM%3A%20Structural%20Similarity%20Index%2C%20Formula%20%26%20PSNR&eyebrow=Guide&type=guide",
+                "url": "https://casrai.org/guides/ssim",
+                "source": "CASRAI",
+                "date": "2026-12-04T05:16:57Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Update now! Hackers already targeting critical JetBrains TeamCity vulnerability",
+                "desc": "JetBrains disclosed CVE-2026-136858 on 3 December – it only took hackers a day to reverse-engineer it and begin exploitation.",
+                "image": "https://res.cloudinary.com/momentum-media-group-pty-ltd/image/upload/v1716946461/Cyber%20Daily/system-hacked-alert-csc_jz37mr.jpg",
+                "url": "https://www.cyberdaily.au/security/14538-update-now-hackers-already-targeting-critical-jetbrains-teamcity-vulnerability",
+                "source": "Cyber Daily",
+                "date": "2026-12-04T05:04:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The new McLaren McL 820 ‘series supercar’ will get a V6 engine, not a V8",
+                "desc": "And it’ll also get a hardcore version with ‘more downforce’ and ‘a wing’",
+                "image": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/d61e04fabb1fd505da1733e90598553e/18286-monterey-p50-2_0.jpg?w=1280&h=720",
+                "url": "https://www.topgear.com/car-news/supercars/new-mclaren-mcl-820-series-supercar-will-get-a-v6-engine-not-a-v8",
+                "source": "Top Gear",
+                "date": "2026-12-04T05:03:18Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Samsung Galaxy S27 series prices for Europe leak",
+                "desc": "The Ultra is tipped to start at about the same price as the iPhone 18 Pro Max. Today a new leak has detailed the rumored specs and Greek prices for...",
+                "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-family-prices-leak/-952x498w6/gsmarena_000.jpg",
+                "url": "https://www.gsmarena.com/samsung_galaxy_s27_series_specs_and_pricing_details_leak-news-75764.php",
+                "source": "GSMArena.com",
+                "date": "2026-12-04T05:02:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Elta: Defy All Gods Featured at PC Gaming Show With New Gameplay Trailer Ahead of February 2 Release on PC, PlayStation & Xbox",
+                "desc": "Watch how your dragon-god companion influences combat and platforming in this action-packed blend of brawling and Metroidvania adventure",
+                "image": "https://www.enduins.com/wp-content/uploads/2026/12/ss_98ff27b1a174a2fb40de54f314504db30d2d81cb.1920x1080.jpg",
+                "url": "https://www.enduins.com/news/elta-defy-all-gods-featured-at-pc-gaming-show-with-new-gameplay-trailer-ahead-of-february-2-release-on-pc-playstation-xbox",
+                "source": "Enduins",
+                "date": "2026-12-04T04:51:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "WhatsApp Toughens Username Keys to Block Strangers",
+                "desc": "WhatsApp is testing a stronger version of its username key feature, upgrading the codes from a four-digit numeric PIN to a six-character alphanumeric key that is far harder for strangers to guess. The change, spotted by WABetaInfo, is reaching beta testers on both iOS and Android.",
+                "image": "https://s.yimg.com/lo/mysterio/api/4da652b9bbb71f49e8ccc4272918c2af65322f593cb94f7cfd826442c442edea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fce_sphere_718%2F101eaf37e68ad36a6f9bb9f477febd2d.jpg_up.jpg",
+                "url": "https://tech.yahoo.com/social-media/articles/whatsapp-toughens-username-keys-block-045000996.html",
+                "source": "Yahoo Tech",
+                "date": "2026-12-04T04:50:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Fabrication of an aspheric artificial compound eye via surface-tension-assisted 3D printing for intelligent photovoltaic inspection",
+                "desc": "Contaminant deposits on photovoltaic module surfaces significantly reduce photovoltaic conversion efficiency and pose potential operational safety hazards. However, existing visual inspection systems are often constrained by the inherent trade-off between field of view and equipment size. Artificial compound eye vision systems offer a potential route to compact, wide-field imaging. However, existing manufacturing processes struggle to balance high surface freedom with low production costs: precision machining delivers high accuracy but is costly and time-consuming, unsuitable for mass production; while cost-efficient fabrication like traditional thermal reflow struggles to fabricate complex aspheric compound eye structures. To address this challenge, this study proposes a hybrid manufacturing method combining Digital Light Processing printing with surface tension leveling. This approach enables the fabrication of aspheric artificial compound lenses with high design freedom. The method first employs Digital Light Processing technology to rapidly prototype a master mold featuring complex aspheric arrays. Subsequently, a non-contact spray post-processing technique based on fluid dynamics is introduced. This process uses liquid surface tension and gravity to attenuate the micrometer-scale staircase features inherent in 3D printing while retaining the macroscopic aspheric geometry, thereby reducing staircase-related texture and scattering. Compound-eye lenses with reduced staircase-related surface texture were subsequently replicated through secondary polydimethylsiloxane (PDMS) molding and Norland Optical Adhesive 63 (NOA63) UV-curable injection molding. Experimental characterization showed a measured diagonal field of view of 112.2° and reduced staircase-related surface texture after post-processing; the mean profile-form RMS error was 1.31 ± 0.07 μm. For a laboratory-scale proof-of-concept evaluation, images acquired with the compound-eye lens were analyzed using YOLO-based object-detection models for photovoltaic-soiling detection. On a held-out laboratory test set comprising primarily images of simulated contaminants, the YOLO11n baseline achieved an mAP50 of 99.4%, whereas the final StarNet+LSCD configuration achieved an mAP50 of 99.3% with 1.7 M parameters and 4.2 GFLOPs. These results demonstrate the feasibility of applying YOLO-based analysis to compound-eye images under controlled conditions; however, they do not constitute evidence of on-device implementation or fully validated outdoor photovoltaic-inspection performance. Preliminary semi-outdoor images acquired under natural daylight were evaluated using the same analysis procedure and were used solely to assess feasibility under less controlled illumination. Furthermore, a calibrated laboratory experiment provided proof-of-concept motion tracking and velocity estimation using spatiotemporal correlations between adjacent ommatidia. This work provides a potential technical pathway for low-cost, customizable replication of compact wide-field sensing devices.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41378-026-01472-1/MediaObjects/41378_2026_1472_Figa_HTML.png",
+                "url": "https://www.nature.com/articles/s41378-026-01472-1?error=cookies_not_supported&code=a9c960cf-8bc2-4c4d-98c7-413c05dea8f6",
+                "source": "Nature",
+                "date": "2026-12-04T04:45:15Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "16mm f/2.8 VR Ultrawide",
                 "desc": "Nikon NIKKOR Z DX 8-16mm f/2.8 VR ultrawide-angle zoom lens with a constant f/2.8 aperture for APS-C mirrorless cameras.",
@@ -1174,99 +1264,99 @@
                 "source": "7NEWS",
                 "date": "2026-11-29T21:56:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Binance apps now warn iPhone users about DarkSword: how to check your phone",
-                "desc": "iPhone users running iOS 18.4 to 18.7 will now see a security warning inside Trust Wallet, CoinMarketCap, Pancake, BNB Chain and Binance Wallet, Binance founder Changpeng Zhao said on Saturday, because a hacking kit called DarkSword targets exactly those phones.For holders, the risk is simple and t…",
-                "image": "https://s.tradingview.com/static/images/illustrations/news-story.jpg",
-                "url": "https://www.tradingview.com/news/99Bitcoins:b41102b16094b:0-binance-apps-now-warn-iphone-users-about-darksword-how-to-check-your-phone/",
-                "source": "TradingView",
-                "date": "2026-11-29T13:33:55Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "GTA 6 Uses Up PS5 Controller Battery Faster Than Other Games",
-                "desc": "Tests show that GTA 6 drains the PS5 DualSense battery twice as fast as other games, lasting just 4 hours and 30 minutes per charge.",
-                "image": "https://cdn.mp1st.com/2026/11/gta-6-dualsense.jpg",
-                "url": "https://mp1st.com/news/gta-6-uses-up-ps5-controller-battery-faster-than-other-games",
-                "source": "MP1st",
-                "date": "2026-11-29T13:31:18Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Implanted BrainGate Arrays Kept Recording Brain Signals for up to 7.3 Years in 14 People With Paralysis",
-                "desc": "A Nature Medicine review of 20 BrainGate participants found implanted Utah arrays recorded usable signals for up to 7.3 years, with modest average declines but substantial variation.",
-                "image": "https://d.medicaldaily.com/en/full/489228/implanted-braingate-arrays-kept-recording-brain-signals.jpg",
-                "url": "https://www.medicaldaily.com/braingate-implants-brain-signals-paralysis-7-years-481832",
-                "source": "Medical Daily",
-                "date": "2026-11-29T13:31:09Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "What You Should Check If Gmail Isn't Working On Your Android Phone",
-                "desc": "Your inbox isn’t ghosting you...probably.",
-                "image": "https://www.engadget.com/img/gallery/what-you-should-check-if-gmail-isnt-working-on-your-android-phone/l-intro-1795198574.jpg",
-                "url": "https://www.engadget.com/2326079/gmail-not-working-on-android-what-check/",
-                "source": "Engadget",
-                "date": "2026-11-29T13:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Amazon's Alexa Tablets are this year's can't-miss Black Friday deal",
-                "desc": "Starting at just $130, this year's Alexa Tablets replace Amazon's previous efforts with new designs and full Play Store support.",
-                "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/alexa-tablet-12-pro-07.jpg?quality=82&strip=all&resize=1200,628",
-                "url": "https://9to5google.com/2026/11/29/amazon-alexa-tablet-black-friday-2026-deals/",
-                "source": "9to5Google",
-                "date": "2026-11-29T13:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Sony's PS5 Controller Brings Haptics and Adaptive Triggers for Pocket Change",
-                "desc": "Off-brand controllers just lost their only real argument.",
-                "image": "https://gizmodo.com/app/uploads/2024/11/dualsense-ps5-controller.jpg",
-                "url": "https://gizmodo.com/no-name-price-real-dualsense-sonys-ps5-controller-brings-haptics-and-adaptive-triggers-for-pocket-change-2000846499",
-                "source": "Gizmodo",
-                "date": "2026-11-29T13:23:53Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "I can't believe the incredible Dell XPS 13 is just $499 for Cyber Monday - I've found the best deal in computing this weekend, but you MUST be quick!",
-                "desc": "Dell's new XPS 13 for 2026 is just $499 right now for Cyber Monday, which I'm pretty sure makes this the best deal in computing while stocks last!",
-                "image": "https://cdn.mos.cms.futurecdn.net/eomrPSBqk53vG2cHJZwxPM-2560-80.jpg",
-                "url": "https://www.windowscentral.com/hardware/dell/i-cant-believe-the-incredible-dell-xps-13-is-just-usd499-for-cyber-monday-ive-found-the-best-deal-in-computing-this-weekend-but-you-must-be-quick",
-                "source": "Windows Central",
-                "date": "2026-11-29T13:19:50Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-                "desc": "If you're due an upgrade, you need to check out these tempting Black Friday phone deals. Shop deals on iPhone, Samsung Galaxy phone, Google Pixel, and more.",
-                "image": "https://media.wired.com/photos/6afde765a3ba61ac1ff46232/191:100/w_1280,c_limit/The-Best-Early-Black-Friday-Phone-Deals.jpg",
-                "url": "https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/",
-                "source": "WIRED",
-                "date": "2026-11-29T13:15:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How To Free Up Space In Your Microsoft OneDrive Storage",
-                "desc": "It's worth taking a look and making sure big files aren't cluttering up your OneDrive.",
-                "image": "https://www.engadget.com/img/gallery/how-to-free-up-space-in-your-microsoft-onedrive-storage/l-intro-1795193343.jpg",
-                "url": "https://www.engadget.com/2326076/how-to-free-space-microsoft-onedrive-storage/",
-                "source": "Engadget",
-                "date": "2026-11-29T13:15:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Midwifery Journal: Scope, Metrics and Search",
-                "desc": "Explore the Midwifery journal publishing landscape: Elsevier indexing records, submission steps, comparative metrics, and research midwife roles in 2026.",
-                "image": "https://casrai.org/api/og?title=Midwifery%20Journal%3A%20Scope%2C%20Metrics%20and%20Search&eyebrow=Guide&type=guide",
-                "url": "https://casrai.org/guides/midwifery-journal",
-                "source": "CASRAI",
-                "date": "2026-11-29T13:15:00Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "The post WWII era: A brave new world of new nations",
+                "desc": "From India's bloody Partition and Africa's liberation struggles to Singapore's economic ascent and Congo's institutional collapse, post-war decolonisation redrew the world. But winning independence proved far easier than securing the freedom, prosperity and self-determination it promised",
+                "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/16_big_picture_updated_copy.png",
+                "url": "https://www.tbsnews.net/features/big-picture/post-wwii-era-brave-new-world-new-nations-1622871",
+                "source": "The Business Standard",
+                "date": "2026-12-04T05:25:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hong Kong court finds ex-husband and in-laws guilty of influencer Abby Choi’s murder",
+                "desc": "The verdict comes nearly four years after the discovery of parts of her dismembered body in the city",
+                "image": "https://i.guim.co.uk/img/media/962d506f4d063080e6b467704b3ebd5f23760cd7/0_29_816_653/master/816.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f41141d0fd3670deb80f990c5d913db6",
+                "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois",
+                "source": "The Guardian",
+                "date": "2026-12-04T05:24:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Expert report blames HABAŞ management for deaths of 19 workers as company fires protesters",
+                "desc": "The experts’ report shows that company management bears primary responsibility for the explosion and the deaths.",
+                "image": "https://www.wsws.org/asset/249c1fde-6972-40e1-9836-d9593d365012?rendition=1600x900",
+                "url": "https://www.wsws.org/en/articles/2026/12/04/qevj-d04.html",
+                "source": "World Socialist Web Site",
+                "date": "2026-12-04T05:20:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "New York Subway Horror: Boy, 12, Stomps On Chef's Head, Leaves Him Paralysed",
+                "desc": "The brutal assault took place on the eve of Thanksgiving and the victim has been left fighting for life.",
+                "image": "https://c.ndtvimg.com/2026-12/igwad0c5h_chinese-immigrant-thrashed-in-us_625x300_04_December_26.jpeg",
+                "url": "https://www.ndtv.com/world-news/new-york-subway-horror-boy-12-stomps-chefs-head-leaves-him-brain-dead-12415683",
+                "source": "NDTV",
+                "date": "2026-12-04T05:15:56Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Heart-stopping moment hero passerby drags unconscious motorcyclist off railway tracks",
+                "desc": "A man has narrowly escaped death after knocking himself out on a safety barrier as he tried to cross a set of train tracks on his scooter in Vietnam.",
+                "image": "https://content.api.news/v3/images/bin/d0fd48d57106f7f95a831bbdf15da53b",
+                "url": "https://www.news.com.au/travel/travel-updates/incidents/shocking-moment-speeding-train-narrowly-misses-knockedout-scooter-rider-in-vietnam/news-story/6834dc6e235424636ea0fbcfd5c60443",
+                "source": "News.com.au",
+                "date": "2026-12-04T05:15:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Africa: Land, Power and the Unfinished Promise of South Africa's Future",
+                "desc": "Land reform that supports cohesion must also accommodate the non-economic meanings of land and build land-based citizenship within the enduring framework of the Constitution.",
+                "image": "https://cdn.allafrica.com/static/images/structure/aa-logo-rgba-no-text-square.png",
+                "url": "https://allafrica.com/stories/202612040017.html",
+                "source": "allAfrica.com",
+                "date": "2026-12-04T05:15:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Man shot dead ‘execution-style’ inside pub in broad daylight",
+                "desc": "Police have locked down the area after the man was shot dead just before midday",
+                "image": "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/7260174.jpg",
+                "url": "https://www.express.co.uk/news/world/2271547/man-shot-dead-inside-pub",
+                "source": "Daily Express",
+                "date": "2026-12-04T05:13:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "[Column] Jeremiah Rogito: Making TVETs engines of green growth",
+                "desc": "In Kenya alone more than one million young people enter the labour market and only about 35 percent are absorbed into formal jobs.",
+                "image": "https://africabusinesscommunities.com/Images/Key Persons/jeremiah-rogito-agra-marketing-report-one.webp",
+                "url": "https://africabusinesscommunities.com/agribusiness/column-jeremiah-rogito-making-tvets-engines-of-green-growth/",
+                "source": "Africa Business Communities",
+                "date": "2026-12-04T05:12:51Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Bangladesh does what Islamic nations haven't with Arabic Kalima Tayyaba in offices, schools",
+                "desc": "Bangladesh Prime Minister Tarique Rahman has ordered the display of the Kalima Tayyaba, the Islamic declaration of faith, in Arabic across government and semi-government offices, educational institutions and diplomatic missions abroad. No other Muslim-majority country, including the Taliban-ruled Afghanistan, appears to have issued a comparable nationwide directive.",
+                "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/bangladesh-government-issued-to-directive-to-display-the-kalima-tayyibah-in-arabic-on-the-instruct-045401342-16x9_0.png?VersionId=3vQedemC2UvM8tEq71jWItJYdrMG5AEV",
+                "url": "https://www.indiatoday.in/world/story/bangladesh-kalima-tayyaba-arabic-declaration-tarique-rahman-government-first-islam-nation-itspc-3053593-2026-12-04",
+                "source": "India Today",
+                "date": "2026-12-04T05:12:36Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "old daughter suffers abuse in horrifying Childline account",
+                "desc": "Childline receives more than 32 contacts a week in relation to sexual, physical and emotional abuse",
+                "image": "https://i2-prod.irishmirror.ie/article31389100.ece/ALTERNATES/s1200d/1_450010483jpgSilhouette-of-child-playing-video-games-in-darkened-room.jpg",
+                "url": "https://www.irishmirror.ie/news/irish-news/mother-regularly-rapes-son-14-37941385",
+                "source": "Irish Mirror",
+                "date": "2026-12-04T05:10:52Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Rabat claims first place in ranking of Africa’s 30 Most Attractive Cities",
                 "desc": "Rabat tops the list of the 30 most attractive African cities in 2026.",
@@ -1806,98 +1896,8 @@
                 "source": "Anadolu Ajansı",
                 "date": "2026-11-29T22:07:05Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Strong industry engagement marks successful Propak Cape in Cape Town",
-                "desc": "A successful three-day Propak Cape brought together local and international suppliers, industry professionals and buyers across the packaging, processing, plastics, printing and labelling sectors… With more than 200 exhibitors showcasing the latest machinery, technologies and solutions, the exhibition floor was alive with activity. Visitors had...",
-                "image": "https://www.foodstuffsa.co.za/wp-content/uploads/Propak-Cape-2026-Final.jpg",
-                "url": "https://www.foodstuffsa.co.za/strong-industry-engagement-marks-successful-propak-cape-in-cape-town/",
-                "source": "FOODStuff SA",
-                "date": "2026-11-29T13:37:40Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Iran says 2 'violating’ oil tankers hit sea mines, catch fire in Strait of Hormuz",
-                "desc": "- Islamic Revolutionary Guard Corps warns vessels to avoid ‘relying on false promises made by (US) CENTCOM commanders’ - Anadolu Agency",
-                "image": "https://cdnuploads.aa.com.tr/uploads/enerjiterminali/Contents/2026/11/29/thumbs_b_c_8d2f5e9322e326b1c54e7fc86a0e0fa0.jpg?v=154134",
-                "url": "https://www.aa.com.tr/en/energy/general/iran-says-2-violating-oil-tankers-hit-sea-mines-catch-fire-in-strait-of-hormuz/61295",
-                "source": "Anadolu Ajansı",
-                "date": "2026-11-29T13:37:07Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Saudi-led coalition strikes Houthi targets amid threats to ports",
-                "desc": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
-                "image": "https://image.cnbcfm.com/api/v1/image/108560386-1795956889812-gettyimages-1258300595-YEMEN-HODEIDAH-DECAYING_SUPER_OIL_TANKER-UN_VESSEL-RESCUE_PREPARATION.jpeg?v=1795959062&w=1920&h=1080",
-                "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-                "source": "CNBC",
-                "date": "2026-11-29T13:36:33Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "China's Dongfeng Landing Site deploy tailored medical vehicles to welcome returning Shenzhou-23 astronauts",
-                "desc": "Ground support teams at China's Dongfeng Landing Site have deployed specially customized medical mon",
-                "image": "https://image.bastillepost.com/640x/wp-content/uploads/global/2026/11/8510637_1795962856003_a_FB.jpg",
-                "url": "https://www.bastillepost.com/global/article/6406284-chinas-dongfeng-landing-site-deploy-tailored-medical-vehicles-to-welcome-returning-shenzhou-23-astronauts",
-                "source": "巴士的報",
-                "date": "2026-11-29T13:36:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Musk Who Could Have Worked Miracles",
-                "desc": "Alex Gibney’s new documentary about Elon Musk shows the danger of technological advance without moral intelligence.",
-                "image": "https://cdn.lareviewofbooks.org/unsafe/fit-in/1200x0/filters:format(jpeg):quality(75)/https%3A%2F%2Fassets.lareviewofbooks.org%2Fuploads%2FMusk%20poster.jpg",
-                "url": "https://lareviewofbooks.org/article/elon-musk-alex-gibney-documentary-tesla-moral-intelligence/",
-                "source": "Los Angeles Review of Books",
-                "date": "2026-11-29T13:34:46Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Niger’s military govt sanctions Chinese oil giant",
-                "desc": "China National Petroleum Corporation had missed a deadline to honour an accord made in May to increase oil production and exports.",
-                "image": "https://www.freemalaysiatoday.com/cdn-cgi/image/quality=80,format=auto,fit=cover,dpr=1,width=1200,height=630,gravity=center/https://media.freemalaysiatoday.com/wp-content/uploads/2018/08/cnpc-reuters1.jpg",
-                "url": "https://www.freemalaysiatoday.com/category/business/2026/11/29/niger-s-military-govt-sanctions-chinese-oil-giant",
-                "source": "Free Malaysia Today",
-                "date": "2026-11-29T13:33:34Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Hichilema, Tshisekedi Hold Talks On Energy, Mining, Trade And Regional Integration",
-                "desc": "PRESIDENT Hakainde Hichilema held closed-door bilateral talks with Democratic Republic of Congo President Felix Antoine Tshisekedi Tshilombo on Saturday at the Royal Livingstone Hotel. This is according to a press statement issued by Mr. Clayson Hamasaka, Special Assistant to the President for Press and Public Relations. The talks focused on turning the long-standing relationship between",
-                "image": "https://www.mwebantu.com/wp-content/uploads/2026/11/FB_IMG_1795955374346-scaled.jpg",
-                "url": "https://www.mwebantu.com/hichilema-tshisekedi-hold-talks-on-energy-mining-trade-and-regional-integration/",
-                "source": "Mwebantu",
-                "date": "2026-11-29T13:32:03Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Two friends started playing chess on mountain tops. Now, they've broken a world record",
-                "desc": "Two Americans are the new kings of the mountain of high altitude chess.",
-                "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-                "url": "https://www.npr.org/2026/11/29/nx-s1-6054071/two-friends-started-playing-chess-on-mountain-tops-now-theyve-broken-a-world-record",
-                "source": "NPR",
-                "date": "2026-11-29T13:31:11Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Clashes erupt in Albania’s capital as protesters call for Prime Minister Edi Rama to resign",
-                "desc": "The protest began peacefully, but small groups of masked protesters broke away and began smashing windows.",
-                "image": "https://static.ffx.io/images/$zoom_0.3026%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_95/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9df56391db785f5945fd8ab5a73178e12b5ebdd5",
-                "url": "https://www.nine.com.au/world-news/uk-europe/clashes-erupt-in-albania-s-capital-as-protesters-call-for-prime-minister-edi-rama-to-resign-20261130-p61i9r.html",
-                "source": "Nine.com.au",
-                "date": "2026-11-29T13:30:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Eisenkot, Netanyahu hold talks: Can they agree on a unity government?",
-                "desc": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
-                "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261129__D8XT3T3__v1__HighRes__FilesComboIsraelPoliticsGovernmentTalks-1795945268.jpg?resize=1920%2C1440",
-                "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government",
-                "source": "Al Jazeera",
-                "date": "2026-11-29T13:30:13Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-04T08:30:32.485442Z"
+    "lastGlobalSync": "2026-12-04T17:27:54.594906Z"
 }
