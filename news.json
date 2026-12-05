@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "A technical proof-of-concept study of training and evaluating machine learning models on quantitative cardiac magnetic resonance registry data",
+                "desc": "Automated quantification in cardiac magnetic resonance (CMR) now enables the objective assessment of cardiac dimensions, function, and myocardial blood flow (MBF) metrics in routine clinical practice. These structured quantitative data in combination with clinical data provide an opportunity for machine learning (ML)-based techniques to support CMR reading. Technical proof-of-concept of ML model-based classification of normal vs. abnormal CMR exams using quantitative CMR real-world registry data. We analyzed data from the Stuttgart Registry for Myocardial Perfusion. Among 2064 CMR studies acquired between February 2023 and October 2025, 2008 unique patients with complete clinical and CMR data were included in the analysis. The main diagnosis from clinical expert readers served as reference label. After preprocessing and feature selection, 164 features were used to train ML models. Performance of four different ML models was evaluated (Random Forest (RF), eXtreme Gradient Boosting (XGB), Histogram-based Gradient Boosting Classifier (HGBC), and Tabular Prior-Data fitted Network (TabPFN)) using the mean area under the ROC curve (auROC), as well as the F1 score and Brier score. Feature importance in the TabPFN model was estimated based on SHAP values. Of the 2008 included patients, 1153 (57.4%) had normal and 855 (42.6%) had abnormal CMR findings. TabPFN showed the best overall performance, achieving a mean auROC of 0.84 (± 0.024), F1 score of 0.707 (± 0.031), Brier score of 0.154 (± 0.012), calibration intercept of -0.013 (± 0.117) and slope of 1.016 (± 0.17). The most predictive features included established measures of cardiac structure and function (e.g. left ventricular volumes and ejection fraction, myocardial wall thickness), as well as symptoms (e.g. chest pain characteristics) and MBF variables (e.g. segmental SMBF). In this proof-of-concept study, ML models applied to real-world, structured, quantitative CMR data allowed discrimination between normal and abnormal findings with good overall performance. These findings support the feasibility of ML-assisted assessment and interpretation of CMR based on integrated clinical and imaging variables. Further studies should focus on refinement, external validation, and clinical evaluation.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-73645-x/MediaObjects/41598_2026_73645_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41598-026-73645-x?error=cookies_not_supported&code=6c020a53-9f01-4fa4-814e-614bf52cc1e6",
+                "source": "Nature",
+                "date": "2026-12-04T12:09:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Landlords threaten legal action over rental database",
+                "desc": "The NRLA has given MHCLG until 11th December to respond substantively before it considers urgent legal proceedings.",
+                "image": "https://thenegotiator.co.uk/wp-content/uploads/2026/09/Landlord-register-5.jpg",
+                "url": "https://thenegotiator.co.uk/news/regulation-law-news/landlords-threaten-legal-action-over-rental-database/",
+                "source": "The Negotiator",
+                "date": "2026-12-04T12:05:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+                "desc": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12ad60-1796386144.jpg?resize=1920%2C1440",
+                "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+                "source": "Al Jazeera",
+                "date": "2026-12-04T12:05:38Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sitka Gold $58m financing as AngloGold becomes shareholder",
+                "desc": "Sitka Gold has completed an C$83.3m ($58.4m) financing, issuing common shares that resulted in AngloGold Ashanti becoming a key shareholder with a 15% interest in the company on a non-diluted basis.",
+                "image": "https://www.mining-technology.com/wp-content/uploads/sites/19/2026/12/MT-5-4Dec-shutterstock_2696143075.jpg",
+                "url": "https://www.mining-technology.com/news/sitka-gold-58m-financing-anglogold-shareholder/",
+                "source": "Mining Technology",
+                "date": "2026-12-04T12:05:33Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Shanghai Party Secretary Chen Jining Falls From Power; StepFun and Infinigence Said to Halt Hong Kong IPOs",
+                "desc": "After the Central Commission for Discipline Inspection announced on November 24 that Shanghai Party Secretary Chen Jining was under investigation on…",
+                "image": "https://img.biggo.com/wlmb4WQVixlHp3tgp5oJDX1PHvOml4goVF9xPMLRVJ0/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzhmMzRiOGFiLTc2NWYtNDZiMi1iZDdhLTIwZWVhMmM3OThlOV8xNzk2Mzg2MzU1X2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/8f34b8ab-765f-46b2-bd7a-20eea2c798e9",
+                "source": "BigGo Finance",
+                "date": "2026-12-04T12:05:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Bitcoin drops below $50,000 for the first time in 2 years",
+                "desc": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+                "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080",
+                "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+                "source": "CNBC",
+                "date": "2026-12-04T12:04:29Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ghana's central bank limits withdrawals following string of cyberattacks",
+                "desc": "Governments and Big Tech have urged organizations worldwide to step up their cyber defenses.",
+                "image": "https://s.yimg.com/lo/mysterio/api/8023950e44743f593d7535f3ac8aa88078ef46bebdebcc8a9db00f06c3cc96e6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsemafor_310%2Fbf33a77a9f6eab754ebde17381c1313c.jpg",
+                "url": "https://www.yahoo.com/news/world/articles/ghanas-central-bank-limits-withdrawals-120103568.html",
+                "source": "Yahoo",
+                "date": "2026-12-04T12:01:03Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Takeaways from Jensen Huang’s hearing and November jobs report could seal Fed rate hike: Morning Rundown",
+                "desc": "Senators questioned Jensen Huang over what he knew about Nvidia’s operations and his affair with an alleged Chinese asset.",
+                "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261203-jensen-huang-capitol-nvidia-ww-1130-a125b8.jpg",
+                "url": "https://www.nbcnews.com/news/us-news/takeaways-jensen-huang-hearing-november-jobs-report-morning-rundown-rcna612767",
+                "source": "NBC News",
+                "date": "2026-12-04T12:00:57Z",
+                "priority": "MAJOR_ALERT"
+            },
+            {
+                "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
+                "desc": "There has been a backlash against extending the TV licence to cover streaming services.",
+                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+                "url": "https://www.bbc.com/news/articles/cm5y1526nr29o",
+                "source": "BBC",
+                "date": "2026-12-04T12:00:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Huang’s brutal hearing was just the start. Here’s what comes next",
+                "desc": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+                "image": "https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1920&h=1080",
+                "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+                "source": "CNBC",
+                "date": "2026-12-04T12:00:34Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Woolworths hack: cyber criminal attack compromises personal details of up to 14 million Australians",
                 "desc": "Supermarket chain’s Everyday Rewards app taken offline after data breach as Dan Murphy’s, DoorDash and Monash IVF also reportedly affected by hacks",
                 "image": "https://i.guim.co.uk/img/media/17665005d59fa55e93640c57ab44fd24c7e94c7c/443_0_4425_3541/master/4425.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2890574c990b56849f78dc27734ab2ab",
@@ -542,99 +632,99 @@
                 "source": "The Verge",
                 "date": "2026-11-30T11:27:20Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Commercial property executive urges Lagos to settle power, phasing and revenue plans before building Epe Airport",
-                "desc": "The argument shows that greenfield airports in hot, humid markets are won or lost on cooling load, phasing discipline and diversified income, which settle long-term operating economics well before any terminal opens.",
-                "image": "https://avi-go.com/images/logo/share_icon.png",
-                "url": "https://avi-go.com/news/articles/f830f2e245ebdd54486ba612f78c34dd",
-                "source": "Avi-Go",
-                "date": "2026-11-29T22:39:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chaos as airline cancels all flights, stock falls 99 per cent",
-                "desc": "A popular airline has officially filed for bankruptcy and cancelled every single flight, causing chaos at airports across the world.",
-                "image": "https://content.api.news/v3/images/bin/250197490e85d8add000fed54c8d232e",
-                "url": "https://www.news.com.au/travel/travel-updates/flight-updates/chaos-as-popular-airline-suddenly-cancels-all-flights/news-story/3c615ac2629a0ce5167cfb4a57489541",
-                "source": "News.com.au",
-                "date": "2026-11-29T22:39:07Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Cyber Monday 2026 Sale: 400+ deals to shop now",
-                "desc": "Think the massive savings are over? Say ‘goodbye’ to Black Friday and ‘hello’ to the epic Cyber Monday sales.",
-                "image": "https://content.api.news/v3/images/bin/6a17a90dac1aa235adaae1ec037405e7",
-                "url": "https://www.news.com.au/checkout/sales-and-deals/black-friday/cyber-monday-2026-best-deals/news-story/65be5ae0549baecd56ea45c2a19c9fa6",
-                "source": "News.com.au",
-                "date": "2026-11-29T22:37:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
-                "desc": "OpenAI has countersued Apple, accusing the iPhone maker of stealing trade secrets and blocking access to hardware suppliers.",
-                "image": "https://www.pymnts.com/wp-content/uploads/2026/11/OpenAI-sues-Apple-1.jpg",
-                "url": "https://www.pymnts.com/news/artificial-intelligence/2026/openai-countersuit-accuses-apple-of-stealing-trade-secrets/",
-                "source": "PYMNTS.com",
-                "date": "2026-11-29T22:36:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ackman's Pershing Square Puts 32% of $20.5 Billion Portfolio Into Three AI Stocks",
-                "desc": "Pershing Square Capital Management held about $20.5 billion in 15 stocks at the end of the third quarter, with roughly 32% concentrated in Uber,…",
-                "image": "https://img.biggo.com/olfl0DpRU9JFE-GlNQDoYswjoEZHprjAzTFCqdr3VeQ/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2ExMTI3MjY1LWFjZmItNDRkMy05ZjZlLWJlNDUzYzc2ZGQyYV8xNzk1OTkxOTEzX2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/a1127265-acfb-44d3-9f6e-be453c76dd2a",
-                "source": "BigGo Finance",
-                "date": "2026-11-29T22:35:00Z",
-                "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "Doroni Aerospace Reaches $60 Million Funding Milestone",
-                "desc": "For eVTOL developers, the $60 million figure shows how capital-hungry personal flying vehicles are, because certification and production must be financed long before any revenue exists.",
-                "image": "https://avi-go.com/images/logo/share_icon.png",
-                "url": "https://avi-go.com/news/articles/cec5aca3687a4586074a735aaacda9d3",
-                "source": "Avi-Go",
-                "date": "2026-11-29T22:32:45Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Cyclist, PMD user seen draft riding behind trailer on expressway",
-                "desc": "Despite a spate of recent fatal accidents involving cyclists and the continued enforcement against errant mobility device users, two youths were seen blatantly disregarding the law and their own safety in an incident at a Singapore highway. A video, posted by Sgfollowsall on its social media on Sunday (Nov 29), shows a cyclist riding behind a prime mover. According to...",
-                "image": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Nov2026/Keppel%20Viaduct%20PMD%20and%20cycling.png?itok=whXfh2nS",
-                "url": "https://www.asiaone.com/singapore/keppel-viaduct-cycling-pmd-prime-mover",
-                "source": "AsiaOne.com",
-                "date": "2026-11-29T22:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How to Size Up Nvidia as GTC Opens in Washington",
-                "desc": "Without the CEO on stage, the company's own numbers will do more of the talking. Here is the test to apply.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F47e15353727b9f5b86866a5556ec1fbd1e0e0009-2000x1200.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/11/29/how-to-size-up-nvidia-as-gtc-opens-in-washington/",
-                "source": "The Motley Fool",
-                "date": "2026-11-29T22:26:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Dangote Unveils Regional Power Initiative To Tackle West Africa’s Electricity Crisis",
-                "desc": "Dangote pledges to lead private sector investments in regional electricity infrastructure to boost industrialisation, reduce production costs and strengthen trade.",
-                "image": "https://global.ariseplay.com/amg/www.arise.tv/uploads/2026/11/Dangote-Unveils-Regional-Power-Initiative-To-Tackle-West-Africas-Electricity-Crisis-As-ECOWAS-Inaugurates-Business-Council.jpeg",
-                "url": "https://www.arise.tv/dangote-unveils-regional-power-initiative-to-tackle-west-africas-electricity-crisis-as-ecowas-inaugurates-business-council/",
-                "source": "Arise News",
-                "date": "2026-11-29T22:25:58Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "myung Sees Sharp Drop in Seoul Home Prices, Floats Public Home Purchases for Rental Use — BigGo Finance",
-                "desc": "South Korean President Lee Jae-myung said apartment prices in Seoul's core districts are falling sharply and that the government will consider having…",
-                "image": "https://img.biggo.com/ME741nkBp_NV-hpUtax_sYMd7FEmubi_PUF6AQAvs7I/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTExL2E4N2FjNTdkLTM1YjMtNDkzMi1iOGZjLWRlZmMzNGRjNjRlMV8xNzk1OTkxNDI3X2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/a87ac57d-35b3-4932-b8fc-defc34dc64e1",
-                "source": "BigGo Finance",
-                "date": "2026-11-29T22:25:00Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Motorola Razr Flex 27 renders reveal new colors and button • Mezha",
+                "desc": "New Motorola Razr Flex 27 renders reveal green and white color options, a mysterious physical button, camera placement, and a tabletop mode.",
+                "image": "https://img.mezha.ua/mezha/images/doc/9/f/336955/9f33642ffeb1ffc82bf009e01086b55d.jpeg?w=1200&q=85&stamp=1796379217",
+                "url": "https://mezha.ua/en/news/motorola-razr-flex-27-renders-317926/",
+                "source": "Mezha",
+                "date": "2026-12-04T12:13:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'Affected devices might restart repeatedly' or may not boot at all: Microsoft admits Windows 11's latest update has a nasty bug - here's how to avoid boot failures",
+                "desc": "Microsoft has provided a workaround, and it's implementing a full fix — although I worry it won't be ready for the December update next week.",
+                "image": "https://s.yimg.com/lo/mysterio/api/3a83b06f29d71e76fcd395cf3cd9c5587a785e2e167d1f2855751ec5a6489438/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftechradar_949%2F20a8038ffa2e3e24a1a213e3b2b3edfc.jpg",
+                "url": "https://tech.yahoo.com/computing/articles/affected-devices-might-restart-repeatedly-121216575.html",
+                "source": "Yahoo Tech",
+                "date": "2026-12-04T12:12:16Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "WhatsApp opens group chats to Balsio in the EU - Engadget",
+                "desc": "Meta has enabled WhatsApp group chats with the third-party app Balsio for EU users who activate third-party chats.",
+                "image": "https://cdn-cabinet.ua.news/uploads/images/whatsapp_group_chats_balsio_eu_1796384808878.webp",
+                "url": "https://ua.news/en/dovkolo-svitu/whatsapp-vidkriv-grupovi-chati-dlia-storonnogo-zastosunku-balsio-v-es-engadget",
+                "source": "UA.NEWS",
+                "date": "2026-12-04T12:09:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sony is taking pre-orders for refurbished PS5 consoles as new stock runs dry",
+                "desc": "Sony's PlayStation Direct is taking pre-orders for certified refurbished PS5 slim bundles at $499 and $549, shipping December 18 as new stock runs dry.",
+                "image": "https://www.gizmochina.com/wp-content/uploads/2026/12/featured-1200x675-23.jpg",
+                "url": "https://www.gizmochina.com/2026/12/04/sony-refurbished-ps5-preorders/",
+                "source": "Gizmochina",
+                "date": "2026-12-04T12:06:48Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Fujifilm’s X-T6 is here, Nikon goes big on APS-C, and Leica loses its color",
+                "desc": "In our new weekly podcast, three of the Digital Camera World team chat over three of the biggest stories in the last week",
+                "image": "https://s.yimg.com/lo/mysterio/api/04ff72712ea0e14245efcf577d7ad2825506bfddc401d0b2fd92212998331ccc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdigital_camera_world_590%2Fef944cad11ea9d8725ad1de716902ce7.jpg",
+                "url": "https://tech.yahoo.com/cameras/articles/fujifilm-x-t6-nikon-goes-120500943.html",
+                "source": "Yahoo Tech",
+                "date": "2026-12-04T12:05:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hydrogen planes could avoid contrails as well as CO2 emissions",
+                "desc": "Contrails from jet engines play a part in heating the planet, but models suggest hydrogen-powered planes would reduce this warming impact by two-thirds",
+                "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322781210.jpg",
+                "url": "https://www.newscientist.com/article/2602242-hydrogen-planes-could-avoid-contrails-as-well-as-co2-emissions/?utm_campaign=RSS%7CNSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+                "source": "New Scientist",
+                "date": "2026-12-04T12:03:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Croma Everything Apple sale: iPhone 18 Pro at Rs 1,05,642, MacBook Air M5 at Rs 94,872",
+                "desc": "The December sale runs until December 20, offering discounts on iPhones, MacBooks, iPads and AirPods, along with exchange bonuses and bank offers.",
+                "image": "https://images.moneycontrol.com/static-mcnews/2026/09/20260917093135_18-Pro-ma.png",
+                "url": "https://www.moneycontrol.com/technology/croma-everything-apple-sale-announced-in-india-iphone-18-pro-at-rs-1-05-642-macbook-air-m5-at-rs-94-872-article-14096314.html",
+                "source": "Moneycontrol.com",
+                "date": "2026-12-04T12:02:57Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+                "desc": "Help yourself to prizes by helping us raise money for good causes.",
+                "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg",
+                "url": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+                "source": "Ars Technica",
+                "date": "2026-12-04T12:00:10Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Tiny chip detects when lithium dendrites start growing in anode-free batteries",
+                "desc": "Miniaturized EPR-on-a-Chip (EPRoC) sensors can detect substances in quantities as small as a nanogram. A team at HZB has now used EPRoC sensors to measure the deposition of lithium ions on metal, a phenomenon that plays a ...",
+                "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/catching-dendrites-in.jpg",
+                "url": "https://techxplore.com/news/2026-12-tiny-chip-lithium-dendrites-anode.html",
+                "source": "Tech Xplore",
+                "date": "2026-12-04T12:00:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+                "desc": "New video creation tools like Higgsfield and World Labs’ Atlas let creators blend real video with imaginary camera angles.",
+                "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0%2C0%2C100%2C79.327304458195&w=1200",
+                "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+                "source": "The Verge",
+                "date": "2026-12-04T12:00:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Galaxy A07 5G vs Redmi 15 5G: Updates or Battery?",
                 "desc": "Galaxy A07 5G vs Redmi 15 5G in 2026: Redmi is ₹4,500 cheaper with a sharper screen and 7,000mAh, but Samsung's updates run about 2.4 years longer.",
@@ -1174,99 +1264,99 @@
                 "source": "Windows Central",
                 "date": "2026-11-30T11:24:20Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Xbox Elite Series 3 Controller Leaks Again",
-                "desc": "Xbox should just go ahead and announce the Elite Series 3 controller, because the leaks seem to be nonstop. This time, a Reddit user posted photos and a video of a unit they picked up on Black Friday to r/Xbox and r/XboxController. The post calls it an \"Elite Series 3 prototype,\" and that can be...",
-                "image": "https://www.techpowerup.com/img/oXrd893XIAaBjbxh.jpg",
-                "url": "https://www.techpowerup.com/355305/xbox-elite-series-3-controller-leaks-again",
-                "source": "TechPowerUp",
-                "date": "2026-11-29T22:38:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "I put my ISP's router in bridge mode, and it was the best free network upgrade I've made",
-                "desc": "No new hardware, no fiber hacks, just a setting AT&T already includes.",
-                "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/11/att-bgw320-unifi-dream-router-7.jpg?w=1600&h=900&fit=crop",
-                "url": "https://www.howtogeek.com/i-put-my-isps-router-in-bridge-mode-and-it-was-the-best-free-network-upgrade-ive-made/",
-                "source": "How-To Geek",
-                "date": "2026-11-29T22:30:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "GV1 Golf Smart Glasses bring the course into view",
-                "desc": "The AR glasses bring hole maps, yardages, hazards, AI Caddie guidance and putting support from the BirdiLens app into a heads-up display",
-                "image": "https://morning-read.brightspotcdn.com/dims4/default/0726953/2147483647/strip/true/crop/3840x2016+0+274/resize/1200x630!/quality/90/?url=http%3A%2F%2Fmorning-read-brightspot.s3.us-east-1.amazonaws.com%2Fa6%2Fb7%2F8058354e4f8da64b8a14f9041f02%2Fimage-1.jpg",
-                "url": "https://www.firstcallgolf.com/industry-news/release/2026-11-29/birdilens-gv1-golf-smart-glasses-bring-the-course-into-view",
-                "source": "The First Call Golf",
-                "date": "2026-11-29T22:29:30Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Best Cyber Monday e-reader deals to shop from Amazon, Kobo, and Xteink",
-                "desc": "Kindles, Kobos, and more are on sale this Cyber Monday. We found the best deals to shop and save up to $200 on e-readers.",
-                "image": "https://helios-i.mashable.com/imagery/articles/01rnM9nUU0wfq6JiXeqAvX5/hero-image.fill.size_1200x675.v1795989621.jpg",
-                "url": "https://mashable.com/tech/best-cyber-monday-e-reader-deals-2026",
-                "source": "Mashable",
-                "date": "2026-11-29T22:27:35Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Grand Theft Auto VI makes nearly $4 billion in 24 hours, topping movies",
-                "desc": "Grand Theft Auto VI earned $3.79 billion in 24 hours, beating the lifetime box office of any movie in history. Industry leaders say the record reflects a lasting shift.",
-                "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2020/06/0/0/child-video-game-iStock.jpg?ve=1&tl=1",
-                "url": "https://www.foxbusiness.com/media/gta-vis-3-79-billion-debut-signals-stunning-shift-americas-entertainment-industry",
-                "source": "Fox Business",
-                "date": "2026-11-29T22:23:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Best Apple Cyber Monday Deals: Record Low Prices on AirPods, Macs, and More",
-                "desc": "Cyber Week is here, and you can find popular Apple products like AirPods, iPad, Apple Watch, and more at all-time low prices.",
-                "image": "https://images.macrumors.com/t/DAbYMRs70e1a3SMk8q7Fyiw4dI8=/2500x/article-new/2026/11/Cyber-Monday-Deals-26-2.jpg",
-                "url": "https://www.macrumors.com/2026/11/29/best-cyber-week-apple-deals/",
-                "source": "MacRumors",
-                "date": "2026-11-29T22:16:22Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Can You Play GTA 6 On Your Xbox One?",
-                "desc": "Grand Theft Auto 6 is finally out and Xbox One owners have questions. Here's a closer look at whether the last-gen console can still join the fun.",
-                "image": "https://www.engadget.com/img/gallery/can-you-play-gta-6-on-your-xbox-one/l-intro-1795541902.jpg",
-                "url": "https://www.engadget.com/2326790/xbox-one-owners-play-gta-6/",
-                "source": "Engadget",
-                "date": "2026-11-29T22:15:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Guilt-ridden adult GTA 6 gamers losing sleep as they try to shield kids from violent storylines: ‘Emotionally scarred him’",
-                "desc": "\"No more GTA for me while they're either home or awake,\" one Queens dad of two told The Post.",
-                "image": "https://s.yimg.com/lo/mysterio/api/0868f9d764e1a1b06f38c3241cab4dc6314112595defa87660d4a2af858a5ade/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fny_post_articles_869%2Ff50dffdb2df922a11d346890091348e8.jpg",
-                "url": "https://www.yahoo.com/entertainment/articles/guilt-ridden-adult-gta-6-221137318.html",
-                "source": "Yahoo",
-                "date": "2026-11-29T22:11:37Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "GTA 6 is draining PS5 DualSense controller batteries almost twice as fast as other games, testing reveals",
-                "desc": "It seems that GTA 6 is draining the PS5 controller's battery much faster than other games, such as Phantom Blade Zero. This is mainly due to the game's extensive use of adaptive triggers, haptic feedback, and the controller's built-in speaker.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/GTA-6-PS5.jpg",
-                "url": "https://www.notebookcheck.net/GTA-6-is-draining-PS5-DualSense-controller-batteries-almost-twice-as-fast-as-other-games-testing-reveals.1462924.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-11-29T22:01:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Last chance to get 71 per cent off this bestselling roborock robovac, now under $500 this Cyber Monday",
-                "desc": "Thousands have been snapped up this Black Friday weekend.",
-                "image": "https://images.7news.com.au/publication/C-23229165/9580e0401d7e014577dffb1043ba73aaea421c4c-16x9-x0y0w1280h720.jpg?imwidth=1200",
-                "url": "https://7news.com.au/7you/tech/last-chance-to-get-71-per-cent-off-this-bestselling-roborock-robovac-now-under-500-this-cyber-monday-c-23229165",
-                "source": "7NEWS",
-                "date": "2026-11-29T21:56:00Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Kazakhstan’s wheat-flour exports rise as shipments to Afghanistan increase",
+                "desc": "Kazakhstan’s wheat-flour exports rise as shipments to Afghanistan increase Kazakhstan exported about 424,200 tonnes of wheat flour in September and October, the opening two months of the 2026-27 marketing year. That was 3.8 per cent more than in the corresponding months a year earlier. The increase came as Afghanistan remained the largest named destination in […]",
+                "image": "http://d2fryjlmubyuuh.cloudfront.net/wp-content/uploads/2026/12/04082215/south-central-asia-kazakhstan-flour-exports-b04a531b6cdd.jpg",
+                "url": "https://www.londondaily.news/kazakhstans-wheat-flour-exports-rise-as-shipments-to-afghanistan-increase/",
+                "source": "London Daily News",
+                "date": "2026-12-04T12:12:23Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Africa’s next revolution must be about producing wealth, not just consuming it",
+                "desc": "Africa’s future will not be determined only by what lies beneath its soil, but by what its people learn to build above it. That is the industrial revolution Africa needs: one that transforms ambition into action, knowledge into production.",
+                "image": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/09/07/6a9ecf85ba04f47772bd590e/original/1a3d7d46-cf66-4cb1-9525-9e99db92847c-1788792709120.webp?width=1080&format=jpg&quality=80",
+                "url": "https://www.trtafrika.com/english/article/07a6c1a0eb22",
+                "source": "TRT Afrika",
+                "date": "2026-12-04T12:12:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Borderline state: staff shortages in Latvia, smuggler contracts in Lithuania, and armed Frontex in Poland",
+                "desc": "Our Borderline State column is a weekly summary that explores the realities of life along the borders of neighbouring countries. In this ...",
+                "image": "https://io.sb.by/storage01/iblock/950/95038789707c26874100e29ec594f9ad/4ce4b3379d202d229bd8f96a582dccd9.jpg",
+                "url": "https://www.sb.by/en/borderline-state-staff-shortages-in-latvia-smuggler-contracts-in-lithuania-and-armed-frontex-in-pola.html",
+                "source": "СБ. Беларусь сегодня",
+                "date": "2026-12-04T12:10:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Somali cholera and diarrhoea cases hit yearly high as El Niño flooding worsens outbreaks",
+                "desc": "By Olivia Le Poidevin GENEVA, Dec 4 (Reuters) - Cases of cholera and acute watery diarrhoea in Somalia have surged to their highest weekly level this year as flooding linked to El Niño fuels disease",
+                "image": "https://s.yimg.com/lo/mysterio/api/906d28ba0213896f40fdb12337e853169a241bf8f0aac9e8c9df0e73191d3815/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
+                "url": "https://www.yahoo.com/news/world/articles/somali-cholera-diarrhoea-cases-hit-120103062.html",
+                "source": "Yahoo",
+                "date": "2026-12-04T12:08:28Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Rail Baltica 43% milestone: delivery and interface notes for civil engineers",
+                "desc": "More than 43% of Rail Baltica’s 267km first-phase standard-gauge mainline between the Baltic states is either under construction or ready for works, project promoter RB Rail told a European transport forum in Brussels. The cross-border scheme, designed for high-speed passenger and freight services linking Estonia, Latvia and Lithuania into the core TEN-T network, is progressing through multiple contracts covering earthworks, structures and utilities. For civil and geotechnical teams, this signals accelerating demand for large-scale embankment formation, bridge and culvert packages, and complex interface management across three national standards regimes.",
+                "image": "https://www.geomechanics.io/favicon-32x32.png",
+                "url": "https://www.geomechanics.io/news/article/rail-baltica-43-milestone-delivery-and-interface-notes-for-civil-engineers",
+                "source": "Geomechanics.io",
+                "date": "2026-12-04T12:08:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "US Man Breaks Down Door Of Burning Apartment To Save Neighbour's Dog",
+                "desc": "She also expressed relief that her dog was safe and asked people to pray for everyone living in the building.",
+                "image": "https://c.ndtvimg.com/2026-12/pbfwceo2m_man-rescues-neighbours-dog_625x300_04_December_26.jpeg",
+                "url": "https://www.ndtv.com/world-news/us-man-breaks-down-door-of-burning-apartment-to-save-neighbours-dog-12417660",
+                "source": "NDTV",
+                "date": "2026-12-04T12:06:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+                "desc": "The escalation in the Strait of Hormuz reflects Iran’s efforts to break the US blockade.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12ad60-1796386144.jpg?resize=1920%2C1440",
+                "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next",
+                "source": "Al Jazeera",
+                "date": "2026-12-04T12:05:38Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Somalia cholera surge linked to El Niño flooding",
+                "desc": "Somalia cholera surge linked to El Niño flooding and displacement Read more at straitstimes.com.",
+                "image": "https://cassette.sphdigital.com.sg/image/straitstimes/4e77bf2f50f582021268b732c0c75bc468d09bd4549f5672fd2ca6140ad0dada?t=og",
+                "url": "https://www.straitstimes.com/world/europe/somali-cholera-and-diarrhoea-cases-hit-yearly-high-as-el-nino-flooding-worsens-outbreaks",
+                "source": "The Straits Times",
+                "date": "2026-12-04T12:04:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "South Sudan: Nasir residents hope peace is here to stay",
+                "desc": "For secondary school student, Nyawal Giel Buleth, the past year is something she wants to put behind her. Intense violence in early 2025 forced many civilians in Nasir to flee their homes. Markets …",
+                "image": "https://www.africa-newsroom.com/africarc/loganalytics",
+                "url": "https://africa24tv.com/south-sudan-nasir-residents-hope-peace-is-here-to-stay/",
+                "source": "Africa24 TV",
+                "date": "2026-12-04T12:03:57Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "South Sudan: Severe drought conditions driving conflict between humans into a battle with animals for survival",
+                "desc": "“If you go and manage to get a little bit of water, monkeys want this water, so they are attacking people at home.” The shocking scenario of an animal versus human struggle for survival starkly ill…",
+                "image": "https://www.africa-newsroom.com/africarc/loganalytics",
+                "url": "https://africa24tv.com/south-sudan-severe-drought-conditions-driving-conflict-between-humans-into-a-battle-with-animals-for-survival/",
+                "source": "Africa24 TV",
+                "date": "2026-12-04T12:03:55Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "The post WWII era: A brave new world of new nations",
                 "desc": "From India's bloody Partition and Africa's liberation struggles to Singapore's economic ascent and Congo's institutional collapse, post-war decolonisation redrew the world. But winning independence proved far easier than securing the freedom, prosperity and self-determination it promised",
@@ -1806,98 +1896,8 @@
                 "source": "ABC News - Breaking News, Latest News and Videos",
                 "date": "2026-11-30T11:30:49Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Sania Nishtar: Advancing an African Vision for Health Sovereignty Through Stronger Country Ownership",
-                "desc": "Sania Nishtar: Advancing an African Vision for Health Sovereignty Through Stronger Country Ownership / Alex de Jonquieres, cancer, Continental Immunization",
-                "image": "https://oncodaily.com/pub/uploads/2026/11/760a8f6e-6508-430d-9769-d41514f93947.webp",
-                "url": "https://oncodaily.com/voices/sania-nishtar-643311",
-                "source": "Oncodaily",
-                "date": "2026-11-29T22:39:11Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Sierra Leone launches 2nd cohort of vocational academy",
-                "desc": "Freetown, Nov 28.  (Xinhua/GNA) – Sierra Leone on Friday launched the second cohort of the Excellence Skills Academy at the Freetown Polytechnic in Freetown, the capital, with 60…",
-                "image": "https://gna.org.gh/web/wp-content/uploads/2022/04/cropped-cropped-WhatsApp-Image-2022-04-06-at-7.25.37-AM-150x150.jpeg",
-                "url": "https://gna.org.gh/2026/11/sierra-leone-launches-2nd-cohort-of-vocational-academy/",
-                "source": "Ghana News Agency",
-                "date": "2026-11-29T22:29:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "A Canadian father changed his will at 99, cutting out one of his two sons; after his death at 100 and a lengthy inheritance fight, appeals judges upheld the decision restoring his earlier will",
-                "desc": "A Canadian inheritance dispute involving a father who changed his will at the age of 99, leaving almost his entire estate to one son and excluding the",
-                "image": "https://static.toiimg.com/thumb/msid-136261832,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/world/rest-of-world/a-canadian-father-changed-his-will-at-99-cutting-out-one-of-his-two-sons-after-his-death-at-100-and-a-lengthy-inheritance-fight-appeals-judges-upheld-the-decision-restoring-his-earlier-will/articleshow/136261774.cms",
-                "source": "The Times of India",
-                "date": "2026-11-29T22:29:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Yilwatda hands APC flags, symbolic broom to South East governorship candidates",
-                "desc": "...charges them to sweep all votes in 2027 THE National Chairman of the All Progressives Congress (APC), Professor Nentawe Goshwe Yilwatda, has presented the party’s flags and symbolic broom, its official electoral symbol, to its governorship candidates in three South Eastern states ahead of the 2027 general elections, charging them to lead vigorous campaigns that",
-                "image": "https://realnewsmagazine.net/wp-content/uploads/2026/11/image-627.png",
-                "url": "https://realnewsmagazine.net/yilwatda-hands-apc-flags-symbolic-broom-to-south-east-governorship-candidates/",
-                "source": "Realnews Magazine",
-                "date": "2026-11-29T22:28:17Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Bukele threatens Haitian gang members if they do not surrender",
-                "desc": "The Salvadoran president warns gangs to disarm and return missing technicians, or ‘what comes next won’t be pretty’.",
-                "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0c8927e929d-1795983655.jpg?resize=1920%2C1440",
-                "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender",
-                "source": "Al Jazeera",
-                "date": "2026-11-29T22:22:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "What is the holiday today: November 30, 2026",
-                "desc": "November 30, 2026 is the 334th day of the year according to the Gregorian calendar. In the XX and XXI centuries, this date corresponds to November 17 according to the Julian calendar.",
-                "image": "https://eia-media-production.s3.eu-north-1.amazonaws.com/eia/ingest/mk/ub156d469efb6/hero.jpg",
-                "url": "https://eia.media/en/article/society/kakoy-segodnya-prazdnik-30-noyabrya-2026-goda",
-                "source": "eia.media",
-                "date": "2026-11-29T22:18:45Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Spain’s right-wing parties claim election win as PM Sanchez concedes",
-                "desc": "Right-wing parties led by the People’s Party are on course for victory in Spain’s general election, bringing down the progressive government.",
-                "image": "https://static.ffx.io/images/$zoom_0.2769%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_58/t_crop_custom/q_86%2Cf_auto/816653a3e93b049f1a68154720afd215dbffbcb8",
-                "url": "https://www.theage.com.au/world/europe/voter-turnout-surges-in-spain-amid-forecasts-of-a-swing-to-the-right-20261130-p61i9x.html",
-                "source": "The Age",
-                "date": "2026-11-29T22:16:29Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-                "desc": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-                "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
-                "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o",
-                "source": "BBC",
-                "date": "2026-11-29T22:13:29Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-                "desc": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg",
-                "url": "https://www.bbc.com/news/articles/cwe9kdjzex99o",
-                "source": "BBC",
-                "date": "2026-11-29T22:13:29Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chinese space mission carrying 1st Pakistani astronaut returns home",
-                "desc": "Return capsule touches down in Inner Mongolia as China marks 'milestone' in space cooperation with Pakistan | Anadolu",
-                "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/11/30/thumbs_b_c_91acc9602ee50cd236324c1d772593c7.jpg",
-                "url": "https://www.aa.com.tr/en/asia-pacific/chinese-space-mission-carrying-1st-pakistani-astronaut-returns-home/4142395",
-                "source": "Anadolu Ajansı",
-                "date": "2026-11-29T22:07:05Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-04T17:27:54.594906Z"
+    "lastGlobalSync": "2026-12-05T00:13:57.473573Z"
 }
