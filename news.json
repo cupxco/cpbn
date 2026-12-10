@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Perovskite/silicon tandem solar modules for automotive photovoltaics",
+                "desc": "Vehicle-integrated photovoltaics offer a transformative pathway to extend the range of electric vehicles, yet their deployment is constrained by the limited onboarding area and the intrinsic efficiency-to-weight ceilings of single-junction silicon. Perovskite/silicon tandem solar cells could overcome this bottleneck, but the instability of wide-bandgap perovskites remains a critical barrier1–3. Here we demonstrate a positional-selective molecular enrichment strategy that stabilizes wide-bandgap perovskites for high-performance tandems. By comparing structurally related additives, we identify 2-(2,6-dichlorophenylamino)-2-imidazoline as a transient kinetic growth modulator that promotes layered intermediate-phase formation and oriented crystallization, and subsequently redistributes to both interfaces to optimize energy-level alignment and suppress operational halide segregation. This dual-stage process enables certified perovskite/silicon tandem cells with efficiencies of 34.63% over 98.20 mm2 and 30.13% over 19,625.74 mm2, as well as a certified 4,758.32-cm2 tandem module with 28.01% efficiency (133.26 W). Encapsulated devices retain 86.8% after 1,622 hours under 85 °C and 85% relative humidity and withstand rigorous ISO 16750-3 mechanical random vibration testing with 98.8% retention. In on-vehicle field operations, a tandem micro-module retains 90.2% after 202 days (4,848 hours) and a full-scale module retains 91.5% after 51 days while delivering 1.19 kWh m−2 d−1. Global simulations predict average range extensions of 20.2 km d−1 for sport utility vehicles and 38.5 km d−1 for heavy-duty vehicles, supporting standard-compliant tandem vehicle-integrated photovoltaics as an auxiliary energy route for global sustainable mobility. A positional-selective molecular enrichment strategy is used to stabilize wide-bandgap perovskites for high-performance perovskite/silicon tandem solar modules, supporting standard-compliant tandem vehicle-integrated photovoltaics as an auxiliary energy route for global sustainable mobility.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11296-8/MediaObjects/41586_2026_11296_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41586-026-11296-8?error=cookies_not_supported&code=7ce491bd-8461-4d89-8991-892e1e7f2d6a",
+                "source": "Nature",
+                "date": "2026-12-09T16:39:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Paralogue screens reveal RNF19A-RNF19B as redundant suppressors of tumour immunity",
+                "desc": "CRISPR screens offer a robust, unbiased method to identify new therapeutic targets in tumour immunity. However, genetic redundancy among paralogous genes frequently masks key regulatory pathways, as loss of a single gene is often insufficient to generate a phenotype1,2. Here we systematically interrogated paralogue redundancy in cancer immune evasion using large-scale in vivo multiplexed CRISPR screens targeting 2,147 paralogue pairs across syngeneic tumour models under immune checkpoint blockade. This combinatorial screen revealed paralogue pairs for which their simultaneous loss, but not individual deletion, markedly enhanced immune checkpoint blockade efficacy. We identified the E3 ubiquitin ligases RNF19A and RNF19B as previously unrecognized, functionally redundant tumour-intrinsic suppressors of antitumour immunity. Deletion of both ligases sensitized diverse tumours to immunotherapy. Mechanistically, RNF19A and RNF19B promote the lysosomal degradation of key cytokine receptors, including IFNGR1, IFNGR2, TNFR1 and lymphotoxin-β receptor. Moreover, their dual loss increased the surface abundance of these receptors, which enhanced tumour sensitivity to inflammatory cytokines and T cell-mediated killing. Notably, targeting RNF19A and RNF19B in immune cells further potentiated immunotherapy by increasing cell surface 4-1BB and IFNGR1 expression and boosting T cell effector function. Together, our study uncovers RNF19A and RNF19B as dual-acting negative regulators in both tumour and immune compartments. We also establish systematic paralogue co-deletion as a generalizable strategy to identify functional immune regulators hidden by genetic redundancy. Multiplexed CRISPR screens of paralogue gene pairs identify the E3 ubiquitin ligases RNF19A and RNF19B as functionally redundant tumour suppressors of antitumour immunity.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11404-8/MediaObjects/41586_2026_11404_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41586-026-11404-8?error=cookies_not_supported&code=7e628829-66f8-455f-89fd-ac1f19c08b70",
+                "source": "Nature",
+                "date": "2026-12-09T16:39:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance",
+                "desc": "Ageing is the strongest risk factor for Alzheimer’s disease1, yet the mechanisms by which ageing promotes Alzheimer’s disease progression remain incompletely understood. Chronic neuroinflammation is a hallmark of Alzheimer’s disease2, with microglia undergoing progressive inflammatory and functional changes, but how these age-associated changes contribute to disease progression is unclear. Here, we profiled gene expression and chromatin accessibility in the hippocampus across ageing and amyloid-β pathology. We identified progressive and markedly accelerated activation of the cyclic GMP-AMP synthase (cGAS)–stimulator of interferon genes (STING) pathway and interferon-responsive microglial states. Pharmacological inhibition of STING in aged mice improved spatial memory, reduced amyloid-β plaque burden and shifted microglia from interferon-responsive states towards a phagocytic programme associated with enhanced amyloid-β clearance. Mechanistically, cGAS–STING activation reduced myocyte enhancer factor 2 (MEF2) activity and occupancy at enhancers of phagocytosis-associated genes, whereas its inhibition restored MEF2 activity. Hippocampal microglia from people with Alzheimer’s disease similarly exhibited elevated interferon regulatory factor 3 activity together with reduced myocyte enhancer factor 2C (MEF2C) activity and nuclear availability. Inhibition of STING did not preserve amyloid-β phagocytosis in MEF2C-deficient human induced pluripotent stem cell-derived microglia. Together, these findings identify a cGAS–STING–MEF2 regulatory axis through which ageing-associated innate immune signalling impairs microglial amyloid-β clearance and suggest that targeting cGAS–STING may restore protective microglial function in Alzheimer’s disease. A cGAS–STING–MEF2C regulatory axis links ageing-associated innate immune signalling to impaired clearance of microglial amyloid-β, and targeting cGAS–STING restores protective microglial function in models of Alzheimer’s disease.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11362-1/MediaObjects/41586_2026_11362_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41586-026-11362-1?error=cookies_not_supported&code=ca3183cf-0b24-4b72-88a0-f1caae004da5",
+                "source": "Nature",
+                "date": "2026-12-09T16:38:50Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Polo-like kinase 3 restricts HIV-1 translation in resting CD4+ T cells",
+                "desc": "The persistence of HIV-1 reservoirs in resting CD4+ T cells despite the administration of antiretroviral therapy (ART) remains a major barrier to achieving a cure1–9. Here we identify polo-like kinase 3 (PLK3) as a host antiviral factor with the ability to suppress HIV-1 translation by targeting rare host tRNAs—specifically, tRNA-Ile-TAT and tRNA-Leu-TAA—in resting CD4+ T cells. Genetic silencing or pharmacological inhibition of PLK3 enhanced HIV-1 infection in resting CD4+ T cells, whereas the expression of PLK3 suppressed the production of HIV-1, HIV-2 and SIV, but not murine leukaemia virus or hepatitis B virus, in producer cells. We also identify that nucleophosmin 1 (NPM1), a nucleocytoplasmic shuttling phosphoprotein, is a PLK3 substrate with the ability to bind to these rare tRNAs. The loss of NPM1 disrupts PLK3–tRNA interactions, abolishing the PLK3-mediated inhibition of viral protein synthesis. Notably, PLK3 suppresses HIV-1 protein synthesis in transcriptionally active reservoirs from ART-treated individuals ex vivo. The inhibition of PLK3 increases the production of viral proteins in active reservoirs without cellular stimulation, thereby rendering infected cells vulnerable to CAR-T-cell-mediated clearance. Moreover, the inhibition of PLK3 enhances the CAR-T-cell-mediated elimination of HIV-1 reservoirs in vivo. Together, these findings provide evidence that PLK3 is a key host regulator of HIV-1 translation in resting CD4+ T cells as well as a potential therapeutic target for reservoir eradication that may lead to a functional cure. PLK3 is a key host regulator of HIV-1 translation in resting CD4+ T cells and is a potential therapeutic target for reservoir eradication.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11412-8/MediaObjects/41586_2026_11412_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41586-026-11412-8?error=cookies_not_supported&code=804fde04-d089-454b-9d82-04e82d097531",
+                "source": "Nature",
+                "date": "2026-12-09T16:38:49Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trans-branching controls polyubiquitin chain signalling in DNA replication",
+                "desc": "Polyubiquitin chains convey various cellular signals, both degradative and non-degradative, via their distinct geometries1. Branched polyubiquitin chains involving more than one linkage are abundant in cells2,3, but little is known about their functions4. Here we show that branching on the essential DNA replication clamp proliferating cell nuclear antigen (PCNA)—mediated by the ubiquitin-conjugating enzyme UBE2K and involving lysines 63 and 48 of ubiquitin—orchestrates the response to DNA replication problems. Branched chains accumulate on PCNA in response to DNA lesions, replication stress or incomplete Okazaki fragment processing and trigger the loss of PCNA from chromatin. Through the use of inhibitors, we infer that this effect is due to extraction by VCP (also known as p97), a ubiquitin-dependent segregase that cooperates with a set of ubiquitin-binding adaptors and generally facilitates degradation via the disassembly of protein complexes or dislocation from membranes5. VCP-dependent removal of PCNA paves the way for a BRCA1-dependent pathway of daughter-strand gap repair on the lagging strand. Our results therefore provide a mechanistic basis for the toxicity of inhibitors of the PCNA-specific deubiquitylating enzyme USP1 in BRCA1-deficient cells. An unexpected preference of UBE2K to operate in trans suggests a general concept by which polyubiquitin chain branching can organize hierarchies and switch functionalities between ubiquitin signals. Branching of PCNA-associated polyubiquitin chains imposes a hierarchy of ubiquitin signals that orchestrates the response to replication stress and provides a mechanistic explanation for BRCA1–USP1 synthetic lethality.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11384-9/MediaObjects/41586_2026_11384_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41586-026-11384-9?error=cookies_not_supported&code=bdc90767-b455-488b-9782-2320adeae7ae",
+                "source": "Nature",
+                "date": "2026-12-09T16:38:49Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The safety and scalability trade-off over 20 years of autonomous driving",
+                "desc": "Safety and scalability are fundamental requirements for artificial intelligence (AI) systems. Autonomous driving, long regarded as one of the most promising domains for physical AI deployment, has continuously advanced its technical capabilities while refining its guiding principles for achieving these goals since the 2004 DARPA Grand Challenge. Commercial deployments, including Waymo’s robotaxi services and Tesla’s Full Self-Driving (Supervised) in the USA, and Baidu’s robotaxi operations in China, have enabled increasingly low-supervision autonomous driving within constrained regions. Yet these systems continue to face challenges in reliability, long-tail generalization and sociotechnical integration, reflecting an unresolved tension between safety guarantees and real-world scalability. After two decades of development, the field now provides a mature case study from which to examine the pursuit of safe and scalable autonomy through technological concept shifts, debates, engineering practices and achievements. We highlight what has been attempted, what has succeeded and what has repeatedly failed, and discuss the lessons for the future of autonomous driving and, more broadly, physical AI agents that must operate safely and robustly at scale. Over 20 years of autonomous driving development provides a mature case study from which to examine the pursuit of safe and scalable autonomy.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11374-x/MediaObjects/41586_2026_11374_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41586-026-11374-x?error=cookies_not_supported&code=382406f3-997a-4f05-9d19-4848f707e3d3",
+                "source": "Nature",
+                "date": "2026-12-09T16:38:49Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Google Quantum Computing Push Advances With MIT Deal. IBM On Deck.",
+                "desc": "MIT will install a Google quantum computer in a lab in 2027. Quantum computing has been viewed as a catalyst for Google stock.",
+                "image": "https://www.investors.com/wp-content/uploads/2026/01/stock-google-hq-adobe.jpg",
+                "url": "https://www.investors.com/news/technology/google-stock-mit-quantum-computing-research-lab-2027/",
+                "source": "Investor's Business Daily",
+                "date": "2026-12-09T16:38:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "GoldBod lines up extra US$120m dollar sale to banks to ease pressure on the cedi",
+                "desc": "GoldBod is selling an extra US$120m to banks on Wednesday, taking its December forex sales to US$370m as year-end demand puts the cedi under renewed pressure.",
+                "image": "https://media.3news.com/sammy-gyamfi-goldbod-ceo-1200x630.jpg",
+                "url": "https://3news.com/business/goldbod-120m-dollar-sales-banks-cedi",
+                "source": "3News",
+                "date": "2026-12-09T16:35:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Boeing to Issue Layoff Notices for 2,500 Commercial Airplanes Jobs as 737 MAX Output Lags",
+                "desc": "Boeing is issuing layoff notices as part of a plan to cut about 5% of its Commercial Airplanes workforce, roughly 2,500 jobs, through layoffs and…",
+                "image": "https://img.biggo.com/543BUI111rs-57usJsMccTbVB2JWr009k79Vm-iyG6U/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzFhZDNiYzRmLTI4ODMtNDM5Mi1hMjc3LWNjYWQ3ODhhMjQ3OV8xNzk2ODM0MzEwX2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/1ad3bc4f-2883-4392-a277-ccad788a2479",
+                "source": "BigGo Finance",
+                "date": "2026-12-09T16:35:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Rivian Unveils D2 Robotaxi for Uber, Starts Supervised Hands",
+                "desc": "Rivian unveiled the D2, a robotaxi built on its R2 SUV platform for Uber's network, with 10,000 vehicles planned in a first phase starting in San…",
+                "image": "https://img.biggo.com/ebLgwPdIucWSoUHRtJpwKJT5u_6BMTdE3b-NGYldQrk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzI5Yjc5Y2ExLTdiMGYtNDY0My04MjVlLWM3OWRiYzBiYmI4Zl8xNzk2ODM0Mjg0X2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/29b79ca1-7b0f-4643-825e-c79dbc0bbb8f",
+                "source": "BigGo Finance",
+                "date": "2026-12-09T16:35:00Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "China inflation cools in November as energy-driven price surge eases",
                 "desc": "China's economy showed a broadening slowdown in recent months, with manufacturing activity contracting and export growth missing expectations.",
                 "image": "https://image.cnbcfm.com/api/v1/image/108462472-1792990298190-gettyimages-2256488877-AFP_937K69G.jpeg?v=1792991381&w=1920&h=1080",
@@ -542,99 +632,99 @@
                 "source": "The Guardian",
                 "date": "2026-12-06T14:41:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Major US children’s clothing retailer to close all 495 stores after bankruptcy",
-                "desc": "North American customers have until December 12 to redeem gift cards",
-                "image": "https://static.independent.co.uk/2026/12/03/19/1360267757..?trim=53,0,53,0&width=1200&height=800&crop=1200:800",
-                "url": "https://www.independent.co.uk/us/money/childrens-place-closing-gymboree-bankruptcy-usa-b3097473.html",
-                "source": "The Independent",
-                "date": "2026-12-06T09:43:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "'It's taken a long time, but it's a great feeling' - Billy Loughnane's younger brother Jack rides first winner",
-                "desc": "Apprentice Jack Loughnane, younger brother of champion jockey Billy Loughnane, took the first step towards following in his sibling's illustrious... Read More",
-                "image": "https://media.racingpost.gcpp.io/prod/images/gm_preview/b803b25acb35-screenshot-2026-12-05-215042.png",
-                "url": "https://www.racingpost.com/news/reports/its-taken-a-long-time-but-its-a-great-feeling-billy-loughnanes-younger-brother-jack-rides-first-winner-av10l9D5eTg6/",
-                "source": "Racing Post",
-                "date": "2026-12-06T09:37:33Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Dalal Street Week Ahead: US FOMC meet, crude oil prices among 10 key factors to watch",
-                "desc": "FPIs continued their buying streak in December, investing Rs 12,733 crore during the first four trading sessions.",
-                "image": "https://images.moneycontrol.com/static-mcnews/2026/11/20261120011526_475818937.jpg",
-                "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/news/business/markets/dalal-street-week-ahead-us-fomc-meet-crude-oil-prices-among-10-key-factors-to-watch-14096666.html",
-                "source": "Moneycontrol.com",
-                "date": "2026-12-06T09:36:57Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "South Korea's First Yeosu Petrochemical Restructuring Deal Reached; Tiered Dividends, Independent Directors Seal the Rift",
-                "desc": "The first petrochemical business restructuring project at South Korea's Yeosu National Industrial Complex has been finalized through an agreement…",
-                "image": "https://img.biggo.com/69_0yOTfcg3fm8M0XRgw-Mj5AfUprCOu-whQoMihpgM/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2NhNjg1NTc2LWVlZTYtNDEwMC04ODNlLWQyZWQ1Njk3MDc5N18xNzk2NTUwMDY3X2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/ca685576-eee6-4100-883e-d2ed56970797",
-                "source": "BigGo Finance",
-                "date": "2026-12-06T09:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "BYD Seal 06 complaints surge 115% in China after owners report OTA updates cut motor power",
-                "desc": "BYD Seal 06 complaints rose 114.67% in November 2026, putting the sedan third among Chinese midsize cars as owners reported post-OTA motor power readings of 75–90 kW.",
-                "image": "https://carnewschina.com/wp-content/uploads/2026/12/gemini_generated_image_lyj2sdlyj2sdlyj2-1497x900.jpg",
-                "url": "https://carnewschina.com/2026/12/06/byd-seal-06-complaints-surge-115-in-china-after-owners-report-ota-updates-cut-motor-power/",
-                "source": "CarNewsChina.com",
-                "date": "2026-12-06T09:34:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Pubs of Cork: 'It’s the locals that keep us open seven days a week'",
-                "desc": "This week in our series, The Pubs Of Cork, ADRIENNE ACTON heads to O’Donovan’s Hotel in Clonakilty, and talks to co-owner Dena O’Donovan about 250 ...",
-                "image": "https://www.echolive.ie/cms_media/module_img/10615/5307630_5_org_IMG-20261119-WA0004.jpg",
-                "url": "https://www.echolive.ie/corklives/arid-41944365.html",
-                "source": "echo live",
-                "date": "2026-12-06T09:33:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "We fix readers’ energy woes as millions set for brutal £446 hit next year- from vampire devices to water bill change",
-                "desc": "MILLIONS of households will be hit with brutal £443 energy bill hikes from January.\nThe price cap for a typical household is set to rise by 26%...",
-                "image": "https://www.thesun.co.uk/wp-content/uploads/2026/11/caucasian-woman-sits-living-room-1123920627.jpg?quality=90&strip=all&w=1920&h=1080&crop=1",
-                "url": "https://www.thesun.co.uk/money/41254618/we-fix-reader-energy-woes-after-brutal-bill-rise/",
-                "source": "The Sun",
-                "date": "2026-12-06T09:30:55Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Multi-platform high-resolution observations of mesoscale eddy and submesoscale features in the South China Sea",
-                "desc": "Mesoscale eddies account for ~80% of the ocean’s kinetic energy and play critical roles in the transport of heat, nutrients, and carbon. However, capturing their high-resolution three-dimensional (3D) structures and associated submesoscale frontal processes remains a big challenge due to the high-resolution observational barrier in a large spatiotemporal scope. To address this gap, we designed and successfully implemented a multiplatform, high-resolution field campaign targeting an active mesoscale anticyclonic eddy and its associated submesoscale fronts in the South China Sea (SCS). The integrated observational array comprised shipboard CTD casts, a fast-sampling towed Triaxus vehicle, GPS-tracked surface drifters, a vessel-mounted ADCP, and an automated shipborne weather station. Guided by near-real-time satellite altimetry and eddy forecasting, we adaptively sampled the evolving eddy and its sharp fronts. The towed Triaxus performed repeated sawtooth transects across the eddy and its frontal zones, achieving a horizontal resolution of ~600 m and a temporal resolution of ~3 minutes. This high-resolution, fast sampling successfully captured submesoscale filaments, strong lateral buoyancy gradients, and active frontal instabilities. In combination with concurrent CTD profiles and the Lagrangian drifter array, this dataset provides a rare 3D, quasi-synoptic view of mesoscale-to-submesoscale interactions in the SCS. The resulting high-resolution density and velocity fields hold significant value for diagnosing vertical velocities via the omega equation, quantifying the forward energy cascade from the mesoscale to the submesoscale, and validating and improving submesoscale parameterizations in next-generation ocean and climate models.",
-                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41597-026-09000-6/MediaObjects/41597_2026_9000_Fig1_HTML.png",
-                "url": "https://www.nature.com/articles/s41597-026-09000-6?error=cookies_not_supported&code=4f6d6afe-1156-47a7-88d4-2c0d0f65070e",
-                "source": "Nature",
-                "date": "2026-12-06T09:29:28Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Hazard evidence and road-network accessibility for post-disaster prioritization in Nepal",
-                "desc": "Mountain disasters can isolate communities beyond the directly affected area when a few road failures disrupt access to essential services. We develop an applied spatial decision framework for the 26 August 2026 rock-ice avalanche and downstream flood cascade in Nepal by linking multi-source event evidence, 767 settlements, calibrated population data, road-network disruption, and a supported-domain survey context. Within the 610 baseline-accessible settlements representing 532,382 assigned people (83.7% of the calibrated total), the primary model estimates that 13,906 people become newly isolated, 34,260 are delayed by more than 5 min, and finite accessibility loss totals 762,097 person-minutes. The 192 nominal structural combinations yield 24 settlement-vector profiles and ten aggregate profiles. Road closure and topology change graph structure but leave the three population-loss aggregates unchanged. Devighat, Bhainse, Naubisephat, and Betrawati lead the settlement priority ranking and retain their positions across eligible structural states. All four remain in the top ten under every allocation threshold. Moreover, the first three also remain at rank at most ten across all 101 population-accessibility weighting specifications. Exhaustive two-section evaluation finds six complementary pairs missed by forward selection, including a reconnection-first pair restoring access for 2888 people and another pair supplying 80,828 person-minutes of finite improvement. The results identify settlement and road-restoration candidates for field and engineering assessment.",
-                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-                "url": "https://www.nature.com/articles/s44304-026-00307-3?error=cookies_not_supported&code=a08841df-e2ea-442e-91a5-8b3c82fed1da",
-                "source": "Nature",
-                "date": "2026-12-06T09:29:28Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Faraday Future Receives Another Nasdaq Delisting Notice; December 7 Is the Deadline to Request a Hearing",
-                "desc": "Faraday Future announced on December 4 that it has received a Nasdaq delisting determination letter, citing its common stock closing below $1 for 30…",
-                "image": "https://img.biggo.com/D_CDUXN0CnAszrmO6LdeuK-C_VbFUGLDSZqxFzewv60/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzM4ZDFiMDczLWI0ZTEtNDk5NS1iN2M1LWI3MjY4NWI4YTBmNl8xNzk2NTQ5NDI5X2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/38d1b073-b4e1-4995-b7c5-b72685b8a0f6",
-                "source": "BigGo Finance",
-                "date": "2026-12-06T09:25:00Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "HONOR Magic9 Pro Max Is Getting a Fourth Color Option: Lucky Red",
+                "desc": "HONOR Magic9 Pro Max Lucky Red is a reported fourth color option for the China flagship, with a possible December launch and unconfirmed software extras.",
+                "image": "https://s.yimg.com/lo/mysterio/api/17b3fcbbb3c9faf2e37b14311b4d7739810f60f0970a92951f3ebce87bdaebbb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgadget_review_articles_822%2F5308af15322fff5cb5ad4ee6691e1152.jpg",
+                "url": "https://tech.yahoo.com/phones/articles/honor-magic9-pro-max-getting-163944581.html",
+                "source": "Yahoo Tech",
+                "date": "2026-12-09T16:39:44Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Microscopic light-emitting diode integration by fluidic self-assembly",
+                "desc": "Next-generation semiconductor technologies increasingly demand massively parallel assembly methods that can integrate discrete microscopic chiplets with high throughput, precision and scalability1,2. Fluidic self-assembly (FSA)3 has emerged as a powerful candidate for parallel integration4, yet its application has remained limited to chiplets larger than several tens of micrometres. Here we present the FSA of microscopic light-emitting diodes (microLEDs) onto molten-solder-based receptor arrays, in which the chiplets attach, self-align and form electrical connections autonomously. MicroLEDs with dimensions 18 × 18 × 2 µm3 are assembled with a 99.77% yield and at rates exceeding 12,000 chiplets per minute, reaching 99.92% at 75 s. These metrics push FSA into the deep microscale by achieving dimensions five and twelve times smaller in area and volume, respectively, than previous records5. Three mutually necessary criteria define the operational window for high-yield assembly, each addressing a distinct challenge inherent to this scale. First, a mobile slurry of chiplets maximizes efficient chiplet–receptor interaction across the solder bumps. Second, precisely tuned acid concentration in the fluidic transfer medium enables reliable solder wetting and attachment. Third, a 20-fold suppression of oxidation is essential, as oxide growth kinetics increasingly outcompete solder wetting at the microscale. Device functionality is validated through a self-assembled microLED display with a transparent top electrode. Ultimately, these results demonstrate massively parallel assembly of truly microscopic chiplets at scales previously inaccessible, opening new pathways for emerging photonic and semiconductor integration technologies. The use of fluidic self-assembly is described for the manufacture of microscopic light-emitting diodes on molten-solder-based receptor arrays, achieving record-high yields and demonstrating massively parallel assembly of microscopic chiplets at previously inaccessible scales.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41586-026-11402-w/MediaObjects/41586_2026_11402_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41586-026-11402-w?error=cookies_not_supported&code=8a664f3e-ac43-4ad6-a3f7-72b7a4c6719d",
+                "source": "Nature",
+                "date": "2026-12-09T16:38:50Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Breakthrough in self-assembly process could usher in next-generation displays",
+                "desc": "The record has been broken for the smallest LEDs that can be assembled to form an electronic display using an approach called solder-driven fluidic self-assembly.",
+                "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03688-7/d41586-026-03688-7_54072880.jpg",
+                "url": "https://www.nature.com/articles/d41586-026-03688-7?error=cookies_not_supported&code=2cac0619-ae20-495f-acee-c0f685675725",
+                "source": "Nature",
+                "date": "2026-12-09T16:38:49Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Thermodynamic signatures of a field-induced ordered intermediate phase in Na2Co2TeO6",
+                "desc": "The honeycomb cobaltate Na2Co2TeO6 has recently been proposed as a candidate material for hosting field-induced quantum spin liquid (QSL) behavior. Here, we present a comprehensive thermodynamic study of its low-temperature, high-field phase diagram using magnetization, specific heat, and magnetocaloric-effect measurements down to 1 K. In zero field, we observe a weak residual moment that provides further insight into the nature of the magnetic ground state. For in-plane magnetic fields (B∥a*), we identify three field-induced transitions at Bc1 ≃ 6 T, Bc2 ≃ 7.8 T, and Bc3 ≃ 10.4 T. The magnetic Grüneisen parameter and specific heat reveal clear thermodynamic signatures of these successive phase transitions enclosing two intermediate phases. Contrary to expectations for a field-induced QSL, the phase between Bc2 and Bc3 lacks enhanced magnetic entropy but instead shows behavior consistent with a distinct ordered state. Above Bc3, the absence of additional anomalies indicates a crossover to a conventional spin-polarized regime. Our results place stringent thermodynamic constraints on the proposed QSL scenario in Na2Co2TeO6, calling for further microscopic investigations to establish the precise nature of the field-induced phases.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41535-026-00958-5/MediaObjects/41535_2026_958_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41535-026-00958-5?error=cookies_not_supported&code=36a82fc6-ea57-4bb2-92cd-d473fb1975ed",
+                "source": "Nature",
+                "date": "2026-12-09T16:38:48Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "PlayStation Plus confirms 9 more free games in December's final free game update",
+                "desc": "Your extra and premium tier PlayStation Plus line-ups are here for December 2026.",
+                "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltb5ff52ff08d5fb99/6b1983cc6874e0c0bc26aee5/GAMINGbible_Review_Header_Template_Master_(1)_(3).png",
+                "url": "https://www.gamingbible.com/news/platform/playstation/playstation-plus-extra-premium-free-games-line-up-december-2026-044292-20261209",
+                "source": "GAMINGbible",
+                "date": "2026-12-09T16:38:41Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Switch 2 Features Nintendo's Secret \"NDSR\" Neural Network Upscaler",
+                "desc": "According to a well-known leaker, this tech has been used as far back as Mario Kart World. - <video url=\" Chronicles 3 is one game that appears to use NDS...",
+                "image": "https://images.digitalfoundry.net/1bf1fbfa32a48/1280x720.jpg",
+                "url": "https://www.digitalfoundry.net/news/2026/12/report-switch-2-features-nintendos-secret-ndsr-neural-network-upscaler",
+                "source": "Digital Foundry",
+                "date": "2026-12-09T16:38:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "PlayStation Plus Game Catalog and Classics Catalog lineup for December 2026 announced",
+                "desc": "Sony Interactive Entertainment has announced the December 2026 Game Catalog lineup for PlayStation Plus Extra and Premium subscribers…",
+                "image": "https://www.gematsu.com/wp-content/uploads/2026/12/PS-Plus-Catalog_12-09-26.jpg",
+                "url": "https://www.gematsu.com/2026/12/playstation-plus-game-catalog-and-classics-catalog-lineup-for-december-2026-announced",
+                "source": "Gematsu",
+                "date": "2026-12-09T16:37:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Asus launching new 4K OLED gaming monitor globally with built-in smartphone holder",
+                "desc": "Asus has presented a new 4K OLED gaming monitor. Featuring a built-in smartphone holder and an updated stand, the ROG Strix OLED XG27AQDMES-R replaces a sub-$500 monitor that Asus launched earlier this year.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/asus-ROG-Strix-OLED-XG27AQDMES-R-launch-kv.jpg",
+                "url": "https://www.notebookcheck.net/Asus-launching-new-4K-OLED-gaming-monitor-globally-with-built-in-smartphone-holder.1473080.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-09T16:37:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "UK warns of active exploitation of critical Microsoft software flaw",
+                "desc": "LONDON, Dec 9 (Reuters) - Britain's cybersecurity agency on Wednesday urged organisations to take immediate action to protect systems from a critical vulnerability affecting Microsoft's .NET Framework, saying it was aware of active exploitation of the flaw. The vulnerability, tracked as CVE-2026-142748, affects ASP.NET, a Microsoft technology used to run websites and online services, and could allow an unauthenticated attacker to execute malicious code on vulnerable servers.",
+                "image": "https://live.euronext.com/favicon.ico",
+                "url": "https://live.euronext.com/en/financial-news/uk-warns-active-exploitation-critical-microsoft-software-flaw",
+                "source": "Euronext Markets: Real-time Stock Market Data | live",
+                "date": "2026-12-09T16:34:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Microsoft Is Warning Millions of Users About a Serious Security Flaw-Here’s How to Keep Your Information Safe",
+                "desc": "The security flaw may allow hackers to take control of a computer system without consent",
+                "image": "https://s.yimg.com/lo/mysterio/api/42efc93b841ada3c685656e095e43eb293ec8ffbf6d7fadb454ab8b9e8ac10ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freader_s_digest_624%2F62f09d356507f873cb3d7ef821ed4835.jpg",
+                "url": "https://sg.news.yahoo.com/microsoft-warning-millions-users-serious-163245211.html",
+                "source": "Yahoo News Singapore",
+                "date": "2026-12-09T16:32:45Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "The Capitalist Origins of U.S. Artificial Intelligence Research during the Cold War",
                 "desc": "UW Department of History Madison History Club lecture by Devin Kennedy, Room 4281. Free.",
@@ -1174,99 +1264,99 @@
                 "source": "Digg",
                 "date": "2026-12-06T14:34:37Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Deals: Samsung UK offers up to £350 cashback for select Galaxy devices",
-                "desc": "The Galaxy Z Fold8, Z Fold8 Ultra and Z Flip8 get £200 cashback. The Galaxy S26 Ultra and S26+ get the same. Here is something that might simplify your...",
-                "image": "https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-4/-952x498w6/gsmarena_002.jpg",
-                "url": "https://www.gsmarena.com/deals_samsung_uk_offers_up_to_350_cashback_for_select_galaxy_devices-news-75782.php",
-                "source": "GSMArena.com",
-                "date": "2026-12-06T09:06:49Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chrome security update with 229 fixes: versions",
-                "desc": "Google’s Dec. 1, 2026 Chrome update includes 229 security fixes. Check the listed Windows, Mac, Linux and Android versions and learn how to check yours.",
-                "image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fgoogles-december-chrome-update-includes-229-security-fixes",
-                "url": "https://www.neoteo.com/en/googles-december-chrome-update-includes-229-security-fixes",
-                "source": "NeoTeo",
-                "date": "2026-12-06T09:02:09Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "GPD MicroPC 2: Ultracompact mini PC with a 7-inch touchscreen, battery, and up to 4 TB SSD gets an upgrade",
-                "desc": "GPD has introduced a new version of its ultracompact MicroPC 2. While the design remains familiar, the updated model promises improved performance.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gpdmicropc287.jpg",
-                "url": "https://www.notebookcheck.net/GPD-MicroPC-2-Ultracompact-mini-PC-with-a-7-inch-touchscreen-battery-and-up-to-4-TB-SSD-gets-an-upgrade.1469903.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-06T08:54:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Mechanically driven proton pump via carbon dots linked egg white hydrogel for piezo-protonic device",
-                "desc": "Biological tactile sensing relies on ion-mediated signaling to achieve rapid and low-loss transmission upon mechanical stimuli. Mimicking this phenomenon in soft materials is difficult because most piezoionic devices rely on diffusion of preloaded ions, causing ionic current signal decay with distance. Here, to address these limitations, we present a carbon dots (CDs) -crosslinked piezo-protonic egg white hydrogel (CEH) that operates as a mechanically driven proton pump, generating localized H⁺ under mechanical stimuli and supporting long-range, low-loss proton conduction consistent with a substantial Grotthuss-type contribution. The CDs within the hydrogen-bonded protein network serve as mechanically responsive proton-generating and signal-amplifying sites, while the hydrated egg-white matrix provides continuous hydrogen-bonded hydrated channels for proton transport. This proton generate-and-hop strategy overcomes the limitation of conventional ion diffusion and establishes a distinct framework for ionic signal transduction in soft matter. Bioinspired tactile sensing hydrogel materials relies on ion mediated signals, which is prone to signal decay. Here the authors design a carbon dots crosslinked piezo-protonic egg white hydrogel that generates protons locally, enabling long distance and low loss transduction of protonic signals in soft matter.",
-                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-                "url": "https://www.nature.com/articles/s41467-026-80354-6?error=cookies_not_supported&code=6b142ea1-5212-4fe5-8957-440b381c5696",
-                "source": "Nature",
-                "date": "2026-12-06T08:52:43Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Xiaomi 18 Pro Could Arrive Soon, Colour Variants Teased Ahead Of Launch; Check Expected India Price",
-                "desc": "The Xiaomi 18 Pro is expected to be priced between Rs. 1.6 lakh and Rs. 1.7 lakh in India, inclusive of import duties. However, the leak does not reveal its RAM and storage variants.",
-                "image": "https://sm.mashable.com/mashable_in/seo/default/xiaomi-18-pro_fe7v.jpg",
-                "url": "https://in.mashable.com/tech/116943/xiaomi-18-pro-could-arrive-soon-colour-variants-teased-ahead-of-launch-check-expected-india-price",
-                "source": "Mashable India",
-                "date": "2026-12-06T08:26:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Synthesis of magnetic MnFe2O4 nanocatalyst for efficient oxytetracycline degradation in aqueous solutions",
-                "desc": "The continuous discharge of antibiotic residues into aquatic environments is an environmental concern because of their persistence and potential contribution to antimicrobial resistance. In this study, magnetic MnFe2O4 nanoparticles were synthesized by co-precipitation and evaluated for oxytetracycline hydrochloride (OTC) removal in the presence of H2O2. Fe3O4 synthesized under comparable conditions was used as a reference catalyst. The materials were characterized using X-ray diffraction, electron microscopy, elemental analysis, Brunauer–Emmett–Teller (BET) surface area analysis, and vibrating sample magnetometry. Under the investigated conditions, OTC removal after 150 min reached 94.05% with MnFe2O4 and 87.62% with Fe3O4. The BET specific surface areas were 162 and 75 m2 g⁻1, respectively. The apparent pseudo-first-order rate constants were 0.0188 and 0.0139 min⁻1, respectively, subject to verification against the experimental data. Aqueous-phase total organic carbon (TOC) decreased by 93.9% and 87.2%, respectively; however, these decreases do not independently establish complete OTC mineralization. MnFe2O4 retained a similar OTC removal efficiency after six months of storage, decreasing from 94.05 to 93.70%. Overall, MnFe2O4 showed higher apparent OTC removal under the tested conditions, although the individual contributions of surface properties, adsorption, and catalytic oxidation require further investigation.",
-                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-                "url": "https://www.nature.com/articles/s41598-026-82627-y?error=cookies_not_supported&code=4dedf9bb-2990-4c9d-9571-1a17b107e68c",
-                "source": "Nature",
-                "date": "2026-12-06T08:24:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Physiologia Plantarum: Scope, APC and Preprints",
-                "desc": "Physiologia Plantarum journal sheet: Wiley-published, SPPS-owned, ISSNs, nine subject areas, OnlineOpen APC and preprint rules, checked 15 Nov 2026.",
-                "image": "https://casrai.org/api/og?title=Physiologia%20Plantarum%3A%20Scope%2C%20APC%20and%20Preprints&eyebrow=Guide&type=guide",
-                "url": "https://casrai.org/guides/physiologia-plantarum",
-                "source": "CASRAI",
-                "date": "2026-12-06T08:20:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Citizen's light-powered panda-dial chronograph is now on sale",
-                "desc": "Citizen has slashed the price of the Zenshin Chrono Super Titanium (CA4610-85A) by 25% in its Holiday Savings Event. The watch combines a Super Titanium case and integrated Y-link bracelet with the light-powered Calibre B620 Eco-Drive movement.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Citizen-Zenshin-Chrono-featured-image.jpg",
-                "url": "https://www.notebookcheck.net/Citizen-s-light-powered-panda-dial-chronograph-is-now-on-sale.1469883.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-06T08:19:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Humble Bundle offers $212 worth of turn-based RPGs for $15",
-                "desc": "Humble Bundle has introduced a new bundle full of turn-based RPGs. Named A Tactical Turn of Events, it is worth $211.54, and it is going for $15.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/A-limited-edition-Steam-Deck-OLED.jpg",
-                "url": "https://www.notebookcheck.net/Humble-Bundle-offers-212-worth-of-turn-based-RPGs-for-15.1468312.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-06T08:04:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Google's Antigravity hits 5 million weekly users and resets Gemini quota",
-                "desc": "Google's Antigravity agentic coding tool has reached 5 million weekly active users, Varun Mohan, who builds Antigravity at Google DeepMind, wrote on X on Dec. …",
-                "image": "https://mlq.ai/media/news_images/googles-antigravity-hits-5-million-weekly-users-and-resets-gemini-quota.jpg",
-                "url": "https://mlq.ai/news/googles-antigravity-hits-5-million-weekly-users-and-resets-gemini-quota/",
-                "source": "MLQ.ai",
-                "date": "2026-12-06T08:02:06Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Scholarship of the month: The Felix Scholarship",
+                "desc": "Indian students applying for a postgraduate degree in the UK are eligible for the Felix Scholarship",
+                "image": "https://student-cms.prd.timeshighereducation.com/sites/default/files/2026-12/GettyImages-2260641592.jpg",
+                "url": "https://www.timeshighereducation.com/student/news/scholarship-month-felix-scholarship",
+                "source": "Times Higher Education",
+                "date": "2026-12-09T16:40:24Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Reporters Ask Bots to Help Make a Bomb, Get Their Wish",
+                "desc": "A group of journalists just managed to do what AI safety experts say shouldn't be possible: They circumvented guardrails and got big-name chatbots to walk them through building...",
+                "image": "https://cdn.newser.com/image/1729370-12-20261209110702.jpeg",
+                "url": "https://www.newser.com/story/401316/bbc-probe-unearths-chatbots-laying-out-how-to-make-bomb.html",
+                "source": "Newser",
+                "date": "2026-12-09T16:37:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump Nemesis Spots Telling Melania Moment on Red Carpet",
+                "desc": "Jimmy Kimmel has spotted a bizarre moment of the first lady at the Kennedy Center Honors. The late-night show host roasted the president, 80, and his wife, Melania Trump, 56, for their red-carpet inte...",
+                "image": "https://s.yimg.com/lo/mysterio/api/46233967f9b460d85f0ae660719b3c34b5f255822bd4a7d55c22e09f3441b63d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2F27013b5cbe86003e49e5abafb45436ff.jpg",
+                "url": "https://ca.news.yahoo.com/trump-nemesis-spots-telling-melania-163606542.html",
+                "source": "Yahoo News Canada",
+                "date": "2026-12-09T16:36:06Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "U.K. blames Iran for July cyberattack, charges dual national with spying on Foreign Office staff",
+                "desc": "The U.K. government said Wednesday that Iran likely carried out an international cyberattack in July that disrupted a British company. Separately, a British-Iranian dual national was charged with conducting surveillance on workers at Britain's Foreign Office.",
+                "image": "https://i.cbc.ca/ais/97a382b4-e763-4dff-9d24-18ff5fa32796,1796813413740/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6048%2C3402%29%3BResize%3D620",
+                "url": "https://www.cbc.ca/news/world/uk-iran-cyberattack-foreign-office-surveillance-9.7453788",
+                "source": "CBC",
+                "date": "2026-12-09T16:35:41Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Iraqi PM al-Zaidi holds talks with Iranian FM Araghchi",
+                "desc": "Iraq’s Prime Minister Ali al-Zaidi has received his Iranian counterpart Abbas Araghchi and his accompanying...",
+                "image": "https://www.dawn.com/_img/social-default.jpg",
+                "url": "https://www.dawn.com/news/2050129/iraqi-pm-al-zaidi-holds-talks-with-iranian-fm-araghchi",
+                "source": "Dawn",
+                "date": "2026-12-09T16:35:34Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Cheetahs face bleak century ahead despite conservation wins, IUCN assessment shows",
+                "desc": "With fewer than 7 000 wild cheetahs remaining, a landmark IUCN Green Status assessment reveals that even under the most optimistic scenario, the big cat may…",
+                "image": "https://images.newsteam.io/image/400/GbSdY1y2zcmrfKV8AkjY4TL4u3cZyhmHy1ReYHLuZqMUgbFmN1tVrNGy3bErNKcRgAxdWzuMyfkKtPgndtEzhheiuhDTriwiEbtPi2ddzXwh3icxDto1a5xXnNUwxvjnUFsALLGQUBjwT1wQLyYd1",
+                "url": "https://mg.co.za/the-green-guardian/2026-12-09-cheetahs-may-never-fully-recover-across-their-historic-range-iucn-assessment-finds/",
+                "source": "Mail & Guardian",
+                "date": "2026-12-09T16:33:05Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Diana’s ‘revenge dress’ sells at New York City auction for a record $5.8m",
+                "desc": "Black silk dress, which will cost $7.2m after auction fees, supersedes $4.81m sale of Marilyn Monroe gown",
+                "image": "https://i.guim.co.uk/img/media/afc53b80850074afd123764499d6bbe5241fc556/0_159_1417_1132/master/1417.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=29555f7860f4dc2c7138a9510ce915d0",
+                "url": "https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction",
+                "source": "The Guardian",
+                "date": "2026-12-09T16:32:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "US Cautions Foreign Nationals in the Country on What to Do After Changing Addresses",
+                "desc": "New USCIS guidance requires most foreign nationals in the US to report address changes within 10 days, outlines exemptions and warns of possible penalties.",
+                "image": "https://cdn.yen.com.gh/images/1200x675/eecbdabe8101c561.jpeg?v=1",
+                "url": "https://yen.com.gh/world/317144-us-warns-foreigners-country-what-changing-addresses/",
+                "source": "Yen News",
+                "date": "2026-12-09T16:30:56Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "'Dealing with Iran would require uncomfortable political compromises Trump is not willing to make'",
+                "desc": "Carys Garland is pleased to welcome Ali Vaez, Crisis Group's Iran Project Director and Senior Adviser to the President. “The Iranians would much prefer to shut down their economy rather than capitulating to US terms,” explains Vaez. As Iran faces",
+                "image": "https://news.inbox.eu/w/img/ee/dd/eedd3d7d18f480dc43.jpg",
+                "url": "https://news.inbox.lv/1513bym-dealing-with-iran-would-require-uncomfortable-political-compromises-trump-is-not-willing-to-make?language=en",
+                "source": "Inbox.lv",
+                "date": "2026-12-09T16:27:37Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Second man sentenced for the assault of Strabane man five years ago",
+                "desc": "A second man has been sentenced to prison for the assault of a man in Strabane in November 2021 30-year-old Daniel McColgan pleaded guilty to causing grievous bodily harm and 31-year-old Josh McLaughlin pleaded guilty to common assault at a previous hearing in Dungannon Crown Court on 8th September, 2025. Daniel McColgan appeared before Omagh […]",
+                "image": "https://highlandradio.com/wp-content/uploads/2026/12/daniel-mccolgan.jpg",
+                "url": "https://highlandradio.com/2026/12/09/second-man-sentenced-for-the-assault-of-strabane-man-five-years-ago/",
+                "source": "Highland Radio",
+                "date": "2026-12-09T16:27:22Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "350 Nepali workers protest alleged exploitation at Turkish factory",
                 "desc": "Workers at Kumtel in Ankara accuse the company of paying less than agreed, denying overtime wages and violating employment contracts. Some say they paid recruitment agencies up to Rs1 million to secure their jobs.",
@@ -1806,98 +1896,8 @@
                 "source": "The Independent",
                 "date": "2026-12-06T15:01:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Zelenskyy confirms US has not invited him to G20 summit",
-                "desc": "Volodymyr Zelenskyy says he has received no invitation to the G20 summit in Miami, while Donald Trump has invited Vladimir Putin to attend.",
-                "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/a/971594/aa6cec63c8562843fa99b0fa22eb6bf3.jpeg?w=1200&q=85&stamp=1796549913",
-                "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066280/",
-                "source": "Українська правда",
-                "date": "2026-12-06T09:37:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Race to replace Netanyahu: Eisenkot faces Sunday night deadline to form Israel government",
-                "desc": "Former Israeli military chief Gadi Eisenkot faces a Sunday night deadline to inform President Isaac Herzog whether he has managed to form a government to",
-                "image": "https://static.toiimg.com/thumb/msid-136496985,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/world/middle-east/race-to-replace-netanyahu-eisenkot-faces-sunday-night-deadline-to-form-israel-government/articleshow/136496916.cms",
-                "source": "The Times of India",
-                "date": "2026-12-06T09:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Israel keeps killing Hamas leaders, but little changes on the ground in Gaza",
-                "desc": "Analysis: The killing of Nafid Zibeh highlights Israel’s intelligence capabilities, yet Hamas continues to recruit and rebuild its ranks; the planned deployment of an international stabilization force could further restrict Israel’s freedom of action",
-                "image": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/06/r1HVIjMeXg/r1HVIjMeXg_0_219_1080_608_0_large.jpg",
-                "url": "https://www.ynetnews.com/opinions-analysis/article/b100hjoglqx",
-                "source": "Ynetnews",
-                "date": "2026-12-06T09:33:23Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Japanese defence minister’s wife hits two, including son, with car at parking lot",
-                "desc": "The son sustained abrasions, while a security guard suffered a fractured pelvis. Read more at straitstimes.com.",
-                "image": "https://cassette.sphdigital.com.sg/image/straitstimes/417e02ec210131b59f6261b0833ca37429d12551fb262a08b01997ad5a551477?t=og",
-                "url": "https://www.straitstimes.com/asia/east-asia/japanese-defence-ministers-wife-hits-two-including-son-with-car-at-parking-lot",
-                "source": "The Straits Times",
-                "date": "2026-12-06T09:29:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Swapon calls for research-based policymaking to address immediate challenges",
-                "desc": "The political adviser observed that research and intellectual resources could also serve harmful purposes, including weakening state institutions and creating systems of systematic exploitation.",
-                "image": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/08/22/swapon_.jpg",
-                "url": "https://www.tbsnews.net/bangladesh/swapon-calls-research-based-policymaking-address-immediate-challenges-1624711",
-                "source": "The Business Standard",
-                "date": "2026-12-06T09:28:28Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Fire breaks out in Chinese traffic tunnel, killing 26",
-                "desc": "Chinese state media reports a truck caught fire in a tunnel in southeastern China, trapping other vehicles and killing 26 passengers on a long distance bus",
-                "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x1937+0+179/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg",
-                "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
-                "source": "NPR",
-                "date": "2026-12-06T09:20:25Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Vatican delays synod ecclesial assembly to early 2029",
-                "desc": "The Vatican said on Dec. 3 that it would delay its anticipated synod ecclesial assembly by about three",
-                "image": "https://cbcpnews.net/cbcpnews/wp-content/uploads/2026/06/202410-SynodonSynodality-VaticanMedia-010.jpeg",
-                "url": "https://cbcpnews.net/cbcpnews/vatican-delays-synod-ecclesial-assembly-to-early-2029/",
-                "source": "CBCPNews",
-                "date": "2026-12-06T09:19:57Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Taken off air in Pakistan? Al Jazeera runs into undeclared curbs over Balochistan attack coverage",
-                "desc": "In August, Pakistan government blocked access to Al Jazeera’s website over its coverage of elections in Pakistan-occupied Kashmir.",
-                "image": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/08/Al-Jazeera-offices.jpg",
-                "url": "https://theprint.in/world/taken-off-air-in-pakistan-al-jazeera-runs-into-undeclared-curbs-over-balochistan-attack-coverage/3119032/",
-                "source": "ThePrint",
-                "date": "2026-12-06T09:15:10Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-                "desc": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg",
-                "url": "https://www.bbc.com/news/articles/cmy0e526n42jo",
-                "source": "BBC",
-                "date": "2026-12-06T09:12:23Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "EU Agrees €600 Million Migration Solidarity Framework as Europe Faces Test of Collective Responsibility",
-                "desc": "The agreement reached on 3 December represents a significant stage in the implementation of the EU Pact on Migration and Asylum, which entered into",
-                "image": "https://eutoday.net/wp-content/uploads/2026/12/4_grodotzki_seawatch3_20181219_3388.jpeg",
-                "url": "https://eutoday.net/eu-migration-solidarity-framework-2027/",
-                "source": "EU Today",
-                "date": "2026-12-06T09:10:27Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-09T13:41:42.096846Z"
+    "lastGlobalSync": "2026-12-10T04:40:35.670641Z"
 }
