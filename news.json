@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
+                "desc": "U.S. chip designers are getting a second domestic home for leading-edge manufacturing.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2ae0c04cb8db1d10d7d525e274a6020774f066ba-1290x860.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2026/12/17/taiwan-semi-locks-in-on-texas-county-for-226-billion-project/",
+                "source": "The Motley Fool",
+                "date": "2026-12-17T19:14:19Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Future of Adelaide's iconic Magic Cave uncertain as David Jones announces more store closures",
+                "desc": "The future of the 130-year-old Magic Cave is uncertain following the announcement that the David Jones outlet in Adelaide's Rundle Mall is among four more stores that will close across the country.",
+                "image": "https://live-production.wcms.abc-cdn.net.au/f4f5ca13a425d47f2c156ac245e1b262?impolicy=wcms_watermark_news&cropH=937&cropW=1665&xPos=0&yPos=63&width=862&height=485&imformat=generic",
+                "url": "https://www.abc.net.au/news/2026-12-18/david-jones-store-closure-prompts-questions-about-magic-cave/107513548",
+                "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+                "date": "2026-12-17T19:11:29Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "PETIL: Predicting Expansion of Tumor Infiltrating Lymphocytes for the adoptive cell immunotherapy in bladder cancers",
+                "desc": "Author summary Treatment with autologous tumor-infiltrating lymphocytes (TIL) that are expanded ex vivo from a given tumor and then reinfused into the patient is a promising personalized immunotherapy. However, the TIL expansion takes about 4–6 weeks, thus developing tools that predict whether TIL growth will be successful can help to avoid delays in treatment of patients whose cancer specimens would not yield successful TIL expansion. Our Predictor of Expansion of TIL (PETIL) is a machine-learning model that uses patients’ demographic information, clinical tumor classification, and biological tumor specimen-based measurements to determine a minimal set of these data features that are predictive of TIL expansion outcome. We applied this model to data from bladder cancer patients collected at Moffitt Cancer Center and showed that PETIL has favorable performance metrics for the dataset of a moderate size. Thus, this is a promising first step in creating a computational predictor that can support clinicians in determining which patients are candidates for TIL immunotherapy. The developed PETIL pipeline can also be adjusted to predict TIL expansion using data from other solid tumors of patients who can potentially be treated with adoptive cell therapy (ACT).",
+                "image": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1015024.g005&size=inline",
+                "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015024",
+                "source": "PLOS",
+                "date": "2026-12-17T19:08:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ten quick tips for releasing trustworthy bioinformatics tools built with artificial intelligence",
+                "desc": "Artificial intelligence has changed how scientific software is developed, allowing researchers to produce working prototypes in hours. Coding, however, is only one step in creating a scientific tool. Developers must still establish that a tool is needed, define a testable scientific claim, demonstrate biological validity, benchmark it fairly, document its limitations, and sustain it after release. When these responsibilities are neglected, the field accumulates redundant software, weakly validated methods, and abandoned repositories. We use the term computational biology slop to describe tools released without adequate evidence of need, validity, added value, limitations, or continuity. Existing guidance has addressed AI-assisted coding and how researchers should evaluate published software, but less attention has been given to the decisions and evidence required from developers before and after release. Here, we present 10 quick tips organized across the software life cycle, from identifying a genuine capability gap and defining a defensible scope to verifying AI-suggested methods, biological validation, benchmarking, reproducible release, long-term maintenance, and eventual deprecation. Our aim is to help researchers reinvest the time saved by AI-assisted development into the evidence and continued support required for trustworthy scientific software.",
+                "image": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1015015.g001&size=inline",
+                "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015015",
+                "source": "PLOS",
+                "date": "2026-12-17T19:08:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Reduced-precision stochastic simulation for mathematical biology",
+                "desc": "Author summary Computer simulation of random molecular events is a standard way to study how cells behave, from single genes switching on and off to genetic circuits that keep time. The most widely used method, Gillespie’s stochastic simulation algorithm, is exact but slow: it follows every reaction one at a time and must be repeated thousands of times to give reliable statistics. Weather and climate scientists have made their simulations cheaper by computing with fewer digits, because the resulting rounding error is swamped by other uncertainties. We asked whether the same idea works in biology, where the simulated molecular randomness is itself a large source of noise. Across five standard models, computing reaction rates with 16-bit numbers while keeping running totals in higher precision reproduced full-precision statistics for four models, and slightly changed how often a two-state switch chose each state. Storing every number in 16 bits could make simulations fail badly, but stochastic rounding, which rounds up or down at random so that errors cancel on average, repaired most failures. We explain each failure and give practical guidance on when lower precision is safe.",
+                "image": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1014286.g007&size=inline",
+                "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014286",
+                "source": "PLOS",
+                "date": "2026-12-17T19:08:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A mechanistic model of protein kinase A dynamics under pro- and anti-nociceptive inputs",
+                "desc": "Author summary Pain perception is modulated by a complex network of signaling pathways activated by different receptors with opposing effects. A key player in this process is protein kinase A (PKA), whose regulation by both serotonin and opioid receptors is not yet fully understood. In this study, we developed a mathematical model to investigate how these opposing signals affect PKA activity in sensory neurons. After estimating the unknown model parameters from a comprehensive dataset, we were able to quantitatively analyze the dynamic behavior of the system and use it for comparison of alternative circuit topologies. Our model provides a valuable tool for integrating diverse molecular interactions involved in pain processing and could help guide future efforts to develop better treatments for chronic pain and reduce opioid tolerance.",
+                "image": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1015022.g008&size=inline",
+                "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015022",
+                "source": "PLOS",
+                "date": "2026-12-17T19:08:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Kmart shoppers stunned by major change in the toy aisle",
+                "desc": "This extreme measure at the Sydney store is in addition to a recent upgrade of its entry/exit which has also been upgraded.",
+                "image": "https://static.ffx.io/images/$zoom_0.3504%2C$multiply_3%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/ed1d7746e48b0cae01ffd8583ba0d884f5f1945514c98060c9ba11ca3e042c8f",
+                "url": "https://www.nine.com.au/lifestyle/money/kmart-security-measures-lego-boxes-locked-up-theft-crackdown-20261218-p61n7j.html",
+                "source": "Nine.com.au",
+                "date": "2026-12-17T19:08:16Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hamilton Central McDonald’s opens with 170 seats, playground and drive",
+                "desc": "Hamilton is now home to Waikato’s bougiest McDonald’s, as the fast-food chain opens its new flagship branch on Victoria St. McDonald’s bought the old Gateway...",
+                "image": "https://www.nzherald.co.nz/resizer/v2/NGJDMS4MJVE4JEGMF27MHWBNOE.jpg?auth=bc9d0253c80fe2f35ea04640ec77354a50c344511896b0ad408663fa246aeaec&width=1200&height=675&quality=70&smart=true",
+                "url": "https://www.nzherald.co.nz/waikato-news/news/hamilton-central-mcdonalds-opens-with-170-seats-playground-and-drive-thru/X4YYOWBADJCELPUCDECZ3R36JI/",
+                "source": "NZ Herald",
+                "date": "2026-12-17T19:06:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Advice: ‘I want to end my relationship",
+                "desc": "“Our relationship isn’t working and we need to split, but I can’t afford to move out.” As a long-time family lawyer, I’ve seen this scenario play out...",
+                "image": "https://www.nzherald.co.nz/resizer/v2/FFBQUHJXXVCXVJYT4RC4EBWEQY.jpg?auth=6d088a9177c127d1cd40ba4a61bbae0dbabb08441de6c0a2d373b2047c492a39&width=1200&height=675&quality=70&focal=1146%2C429&smart=false",
+                "url": "https://www.nzherald.co.nz/lifestyle/separating-at-christmas-a-family-lawyer-on-what-to-do-if-you-cant-afford-to-move-out-lauren-milne/GWM4Q5DJWZFNRBP7E72OGRNVWE/",
+                "source": "NZ Herald",
+                "date": "2026-12-17T19:05:47Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping",
+                "desc": "Predicting protein function from sequence is a central problem in computational biology. Although deep learning has advanced predictive accuracy, most models remain difficult to interpret, offering little insight into which residues drive a given functional prediction. We present a framework that jointly addresses performance and interpretability. First, protein sequences are encoded with embeddings from the ESM-2 protein language model and processed by a hybrid convolutional neural network (CNN) and multilayer perceptron (MLP) architecture with residual connections and gated units, predicting Gene Ontology (GO) terms as a multi-label classification task. Second, we introduce a gradient-based saliency mapping method that computes a global, function-specific importance vector from input gradients and projects it onto individual residues through cosine similarity with per-residue ESM-2 embeddings, yielding an interpretable and quantitatively assessable importance map. On the DeepGOPlus benchmark data, our model achieved a molecular-function Fmax of 0.485 ± 0.005 and an AUPR of 0.466 ± 0.007 (mean ± SD, five training seeds), compared with 0.464 ± 0.014 and 0.421 ± 0.013 for a one-hot-encoded CNN baseline, with the largest gain for proteins distant from the training set. We evaluated the maps for four GO terms against domain and site annotations and with masking tests. For all four terms, masking the highest-ranked residues lowered the predicted score more than masking random or lowest-ranked residues, showing that the maps reflect what the model uses. Their agreement with annotated domains depended on the term: it was clearest for protein kinase activity, and the model relied on these domains only for the two terms it predicts well. These results suggest that combining protein-language-model representations with a quantitatively validated saliency method can narrow the gap between predictive deep learning models and biologically interpretable tools for hypothesis generation, provided that faithfulness to the model and agreement with annotations are assessed separately.",
+                "image": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364263.g003&size=inline",
+                "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364263",
+                "source": "PLOS",
+                "date": "2026-12-17T19:04:38Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Gold struggles below $3,700 as hawkish Fed outlook caps upside",
                 "desc": "Gold (XAU/USD) consolidates gains below $3,700 on Thursday. A softer US Dollar (USD) lends support to the metal, though the Federal Reserve’s (Fed) hawkish monetary policy outlook continues to act as a headwind. At the time of writing, XAU/USD trades around $3,688, up 0.80% on the day.",
                 "image": "https://editorial.fxsstatic.com/images/i/gold-02.jpg",
@@ -542,99 +632,99 @@
                 "source": "ABS-CBN",
                 "date": "2026-12-16T11:07:27Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Trump touts $625B in ‘investments and purchases,’ hosts Xi Jinping as G20 summit wraps in Miami",
-                "desc": "President Donald Trump caps two days of global diplomacy at Trump National Doral with a private dinner with Chinese leader Xi Jinping.",
-                "image": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/786698984a36a59830667196f06f02d9.jpg",
-                "url": "https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15",
-                "source": "Fox News",
-                "date": "2026-12-16T04:58:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Gold rate in Bengaluru today: Check the latest 24K, 22K and 18K prices per 10 grams and weekly price movement",
-                "desc": "Gold rate today in Bengaluru on 16 December 2026: Check the latest 24K, 22K and 18K gold prices per 10 grams, daily price movement and additional charges buyers should consider before purchasing jewellery.",
-                "image": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/COMMODITIES-RESEARCH-GOLDMAN-SACHS-0_1766736831053_1766736849288_1797395397297_8rtN_7ad4e8a9-bd36-4316-a993-288a88f9aa06_OHGO.JPG",
-                "url": "https://www.livemint.com/money/personal-finance/gold-rate-in-bengaluru-today-check-the-latest-24k-22k-and-18k-prices-per-10-grams-and-weekly-price-movement-11797395210811.html",
-                "source": "Livemint",
-                "date": "2026-12-16T04:55:34Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "SkyCity, Decjuba latest companies to be hit by data breach",
-                "desc": "SkyCity says a hacker accessed the system of their online gift voucher provider.",
-                "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/nzs-largest-casino-agrees-to-close-for-five-days-after-host-RQII4DUJIBFQVCUKQAGG2A6SKI.png?auth=7e04c5e6c7f3f33b1521504bf607cae5e5e9a9826643334e4563f1196662ab57&quality=70&width=600&height=315&focal=960%2C540",
-                "url": "https://www.1news.co.nz/2026/12/16/skycity-decjuba-latest-companies-to-be-hit-by-data-breach/",
-                "source": "1News",
-                "date": "2026-12-16T04:52:44Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Clampdown urged on parking for 'weeks at a time' near Nelson airport",
-                "desc": "Businesses frustrated by long term parking in the area, creating congestion and restricting spots available for legitimate customers.",
-                "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/businesses-say-long-stay-parking-is-creating-congestion-and-EQV67ICS75GSPBPY4P7KGEOE24.jpg?auth=81700e01759865b369c26db3454067c6b5d28e0d180f1183c0c534c2ff6bdc29&quality=70&width=600&height=315&focal=2861%2C1089",
-                "url": "https://www.1news.co.nz/2026/12/16/clampdown-urged-on-parking-for-weeks-at-a-time-near-nelson-airport/",
-                "source": "1News",
-                "date": "2026-12-16T04:52:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Australian department store Myer reveals massive new 'beauty hall'",
-                "desc": "Myer Group opens the doors of its refurbished 4500sqm two-storey Sydney space six months in the making.",
-                "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/department-store-myers-unveiled-a-4500smq-beauty-hall-in-the-MOEXSZC4W5BGHJAEZ4W4SOYVMY.jpg?auth=63ab922be8808fa047788854b22586a365e2b5d0638e8744285b7f56f831de55&quality=70&width=600&height=315&focal=359%2C209",
-                "url": "https://www.1news.co.nz/2026/12/16/australian-department-store-myer-reveals-massive-new-beauty-hall/",
-                "source": "1News",
-                "date": "2026-12-16T04:50:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "McDonald’s loses bid for Redfern restaurant",
-                "desc": "McDonald’s loses bid for Redfern restaurant",
-                "image": "https://static.ffx.io/images/$zoom_2.1265%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_2%2C$y_0/t_crop_custom/q_86%2Cf_auto/50d1a868f7d7d9ff56e3c03899d7c53428d6d9aef9f05ff4d54dd00792053866",
-                "url": "https://www.smh.com.au/national/nsw/it-s-a-mcno-from-redfern-mcdonald-s-loses-divisive-bid-for-inner-sydney-fast-food-outlet-20261216-p61mub.html",
-                "source": "SMH.com.au",
-                "date": "2026-12-16T04:48:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nifty IT down 2.5% as HCL Tech, Infosys, LTM crash; Indian IT stocks fall amid rebound in global tech shares",
-                "desc": "The Nifty IT index plunged as much as 2.5 percent, with HCL Tech, LTM and Infosys falling over 3 percent each, while Asian technology stocks and Nasdaq futures reversed early losses. Expectations of further US Fed rate hikes and revised H-1B wage requirements remain key headwinds for Indian IT companies.",
-                "image": "https://images.moneycontrol.com/static-mcnews/2026/10/20261027013223_sensex_nifty_sensexdown.jpg",
-                "url": "https://www.moneycontrol.com/news/business/markets/nifty-it-down-2-5-as-hcl-tech-infosys-ltm-crash-indian-it-stocks-fall-amid-rebound-in-global-tech-shares-14104993.html",
-                "source": "Moneycontrol.com",
-                "date": "2026-12-16T04:46:56Z",
-                "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "At L'Occitane's Holiday Atelier, Christmas becomes more than a feast for the eyes",
-                "desc": "Time travel remains impossible. But if there's one thing that could easily transport us back to cherished memories, it is scent. A familiar note has a way of...",
-                "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/16/154314.webp",
-                "url": "https://mb.com.ph/2026/12/16/at-loccitanes-holiday-atelier-christmas-becomes-more-than-a-feast-for-the-eyes",
-                "source": "Manila Bulletin",
-                "date": "2026-12-16T04:46:10Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "HSBC to Write Down $8.5B from BoCom Equity Accounting Change",
-                "desc": "HSBC will write down $8.5 billion in equity by switching BoCom accounting to fair value in 2027, with minimal impact on capital ratios or payouts.",
-                "image": "https://www.globalbankingandfinance.com/i/cloud-487e6f5f-8d71-47fe-8f52-b609c0f3a478/width=1200,height=630,quality=80,format=auto,fit=cover/",
-                "url": "https://www.globalbankingandfinance.com/hsbc-write-down-8-5-billion-equity-change-bocom-accounting/",
-                "source": "Global Banking & Finance Review",
-                "date": "2026-12-16T04:41:49Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Band loses temper with Albanese over use of song in post",
-                "desc": "Members of The Temper Trap have criticised the prime minister’s use of their hit track on a social media post about his meeting with an AI chief.",
-                "image": "https://static.ffx.io/images/$zoom_0.2442%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_13%2C$y_0/t_crop_custom/q_86%2Cf_auto/cbaee6adccceb9b2be2f70818a041c5243dfa4dc",
-                "url": "https://www.theage.com.au/culture/music/australian-band-loses-temper-with-albanese-over-use-of-song-in-ai-post-20261216-p61my6.html",
-                "source": "The Age",
-                "date": "2026-12-16T04:40:27Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+                "desc": "The 13-inch M5 MacBook Air is back down to its Black Friday sale price of $999.99 for a limited time, while the 15-inch model is on sale starting at $1,199.99.",
+                "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+                "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+                "source": "The Verge",
+                "date": "2026-12-17T19:15:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Google Finance Launches Worldwide on iPhone",
+                "desc": "The Google Finance app syncs portfolios with the web and offers real-time market data, interactive stock charts, and AI-assisted research.",
+                "image": "https://www.iclarified.com/images/news/104583/104583/104583-1280.jpg",
+                "url": "https://www.iclarified.com/104583/google-finance-launches-worldwide-on-iphone",
+                "source": "iClarified",
+                "date": "2026-12-17T19:13:26Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trendy LA skatewear store closes after 10-year run",
+                "desc": "RIPNDIP, a skating and apparel store started by Ryan O’Connor, has closed after 10 years, delivering another blow to Los Angeles’ struggling Fairfax Avenue.",
+                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-pmgcw91mp-1797534548362.jpg?quality=75&strip=all&1797516630&w=1200",
+                "url": "https://nypost.com/2026/12/17/business/trendy-la-skatewear-store-closes-after-10-year-run/",
+                "source": "New York Post",
+                "date": "2026-12-17T19:13:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "New features and expected release date",
+                "desc": "iOS 27.4 is in beta testing with new features for iPhone users. Here's the full list of what's new and when to expect a release.",
+                "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27.4.webp?resize=1200,628",
+                "url": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
+                "source": "9to5Mac",
+                "date": "2026-12-17T19:11:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Distinct computations underlie movement error parsing during implicit motor adaptation and perturbation detection",
+                "desc": "Author summary Humans are remarkably skillful at adapting voluntary movements to novel contexts and environments. Much of this motor flexibility depends on accurately determining whether a movement error was caused by an external perturbation or by intrinsic motor variability, the former requiring adaptation while the latter should be ignored. Here, we investigated the relationship between implicit motor adaptation to visual perturbations (rotated feedback of reaching movements) and our ability to consciously detect those same perturbations. Through a combination of behavioral testing and mathematical modeling, we show a striking dissociation between the two behaviors. Participants implicitly adapted their reaches in response to visual rotations as small as 1° but were unable to reliably report the presence of a rotation until it was nearly four times as large. Our modeling work indicates that two distinct strategies underlie implicit motor adaptation and explicit perturbation detection. For adaptation, small discrepancies between vision and proprioception, our sense of where our body and limbs are in space, automatically trigger an adaptive response. In contrast, for explicit perturbation detection, participants combined noisy sensory information with prior expectations about motor performance and the environment in a statistically optimal manner.",
+                "image": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1015013.g006&size=inline",
+                "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015013",
+                "source": "PLOS",
+                "date": "2026-12-17T19:08:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A mechanistic model of protein kinase A dynamics under pro- and anti-nociceptive inputs",
+                "desc": "Author summary Pain perception is modulated by a complex network of signaling pathways activated by different receptors with opposing effects. A key player in this process is protein kinase A (PKA), whose regulation by both serotonin and opioid receptors is not yet fully understood. In this study, we developed a mathematical model to investigate how these opposing signals affect PKA activity in sensory neurons. After estimating the unknown model parameters from a comprehensive dataset, we were able to quantitatively analyze the dynamic behavior of the system and use it for comparison of alternative circuit topologies. Our model provides a valuable tool for integrating diverse molecular interactions involved in pain processing and could help guide future efforts to develop better treatments for chronic pain and reduce opioid tolerance.",
+                "image": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1015022.g008&size=inline",
+                "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1015022",
+                "source": "PLOS",
+                "date": "2026-12-17T19:08:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A data-driven correction framework for axial- and radial-position-dependent intensity attenuation in volumetric fluorescence microscopy",
+                "desc": "Author summary Modern microscopy lets us watch living cells and embryos in three dimensions, but measuring brightness accurately is harder than it seems. Signals often become weaker not only when molecules are less abundant, but also when they lie deeper in the specimen or farther from the center of the image. This makes it difficult to tell whether differences in brightness reflect biology or simply the position of a cell within the microscope field. Existing correction methods typically rely on separately acquired reference measurement samples or on image-level statistical patterns. In this study, we took a different approach. Using the highly reproducible development of nematode (C. elegans) embryos, we compared cells that should be biologically equivalent across multiple embryos and used those repeated observations to estimate imaging bias directly from the biological images themselves. Our method corrects for both axial- and radial-dependent attenuation simultaneously within a unified statistical framework, requiring no such reference data. Beyond simply improving consistency, we uncovered an unexpected result: the radial bias inferred from real embryos was opposite in sign to what calibration samples would predict. This underscores the need for specimen-specific, data-driven correction. Our framework should help make live imaging more quantitatively accurate for studying dynamic biological processes in complex three-dimensional specimens.",
+                "image": "https://journals.plos.org/ploscompbiol/article/figure/image?id=10.1371/journal.pcbi.1014987.g007&size=inline",
+                "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1014987",
+                "source": "PLOS",
+                "date": "2026-12-17T19:08:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Early lactate clearance predicts early in-hospital mortality in critically ill patients with chronic obstructive pulmonary disease: A multicentre retrospective cohort study using the eICU collaborativ",
+                "desc": "Background/Objectives Early lactate clearance is an established prognostic marker in sepsis, but its value in critically ill patients with chronic obstructive pulmonary disease (COPD) is unknown. This study examined whether early lactate clearance independently predicts in-hospital mortality and whether this signal is constant over the admission. Methods In this retrospective cohort study using the eICU Collaborative Research Database (208 US hospitals, 2014–2015), adults with COPD admitted to intensive care for any reason, with an admission lactate ≥2.0 mmol/L and a separate repeat lactate at 4–8 h, and alive at the 6-h landmark, were included. Clearance was the percentage reduction between the two measurements. Logistic regression (primary estimand), Fine–Gray competing-risk, and hospital random-intercept models were adjusted for a pre-specified set: admission lactate, APACHE IV, age, and beta2-agonist exposure. Results Of 444 patients (158 deaths, 35.6%; 44% with sepsis), higher clearance was independently associated with lower mortality (adjusted odds ratio per 1 standard deviation 0.68, 95% CI: 0.53–0.86; Fine–Gray subdistribution hazard ratio 0.73, 95% CI: 0.61–0.88). The association was concentrated early (adjusted hazard ratio 0.65, 95% CI: 0.56–0.74, during days 0–3 vs. 1.05, 95% CI: 0.78–1.41, thereafter). Adding clearance to the pre-specified covariates improved discrimination modestly (area under the curve 0.823 to 0.839; difference 0.015, 95% CI: 0.002–0.028). Admission albumin did not modify the association. Results were robust to adjustment for or exclusion of sepsis, but the association was imprecise and not evident in the 78 patients (18%) admitted for a respiratory diagnosis. Conclusions In critically ill COPD patients with hyperlactataemia, mostly admitted for non-respiratory reasons, early lactate clearance was independently associated with in-hospital mortality, mainly in the first three days. Its incremental value over APACHE IV is modest; it may serve as an early, low-cost prognostic adjunct rather than a causal target, and its value in COPD exacerbations remains uncertain.",
+                "image": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364518.g004&size=inline",
+                "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364518",
+                "source": "PLOS",
+                "date": "2026-12-17T19:02:37Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Effect of the drug-drug interaction between cefmetazole and warfarin on PT-INR elevation: A retrospective observational study",
+                "desc": "Cefmetazole (CMZ) contains an N-methylthiotetrazole group and inhibits vitamin K epoxide reductase complex subunit 1 (VKORC1), the same target as warfarin (WF). Concomitant use may increase bleeding risk because of an elevated prothrombin time–international normalized ratio (PT-INR). Case reports have described bleeding and other adverse events associated with concomitant use, but comprehensive studies using clinical data are lacking. We investigated the effects of WF and CMZ coadministration on coagulation using the Japanese Adverse Drug Event Report database (JADER) and medical records. A signal detection analysis of JADER data evaluated PT-INR elevation, calculating adjusted reporting odds ratios (aRORs) with 95% confidence intervals (CIs). Additionally, medical records from two hospitals were reviewed. PT-INR and PT-INR/dose changes were compared before, during, and one week after concomitant use. A significant positive signal for PT-INR elevation was observed when WF was co-administered with CMZ (aROR = 785.9, 95% CI: 423.6 to 1458.3, P < 0.0001). Among 21 patients identified from medical records, both PT-INR and PT-INR/dose increased significantly during coadministration compared with the pre- and post-treatment periods (P < 0.05). Concomitant WF and CMZ use may increase PT-INR via VKORC1 inhibition. Careful coagulation monitoring may be necessary.",
+                "image": "https://journals.plos.org/plosone/article/figure/image?id=10.1371/journal.pone.0364615.g003&size=inline",
+                "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364615",
+                "source": "PLOS",
+                "date": "2026-12-17T19:02:37Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Apple's Self Service Repair program expands to India",
+                "desc": "Apple also launched the Genuine Parts Distributor program in India. Apple announced the Self Service Repair program in 2021, launching it first in the US...",
+                "image": "https://fdn.gsmarena.com/imgroot/news/26/12/apple-self-service-repair-india/-952x498w6/gsmarena_001.jpg",
+                "url": "https://www.gsmarena.com/apple_self_service_repair_india-news-75955.php",
+                "source": "GSMArena.com",
+                "date": "2026-12-17T19:02:02Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "end report reveals the workout that dominated 2026",
                 "desc": "According to Oura, New Yorkers took the most steps per day, and West Virginians took the fewest.",
@@ -1174,99 +1264,99 @@
                 "source": "FlatpanelsHD",
                 "date": "2026-12-16T11:03:03Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Mycelium Leather Wildfire Jacket Bets on Fire Retardant Fungal Materials Properties",
-                "desc": "RMIT researchers have made a wildfire jacket prototype from mycelium leather that holds OEKO-TEX certification, with fire-protection standards and scale-up still ahead.",
-                "image": "https://static.wixstatic.com/media/22ce50_8fae183746484f099efdd1670bed70f4~mv2.png/v1/fill/w_1220,h_732,al_c,q_90/22ce50_8fae183746484f099efdd1670bed70f4~mv2.png",
-                "url": "https://www.mycostories.com/post/mycelium-leather-wildfire-jacket-bets-on-fire-retardant-fungal-materials-properties",
-                "source": "MycoStories",
-                "date": "2026-12-16T04:48:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "XC tech trends I expect to see in 2027",
-                "desc": "Buckle up! It's going to be a year of heading into the unknown.",
-                "image": "https://escapecollective.com/content/images/size/w1200/2026/12/RCR-XC-2-1.jpg",
-                "url": "https://escapecollective.com/xc-tech-trends-i-expect-to-see-in-2027/",
-                "source": "Escape Collective",
-                "date": "2026-12-16T04:43:12Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Apple iPhone 18, 18e and Air 2 launch timeline leaked: Mass production tipped for March 2027",
-                "desc": "Apple is reportedly preparing to begin trial production of the iPhone 18, iPhone 18e and iPhone Air 2 ahead of their expected 2027 launches, with mass production tipped to begin by March next year.",
-                "image": "https://www.livemint.com/lm-img/img/2026/12/16/1600x900/logo/HZWUCcMbYAA8TJj_1797394641343_2LpV_1797394645009_gMeu_c33f2f36-0f6c-458f-8d1e-e2972770da9e_aT9a.jpg",
-                "url": "https://www.livemint.com/technology/gadgets/apple-iphone-18-18e-and-air-2-launch-timeline-leaked-mass-production-tipped-for-march-2027-11797394353870.html",
-                "source": "Livemint",
-                "date": "2026-12-16T04:43:03Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Wordle today: The answer and hints for December 16, 2026",
-                "desc": "Here's the answer for \"Wordle\" #2006 on December 16 as well as a few hints, tips, and clues to help you solve it yourself.",
-                "image": "https://helios-i.mashable.com/imagery/articles/02CfTyytYr6ZBNSUPoVze8O/hero-image.fill.size_1200x675.v1797260832.jpg",
-                "url": "https://mashable.com/entertainment/wordle-today-answer-december-16-2026",
-                "source": "Mashable",
-                "date": "2026-12-16T04:41:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Apple Health: Inside the secretive lab where new app was developed",
-                "desc": "The booming “longevity market” is worth more than $50 billion as we turn to our phones to improve our wellbeing, get general advice, and even recover from injury.",
-                "image": "https://static.ffx.io/images/$zoom_0.8277%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_0/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/f7386fcd348bfa2398b7837ccc7669fe798cebdba2768f79a5e1a75cbff20a5e",
-                "url": "https://www.nine.com.au/lifestyle/health-wellness/inside-the-secretive-lab-where-apple-s-new-health-app-was-developed-20261216-p61mnz.html",
-                "source": "Nine.com.au",
-                "date": "2026-12-16T04:34:59Z",
-                "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "VZMORE early Christmas Deals: Save big on the flagship AX9 Max and Core Ultra 9 iX9 Max mini PCs",
-                "desc": "VZMORE is celebrating the 2026 holiday season with big Christmas deals on its Intel Core Ultra 9 and AMD Ryzen AI 7 mini PCs, dropping prices by up to 35%.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/Vzmore/AX9_Max/AX9_Max_22.jpg",
-                "url": "https://www.notebookcheck.net/VZMORE-early-Christmas-Deals-Save-big-on-the-flagship-AX9-Max-and-Core-Ultra-9-iX9-Max-mini-PCs.1478127.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-16T04:34:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Konami opens global pre-registration for Suikoden Star Leap on App Store and Google Play",
-                "desc": "The next Suikoden game is getting a global release.",
-                "image": "https://static.gosugamers.net/ab/5d/d3/62bb508c0bab2c1f2fef61f67165d83f3e33250278551d1268f16297d3.webp",
-                "url": "https://www.gosugamers.net/entertainment/news/79616-konami-opens-global-pre-registrations-for-suikoden-star-leap-on-app-store-and-google-play",
-                "source": "GosuGamers",
-                "date": "2026-12-16T04:28:57Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST",
-                "desc": "Hungry for more on Samus Aran’s next mission? Tune in to the Metroid Ravenous Direct on Jan. 7 at 6 a.m. PST for roughly 15 minutes of new information about the game. Learn more about Metroid Ravenous It’s eat or be eaten! , , , , Take control of Samus Aran, a renowned bounty hunter ambushed by unknown attackers and marooned on an unfamiliar moon. Gather your arsenal, navigate a maze of corridors, hunt down powerful bosses, and use your newly awakened Metroid instincts to dev...",
-                "image": "https://photos.webwire.com/prmedia/8/365569/365569-1-m.jpg",
-                "url": "https://www.webwire.com/ViewPressRel.asp?SESSIONID=&aId=365569",
-                "source": "WebWire",
-                "date": "2026-12-16T04:26:17Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Former Microsoft Executive Launches AI Chat Aggregation App \"Galileo,\" Auto",
-                "desc": "Joe Belfiore, a former Microsoft executive, has launched \"Galileo,\" an AI chat app developed with his son Alexander. The app pulls in conversations…",
-                "image": "https://img.biggo.com/j8EPrHEx7jRyaE8RuQpD9PqApb1G6kb-CN2p1Ha7PVY/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2QzMjYzZDU3LTBhYjUtNDU5My1hYTVhLWI1ZTk2NTkyOTJhN18xNzk3Mzk1NjMyX2RlZmF1bHQuanBn.jpg",
-                "url": "https://finance.biggo.com/news/d3263d57-0ab5-4593-aa5a-b5e9659292a7",
-                "source": "BigGo Finance",
-                "date": "2026-12-16T04:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Disgaea creator Sohei Niikawa apologizes for botched English localization in Demons' Night Fever. New update revises problematic text",
-                "desc": "Niikawa has encouraged English-speaking fans to give the game another chance following the latest Ver. 1.0.2 update.",
-                "image": "https://automaton-media.com/en/wp-content/uploads/2026/12/20261216-76776-header.jpg",
-                "url": "https://automaton-media.com/en/news/disgaea-creator-sohei-niikawa-apologizes-for-botched-english-localization-in-demons-night-fever-new-update-revises-problematic-text/",
-                "source": "AUTOMATON",
-                "date": "2026-12-16T04:24:30Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "tralac Daily News, 17 December 2026",
+                "desc": "East African Community rejects duty-free entry of South African-made vehicles (The Citizen) The East African Community (EAC) member states have rejected South Africa’s push to sell its vehicles to the bloc duty-free. Instead, the EAC says...",
+                "image": "https://www.tralac.org/images/primary/17350/_thumb4/nairobi-kenya-stock-photo.png",
+                "url": "https://www.tralac.org/news/article/17350-tralac-daily-news-17-december-2026.html",
+                "source": "tralac trade law centre",
+                "date": "2026-12-17T19:13:56Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump’s bruising week underscores his diminishing political position: ‘Iron grip on GOP is over’",
+                "desc": "Two events on opposite sides of the Capitol highlighted Trump's diminishing political position",
+                "image": "https://static.independent.co.uk/2026/12/17/17/26/GettyImages-1228302222.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+                "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-epstein-veto-lutnick-g20-summit-b3104815.html",
+                "source": "The Independent",
+                "date": "2026-12-17T19:13:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Germany reviews right to asylum for single Arab men from Syria",
+                "desc": "Berlin (dpa) - Germany is reviewing whether to revoke the right to asylum for certain groups of Syrians, including young single Arab men who are able to work, the Federal Office for Migration and Refugees (BAMF) confirmed on Thursday.\nA spokeswoman cited the changed situation in Syria following the fall of long-time dictator Bashar al-Assad. Hundreds of thousands of Syrians have settled in Germany after fleeing the bloody civil war that preceded...",
+                "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
+                "url": "https://www.nampa.org/text/23093379",
+                "source": "www.nampa.org",
+                "date": "2026-12-17T19:08:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "New Zealand Sets Age Requirement For Foreigners To Get Direct Residency Without 2",
+                "desc": "New Zealand confirmed a strict age cap of 55 or younger for its Straight to Residence Visa, alongside Green List Tier 1 job, wage, English, and health rules.",
+                "image": "https://cdn.yen.com.gh/images/1200x675/d7149f9d157cc3e7.jpeg?v=1",
+                "url": "https://yen.com.gh/world/317653-new-zealand-sets-age-requirement-foreigners-direct-residency-2-year-wait/",
+                "source": "Yen News",
+                "date": "2026-12-17T19:08:29Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Exclusive: Russian losses in Ukraine include thousands of Ukrainians from occupied territories, research shows",
+                "desc": "Mobilization of occupied civilians violates the Geneva Convention on the Protection of Civilian Persons in Time of War and is regarded as a war crime under international humanitarian law.",
+                "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2028784563_20261217-181435_20261217-181603-16x9.jpg",
+                "url": "https://kyivindependent.com/exclusive-russian-losses-in-ukraine-include-thousands-of-ukrainians-from-occupied-territories-research-shows/",
+                "source": "The Kyiv Independent",
+                "date": "2026-12-17T19:08:24Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump, Xi, and the Limits of Great Power Summits",
+                "desc": "Leaders of great powers should be able to communicate clearly with one another. President Donald Trump and President Xi Jinping of China have had enough opportunities to do so. This year alone, they have met...",
+                "image": "https://www.aei.org/wp-content/uploads/fbrfg/favicon-32x32.png?x81946&v=69BgboyWbL",
+                "url": "https://www.aei.org/commentary/trump-xi-and-the-limits-of-great-power-summits/",
+                "source": "American Enterprise Institute - AEI",
+                "date": "2026-12-17T19:05:23Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ancient humans' failed escape from Africa reveals clues to our origins",
+                "desc": "An international study involving an Adelaide University researcher has uncovered new evidence of an ancient human migration that ended in failure, shedding light on one of the greatest mysteries of human evolution. Archaeologists have long wondered why the earliest human migrations out of Africa cannot be traced in the genetic ancestry of people living today.",
+                "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/ancient-humans-failed.jpg",
+                "url": "https://phys.org/news/2026-12-ancient-humans-africa-reveals-clues.html",
+                "source": "Phys.org",
+                "date": "2026-12-17T19:00:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
+                "desc": "The Organic Robotics Lab designed a robot fish that has a skin made of stiff-core patterned hydrogel, which enables it to increase its swimming speed by an average of 23% over rigid swimming machines.",
+                "image": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_lg/public/2026-12/1217_swimming_tnd.jpg?itok=AZt3pre1",
+                "url": "https://news.cornell.edu/stories/2026/12/tough-hydrogels-help-soft-robotic-fish-swim-faster-more-efficiently",
+                "source": "Cornell Chronicle",
+                "date": "2026-12-17T19:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Thailand still requires some women to wait 310 days to remarry a man",
+                "desc": "Thailand's civil code still requires some women to wait 310 days before marrying a man, unless a doctor certifies she is not pregnant or a court allows it.",
+                "image": "https://media.3news.com/e17c-th-thailand-s-parliament-building-the-sappaya-sapasatha-1200x630.jpg",
+                "url": "https://3news.com/news/world/thailand-women-310-days-remarry",
+                "source": "3News",
+                "date": "2026-12-17T18:51:25Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "European Union Hits Russian Oligarch Umar Kremlev With Sanctions",
+                "desc": "The Russian oligarch Umar Kremlev is banned from entering any country in the E.U., and any assets he has there are now frozen.",
+                "image": "https://www.propublica.org/wp-content/uploads/2026/12/2022-09-10T125032Z_714935090_RC2CEW9LEJ7D_RTRMADP_3_RUSSIA-PUTIN-MARTIAL-ARTS_maxHeight_3000_maxWidth_3000.jpg?resize=2000,1285",
+                "url": "https://www.propublica.org/article/kremlev-banned-european-union-sanctions",
+                "source": "ProPublica",
+                "date": "2026-12-17T18:50:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Andy Burnham says U.K. will abolish Parliament's unelected House of Lords",
                 "desc": "UK plans to abolish the unelected House of Lords, replacing it with an elected Senate as part of a decade-long democratic reform.",
@@ -1806,98 +1896,8 @@
                 "source": "CityNews Vancouver",
                 "date": "2026-12-16T11:06:32Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Ethiopia: Six Ethiopian Nationals Among Seven Bodies Recovered From Zambia's Zambezi River",
-                "desc": "Six Ethiopian nationals are among seven people whose bodies were recovered from the Zambezi River in Zambia's southern Kazungula District, following a suspected drowning incident that police believe may have involved an attempt to cross the river irregularly.",
-                "image": "https://cdn.allafrica.com/download/pic/main/main/csiid/00690920:168400a0c08d4ba121b1deff39c58f8b:arc614x376:w1200.jpg",
-                "url": "https://allafrica.com/stories/202612160100.html",
-                "source": "allAfrica.com",
-                "date": "2026-12-16T04:56:47Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "US judge orders Trump administration to reopen 2027 green card lottery",
-                "desc": "The order gives the State Department a tight schedule, but the two reports differ on when registration details must appear and when applications open.",
-                "image": "https://images.predimarkets.com/news/18d1a047-8c40-4405-b859-373dbeb28aa0.png",
-                "url": "https://5050markets.com/ke/news/2027-green-card-lottery-order",
-                "source": "5050 Markets",
-                "date": "2026-12-16T04:55:46Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ethiopia Ranks Third on IRC’s Global Emergency Watchlist as Humanitarian Risks Deepen for 2027",
-                "desc": "Ethiopia rises to third on the IRC Emergency Watchlist as conflict, drought, and aid cuts heighten humanitarian risks for 2027. Read more.",
-                "image": "https://borkena.com/wp-content/uploads/2026/12/IRC-_-Watch-list-_-Ethiopia.jpg",
-                "url": "https://borkena.com/ethiopia-ranks-third-on-ircs-global-emergency-watchlist-as-humanitarian-risks-deepen-for-2027/",
-                "source": "Borkena",
-                "date": "2026-12-16T04:55:43Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Aussie man arrested in Bali following alleged violent assault on restaurant worker captured on CCTV",
-                "desc": "CCTV footage appeared to show the Australian national grab a restaurant employee in Kuta by the throat and lift him in the air before slamming him to the ground. WARNING: DISTRESSING FOOTAGE",
-                "image": "https://images.perthnow.com.au/publication/C-23306844/46a93053050591005801e217757d4e69b54c1e75-16x9-x1y0w2446h1376.jpg?imwidth=1200",
-                "url": "https://www.perthnow.com.au/news/bali/aussie-man-arrested-in-bali-following-alleged-violent-assault-on-restaurant-worker-captured-on-cctv-c-23306844",
-                "source": "PerthNow",
-                "date": "2026-12-16T04:55:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount",
-                "desc": "Argentina’s main opposition have accused US President Donald Trump of attempting to sway the election tide in his ally Javier Milei’s favour, while Democrat lawmakers accuse the federal government of risking US taxpayer dollars to prop up a friendly government.",
-                "image": "https://images.euronews.com/articles/stories/10/03/69/04/1200x675_cmsv2_bc6086e0-9987-5492-b068-f49fd23d74b6-10036904.jpg",
-                "url": "https://www.euronews.com/2026/12/16/us-confirms-it-has-renewed-20-billion-currency-swap-lifeline-for-argentina-as-debt-default",
-                "source": "Euronews.com",
-                "date": "2026-12-16T04:54:19Z",
-                "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "The undersea cables our enemies are watching",
-                "desc": "Almost all international internet traffic travels along the ocean floor—and it is dangerously exposed",
-                "image": "https://media.prospectmagazine.co.uk/prod/images/gm_preview/3a57857b24f4-13393.jpeg",
-                "url": "https://www.prospectmagazine.co.uk/culture/75935/undersea-internet-cables-security-books",
-                "source": "Prospect Magazine",
-                "date": "2026-12-16T04:51:46Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chip war thaw? Xi-Trump strike surprise cooperation deal in high-stakes talks",
-                "desc": "China and the United States have agreed to cooperate in the semiconductor sector, signalling a possible thaw in one of the most consequential areas of",
-                "image": "https://static.toiimg.com/thumb/msid-136777886,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/world/us/chip-war-thaw-xi-trump-strike-surprise-cooperation-deal-in-high-stakes-talks/articleshow/136777870.cms",
-                "source": "The Times of India",
-                "date": "2026-12-16T04:49:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Africa: Armed Drones Could Prolong Africa's Wars - and Spark New Ones",
-                "desc": "Analysis - The proliferation of armed drones in Africa is changing the nature of warfare. Especially significant are one-way attack drones, which are designed to strike a target without returning. This kind of drone strike killed at least 306 people in Sudan in the first three weeks of October 2026, according to the UN human rights chief. And in the Sahel (including Mali, Niger and Burkina Faso), armed drones are increasingly being used by insurgent groups, challenging the air superiority traditionally enjoyed by",
-                "image": "https://cdn.allafrica.com/static/images/structure/aa-logo-rgba-no-text-square.png",
-                "url": "https://allafrica.com/stories/202612160065.html",
-                "source": "allAfrica.com",
-                "date": "2026-12-16T04:47:40Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Australian man arrested after allegedly assaulting Bali restaurant staff member",
-                "desc": "An Australian man has been arrested in Bali after confronting CCTV footage emerged of a restaurant worker being hoisted into the air by his throat and slammed into the ground.",
-                "image": "https://content.api.news/v3/images/bin/3dfc4240ac99c619446cc7128030c4ed",
-                "url": "https://www.news.com.au/travel/travel-updates/incidents/australian-man-arrested-after-allegedly-assaulting-bali-restaurant-staff-member/news-story/7b294315b6cf968dc76de183298f82d0",
-                "source": "News.com.au",
-                "date": "2026-12-16T04:46:53Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "San Francisco hostage standoff: Slain Auckland woman Suzanne Brown remembered by family",
-                "desc": "A 73-year-old Auckland woman killed in a hostage standoff and apartment fire is being remembered by her family for her immense generosity, sharing Christmas...",
-                "image": "https://www.nzherald.co.nz/resizer/v2/MCKHJP6BHJDWXBXXUMR2B6XZSM.jpg?auth=e83e7357f0399f6128b0888477070fe6a5bc07534ff1cd3bac68f4cdf090b37c&width=1200&height=675&quality=70&focal=238%2C217&smart=false",
-                "url": "https://www.nzherald.co.nz/nz/san-francisco-hostage-standoff-slain-auckland-woman-suzanne-brown-remembered-by-family/QAHL665KRNFPVM6JKCA3J52JAI/",
-                "source": "NZ Herald",
-                "date": "2026-12-16T04:46:21Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-18T01:00:55.121377Z"
+    "lastGlobalSync": "2026-12-18T07:16:49.829792Z"
 }
