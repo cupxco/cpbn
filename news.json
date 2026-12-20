@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
+                "desc": "My estimate counts on growth of only 8% a year from a chipmaker whose earnings per share more than doubled last quarter.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F996ff0ef889a44793c43b5f00f3287d8fc801d7e-2000x1200.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2026/12/20/here-s-the-nvidia-stock-price-i-expect-when-2031-ends/",
+                "source": "The Motley Fool",
+                "date": "2026-12-20T08:45:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Stop Expecting an Average Year From the S&P 500",
+                "desc": "Monster rallies and painful losses are both normal for stocks, and knowing this could help investors stay the course.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77bd33c1fe89fc60e72fc5ac20792353cda86b3e-4500x3000.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2026/12/20/stop-expecting-an-average-year-from-the-s-and-p-500/",
+                "source": "The Motley Fool",
+                "date": "2026-12-20T08:40:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027",
+                "desc": "These leading e-commerce companies are getting stronger, while their stocks are trading off their highs.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4203bcbb9b6a360e6e1f18f3660f767f2b2767b1-6014x4014.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2026/12/20/2-no-brainer-e-commerce-stocks-to-buy-hand-over-fist-before-2027/",
+                "source": "The Motley Fool",
+                "date": "2026-12-20T08:40:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
+                "desc": "Compromised information includes names, dates of birth, addresses and social insurance numbers.",
+                "image": "https://dam.mediacorp.sg/image/upload/s--Apvy8iPv--/c_crop,h_562,w_1000,x_0,y_21/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/US-Canada-Tariffs_51756.jpg?itok=SeMUvVFE",
+                "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
+                "source": "CNA",
+                "date": "2026-12-20T08:39:27Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Pressure relief by upper protective layer mining in deep closely spaced coal seams",
+                "desc": "The mechanisms of pressure relief and the criteria for delineating its effective extent remain insufficiently understood in deep, closely spaced coal seams. We investigated the 1101 upper protective layer and the underlying 1402 working face at a coal mine in Shaanxi, China, using theoretical calculations, FLAC3D simulations and field monitoring. The centre stress release rate decreased and the pressure relief zone narrowed with increasing depth below the protective layer floor. On the target survey line 38.5 m below that floor, the analytical and simulated centre stress release rates were 27.69% and 27.05%, respectively. Protective layer mining reduced peak advance abutment pressure during subsequent extraction of the underlying seam. The theoretical reduction was 27.69% under equal concentration factors, and simulated reductions ranged from 30.18 to 46.64% over advances of 50–250 m. Compared with the unprotected face, peak stresses at the protected face were 12.46–21.69% lower during roadway driving and 7.68–15.13% lower during extraction. Mean roadway deformation ahead of the face decreased by 35.00%. The three approaches consistently indicated that mining the upper protective layer first reduces stress in the underlying working face.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-85112-8/MediaObjects/41598_2026_85112_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41598-026-85112-8?error=cookies_not_supported&code=ffac3225-9605-4121-8e54-eeaa9b6efeee",
+                "source": "Nature",
+                "date": "2026-12-20T08:32:24Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Acoustic feature-based speech depression recognition using bidirectional LSTM and transformer architectures",
+                "desc": "Despite the challenges in accurate diagnosis, the social stigma, and the limited access to treatment, depression is still surprisingly underdiagnosed worldwide, and therefore the development of objective, non-invasive computational screening tools is needed. Acoustic analysis of speech is a promising direction for preliminary screening of depression as it can reflect vocal features of depressive affect and psychomotor alterations. In this work, we propose DepAudioBiLSTM, an attention-augmented bidirectional long short-term memory network for the 3-class (Normal, Depression1, Depression2) audio classification problem. The dataset consists of 2,400 audio samples, 800 in each class. There were 400 original and 400 sample samples per class (1,200 original and 1,200 sample samples). The 61-dimensional acoustic feature set consisted of MFCCs, chroma features, spectral contrast, zero crossing rate (ZCR), the root mean square of energy, and other acoustic descriptors capturing spectral, temporal, and tonal characteristics. We employed five-fold source-grouped cross-validation to avoid data leakage and to verify speaker-independent generalizability. All synthetic voices of an original recording were assigned the source-group ID of their source. In each fold, samples with the same source-group ID were placed in either the training or testing partition, ensuring no source-group overlap between the training and testing partitions. DepAudioBiLSTM recorded a balanced accuracy, macro-F1, and ROC-AUC of 1.000 across the 5 folds. Baseline models such as CNN, XGBoost, KNN, and SVM also achieved an absolute score for all metrics. Although these results suggest good class separability of our constructed dataset, the perfect results when employing a different architecture should be interpreted with caution. Especially the effect of the diversity of the source group of synthetic examples.DepAudioBiLSTM might be a good one to screen initially in an automated way to help health practitioners.",
+                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+                "url": "https://www.nature.com/articles/s41598-026-80609-8?error=cookies_not_supported&code=bc759c0c-57d9-419e-a5a1-5829644e4767",
+                "source": "Nature",
+                "date": "2026-12-20T08:32:23Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Norton Atlas, 450 Urban India Debut at Bharat Mobility Global Expo 2027",
+                "desc": "Norton has confirmed that it will participate in the Bharat Mobility Global Expo 2027 for the first time with multiple new bikes",
+                "image": "https://bikeadvice.in/wp-content/uploads/2026/11/Norton-450cc-Roadster.jpg",
+                "url": "https://bikeadvice.in/norton-atlas-450-urban-india-debut-at-bharat-mobility-global-expo-2027/",
+                "source": "BikeAdvice",
+                "date": "2026-12-20T08:32:05Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hour-by-hour forecast as Devon to be hit by horrendous wall of rain",
+                "desc": "It's going to be a rainy start to the Christmas week",
+                "image": "https://i2-prod.devonlive.com/article11287194.ece/ALTERNATES/s1200d/0_South-West-rainfall-map.jpg",
+                "url": "https://www.devonlive.com/news/devon-news/hour-hour-forecast-devon-hit-11287186",
+                "source": "Devon Live",
+                "date": "2026-12-20T08:29:12Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Startup Valuations Are Falling. India's Venture Capital Funds Face Cash Test In 2027",
+                "desc": "Earlier this month, the US Federal Reserve raised interest rates by 25 basis points to 4.00-4.25%. It was the second hike this year.",
+                "image": "https://i.ndtvimg.com/i/2016-08/start-up-650-400_650x400_41470560407.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
+                "url": "https://www.ndtv.com/business-news/start-up-valuations-are-falling-indias-venture-capital-funds-face-cash-test-in-2027-12487902",
+                "source": "NDTV",
+                "date": "2026-12-20T08:28:51Z",
+                "priority": "MAJOR_ALERT"
+            },
+            {
+                "title": "Election uncertainty and cyber attack worries hit business and consumer confidence",
+                "desc": "Election uncertainty, an Official Cash Rate hike and concerns about cyber security have dented business and consumer confidence heading into Christmas, new...",
+                "image": "https://www.nzherald.co.nz/resizer/v2/5RKVWFTATRFA7OMX7FQ534NC2M.jpg?auth=0c2e198ee170a658ac5ba16a3e8aa042c8667f7029db592bee8d2382a70729d5&width=1200&height=675&quality=70&focal=4913%2C2275&smart=false",
+                "url": "https://www.nzherald.co.nz/business/election-uncertainty-and-cyber-attack-worries-hit-consumer-confidence/premium/EG5NX4HTUFBBPKANJQZWAZOEVQ/",
+                "source": "NZ Herald",
+                "date": "2026-12-20T08:28:16Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Govt raises Rs 60,262 crore from PSU stake sales, highest in 8 years even before IDBI Bank deal",
                 "desc": "The LIC stake sale contributed over half of FY27's disinvestment receipts, while the pending IDBI Bank privatisation could bring the Centre another Rs 26,500 crore.",
                 "image": "https://images.moneycontrol.com/static-mcnews/2025/12/20251205020704_445483734.jpg",
@@ -542,99 +632,99 @@
                 "source": "Euronews.com",
                 "date": "2026-12-19T06:03:47Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "End of an era as David Jones stores close in Perth and Canberra",
-                "desc": "David Jones begins to close its stores around Australia in the lead-up to Christmas, as bargain hunters snap up remaining stock at its Garden City and Woden stores.",
-                "image": "https://live-production.wcms.abc-cdn.net.au/f4f79e2082d6759d0a736e3439710958?impolicy=wcms_watermark_news&cropH=2336&cropW=4152&xPos=0&yPos=708&width=862&height=485&imformat=generic",
-                "url": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
-                "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-                "date": "2026-12-19T02:41:37Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "1 Major Red Flag for Apple Investors in 2027",
-                "desc": "Apple's stock is priced at a premium to its peers.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F91bf701a5e111aa822829b7e8e6b5d5f23748987-1290x860.png&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/12/18/1-major-red-flag-for-apple-investors-in-2027/",
-                "source": "The Motley Fool",
-                "date": "2026-12-19T02:40:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Japan's BOJ Rate Hikes Won't Reach Companies Until Fixed",
-                "desc": "The Bank of Japan raised its policy rate to around 1.5% on December 18, 2026. The impact of rate hikes is slow to reach companies because many…",
-                "image": "https://img.biggo.com/fstQvgAUYPSu43NsqlMT5X_zSsPEYZtOPyROc4VzGXA/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL3N0b2NrX2xpYnJhcnlfY292ZXJzLzIwMjYtMTIvY2E3ZTIxNjYtZGY3Ny00YjdlLTliNzItNWJiYTc2M2UxYjg4XzE3OTc2NDgwMDFfZGVmYXVsdC53ZWJw.jpg",
-                "url": "https://finance.biggo.com/news/ca7e2166-df77-4b7e-9b72-5bba763e1b88",
-                "source": "BigGo Finance",
-                "date": "2026-12-19T02:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ben’s family has provided a vital service to the Queen Vic Market for 85 years. This is why he’s had enough",
-                "desc": "As Queen Victoria Market undergoes a controversial “renewal program”, its relationships with traders and key service providers has deteriorated.",
-                "image": "https://static.ffx.io/images/$zoom_0.1668%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_68/t_crop_custom/q_86%2Cf_auto/4c7934a68c6a7718f23bf49f9d01b21725ccf737",
-                "url": "https://www.theage.com.au/national/victoria/ben-s-family-has-provided-a-vital-service-to-the-queen-vic-market-for-85-years-this-is-why-he-s-had-enough-20261219-p61ndt.html",
-                "source": "The Age",
-                "date": "2026-12-19T02:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Meta Can Use Your Muse Conversations To Personalize Ads On Facebook And Instagram",
-                "desc": "Meta has launched a new optional connector for Muse, which will allow it to use your conversations to serve more personalized content on its other apps.",
-                "image": "https://www.engadget.com/img/gallery/meta-will-use-your-muse-conversations-to-personalize-ads-on-facebook-and-instagram/l-intro-1797646880.jpg",
-                "url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
-                "source": "Engadget",
-                "date": "2026-12-19T02:24:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Merry GCash! GCash raises wallet limits to ₱1 million for fully verified users",
-                "desc": "GCash, the Philippines’ #1 Finance Super App, is rolling out higher wallet and transaction limits to give Filipinos greater financial flexibility as digital...",
-                "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/19/155004.webp",
-                "url": "https://mb.com.ph/2026/12/19/merry-gcash-gcash-raises-wallet-limits-to-1-million-for-fully-verified-users",
-                "source": "Manila Bulletin",
-                "date": "2026-12-19T02:22:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "FBSC earns Silver Stevie® Award, puts Filipino shared services on the global stage",
-                "desc": "* The Filinvest Business Services Corp. (FBSC) Enterprise Capability Hub (ECH) has won a Silver Stevie® Award in the Startup of the Year – Business Service...",
-                "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/19/155006.webp",
-                "url": "https://mb.com.ph/2026/12/19/fbsc-earns-silver-stevie-award-puts-filipino-shared-services-on-the-global-stage",
-                "source": "Manila Bulletin",
-                "date": "2026-12-19T02:22:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "MoneyMax hit by cybersecurity breach",
-                "desc": "MoneyMax reports cybersecurity breach, with containment measures activated after unauthorised access to some servers. Read more at straitstimes.com.",
-                "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f46ebb5c31cb43deb9b353b91085d77cba2acb3cb6620aace8fe9e6c2604b73d?t=og",
-                "url": "https://www.straitstimes.com/singapore/moneymax-hit-by-cybersecurity-breach-containment-measures-activated",
-                "source": "The Straits Times",
-                "date": "2026-12-19T02:20:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Don't make these holiday planning mistakes. Do these hacks, powered by GCash!",
-                "desc": "* The holidays are the most wonderful time of the year, but it can also be the most magastos. From figuring out your Noche Buena menu to buying gifts and...",
-                "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/19/154996.webp",
-                "url": "https://mb.com.ph/2026/12/19/dont-make-these-holiday-planning-mistakes-do-these-hacks-powered-by-gcash",
-                "source": "Manila Bulletin",
-                "date": "2026-12-19T02:17:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "20% gross pay hike estimated by Morgan Stanley, but what does such a raise mean for central government employees?",
-                "desc": "8th Pay Commission salary hike: Morgan Stanley estimates the Eighth Pay Commission could increase salary and pension costs by 0.5% of GDP at a 10% hike. A 20% salary increase could double that additional burden, taking the estimated exchequer cost to 1% of GDP. The estimates assume implementation in July 2027, with arrears paid retrospectively from January 1, 2026, to employees and pensioners. JP Morgan estimates a 1.",
-                "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-1240947,resizemode-75,msid-136819886/wealth/save/jpmorgan-8th-pay-commission-salary-estimate-what-does-10-20-gross-salary-hike-mean-for-central-government-employees.jpg",
-                "url": "https://economictimes.indiatimes.com/wealth/save/jpmorgan-8th-pay-commission-salary-estimate-what-does-10-20-gross-salary-hike-mean-for-central-government-employees/articleshow/136819886.cms?from=mdr",
-                "source": "The Economic Times",
-                "date": "2026-12-19T02:12:57Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server",
+                "desc": "You can give it a spin right now.",
+                "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-s3-on-washer.jpg?w=1600&h=900&fit=crop",
+                "url": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
+                "source": "XDA",
+                "date": "2026-12-20T08:37:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Xiaomi Outdoor Camera CW401 Dual launches with two lenses, fewer blind spots, and a reasonable price",
+                "desc": "Xiaomi’s new security camera is now available in additional markets. Designed for outdoor use, the Xiaomi Outdoor Camera CW401 Dual features two separate image sensors.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Xiaomi-Outdoor-Camera-CW401-Dual219.jpg",
+                "url": "https://www.notebookcheck.net/Xiaomi-Outdoor-Camera-CW401-Dual-launches-with-two-lenses-fewer-blind-spots-and-a-reasonable-price.1484080.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-20T08:14:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Fans use AI to run an unofficial version of GTA VI on PCs: Read Take-Two Interactive’s takedown notice published by Microsoft-owned GitHub",
+                "desc": "Two weeks after Grand Theft Auto VI launched on consoles, footage has emerged of a player cruising through Vice City, taking on a robbery mission,",
+                "image": "https://static.toiimg.com/thumb/msid-136891850,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
+                "url": "https://timesofindia.indiatimes.com/technology/tech-news/fans-use-ai-to-run-an-unofficial-version-of-gta-vi-on-pcs-read-take-two-interactives-takedown-notice-published-by-microsoft-owned-github/articleshow/136891842.cms",
+                "source": "The Times of India",
+                "date": "2026-12-20T08:06:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Google restricts Search results for users who aren't signed into a Google account",
+                "desc": "Google is big enough to get away with something like this, but that doesn't make it acceptable. The internet giant has started restricting...",
+                "image": "https://stuff.co.za/wp-content/uploads/2025/07/Google-Web-Guide.png",
+                "url": "https://stuff.co.za/2026/12/20/google-restricts-search-results-for-users-who-arent-signed-into-a-google-account/",
+                "source": "Stuff South Africa",
+                "date": "2026-12-20T08:05:50Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A Season Worth Writing About: The Montblanc Holiday Edit",
+                "desc": "With a festive collection that brings timeless icons and modern-day essentials together, Montblanc finds new ways to make the art of giving more meaningful.",
+                "image": "https://www.datocms-assets.com/42755/1796725314-group-kv-2.jpg?auto=format&fit=max&w=1200",
+                "url": "https://www.lofficielph.com/fashion/montblanc-holiday-gift-guide-2026",
+                "source": "L'Officiel Philippines",
+                "date": "2026-12-20T08:04:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "DJI Osmo Pocket 4P teleconverter: price and specs",
+                "desc": "DJI's 1.7x teleconverter takes the Osmo Pocket 4P to 5x optical zoom for 299 yuan (about $45) in China, and the wide camera stays usable.",
+                "image": "https://www.redsharknews.com/hubfs/dji%201.7x%20converter.jpg",
+                "url": "https://www.redsharknews.com/dji-osmo-pocket-4p-teleconverter-price-and-specs",
+                "source": "Red Shark News",
+                "date": "2026-12-20T08:01:05Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Soulcalibur gives Soul Edge’s Japanese PS1 debut a sharp 30th",
+                "desc": "Soulcalibur's account marks 30 years since Soul Edge's Japanese PlayStation release, thanking players who joined its swords-and-souls journey.",
+                "image": "https://digg.com/gaming/g0x2osbn/opengraph-image?d05e320490a96d63",
+                "url": "https://digg.com/gaming/g0x2osbn",
+                "source": "Digg",
+                "date": "2026-12-20T08:00:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Stardew Valley add-on adds limitless Skyrim-style radiant quests to do every day",
+                "desc": "The perfect way to expand your quests in Stardew!",
+                "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltee476b80cabf2c34/6b23da8c9ef1610237589631/custom-14e3d8b1-1602-4d4a-aaf4-ed71ffc0e8d7-reference-only-16x9-clean.png",
+                "url": "https://www.gamingbible.com/news/platform/pc/stardew-valley-dynamic-help-wanted-mod-698117-20261217",
+                "source": "GAMINGbible",
+                "date": "2026-12-20T08:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "7 Key Details You Need to Know",
+                "desc": "Iran prohibits GTA VI over adult themes and explicit content, sparking debates on censorship and accessibility. Explore the reasons behind the ban and its impact on Iranian gamers.",
+                "image": "https://media.openthemagazine.com/openthemagazine/2026-11-30/1bsig4fs/ANI-20261119022327.jpg?w=1200&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+                "url": "https://openthemagazine.com/world/quick-take-iran-bans-gta-vi-over-violence-nudity-and-sexual-content-7-things-to-know",
+                "source": "Open Magazine",
+                "date": "2026-12-20T07:50:43Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "New single-board computer offers powerful SoCs, up to 128 GB RAM, and modular expansion",
+                "desc": "With fast networking and up to 128 GB of RAM, a new single-board computer can also be equipped with additional slots. The SBC-PTL comes in a 3.5-inch form factor.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/KontronSBC-PTL3.5.jpg",
+                "url": "https://www.notebookcheck.net/New-single-board-computer-offers-powerful-SoCs-up-to-128-GB-RAM-and-modular-expansion.1484076.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-20T07:35:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Ken Levine's role in the BioShock remake explained",
                 "desc": "Ken Levine told IGN he was not meaningfully involved in the BioShock remake. He described one half-hour conversation with people at 2K, who asked what he might fix.",
@@ -1174,99 +1264,99 @@
                 "source": "Notebookcheck",
                 "date": "2026-12-19T06:06:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
-                "desc": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
-                "image": "https://www.sciencedaily.com/images/1920/double-subduction-zone-locations.webp",
-                "url": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
-                "source": "Science Daily",
-                "date": "2026-12-19T02:36:17Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "iQOO’s wide candy bar Pura X View rival is going to be massive",
-                "desc": "A credible leaker has claimed that iQOO is also working on a wide non-folding phone. According to the leak, it could come with a much larger display than the Huawei Pura X View.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/iqoo-wide-phone-leak.jpg",
-                "url": "https://www.notebookcheck.net/iQOO-s-wide-candy-bar-Pura-X-View-rival-is-going-to-be-massive.1483119.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-19T02:30:46Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Big in Brum: Zaheer Abbas looks back at his marathon 274",
-                "desc": "A little over 55 years ago, one of Pakistan's greatest batters played an innings his fans still speak of in hushed tones",
-                "image": "https://img1.hscicdn.com/image/upload/f_auto/lsci/db/PICTURES/CMS/426800/426845.6.png",
-                "url": "https://www.cricinfo.com/story/zaheer-abbas-looks-back-at-his-marathon-274-against-england-in-1971-1564378",
-                "source": "Cricinfo",
-                "date": "2026-12-19T02:22:34Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "MoneyMax hit by cybersecurity breach",
-                "desc": "MoneyMax reports cybersecurity breach, with containment measures activated after unauthorised access to some servers. Read more at straitstimes.com.",
-                "image": "https://cassette.sphdigital.com.sg/image/straitstimes/f46ebb5c31cb43deb9b353b91085d77cba2acb3cb6620aace8fe9e6c2604b73d?t=og",
-                "url": "https://www.straitstimes.com/singapore/moneymax-hit-by-cybersecurity-breach-containment-measures-activated",
-                "source": "The Straits Times",
-                "date": "2026-12-19T02:20:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "NASA Tests Quantum Communication Between Aircraft and Ground",
-                "desc": "NASA has transmitted individual photons between an aircraft and a ground station. The QUARC project explores future quantum networks for more secure aviation and space communications.",
-                "image": "https://karlobag.eu/images/upload/ns8eo.jpg",
-                "url": "https://karlobag.eu/en/technology/nasa-tests-quantum-communication-from-aircraft-single-photon-transmission-betwee-fefr5/",
-                "source": "KarloBag.eu",
-                "date": "2026-12-19T02:10:03Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Honor confirms key details about the upcoming Tablet X10 Note",
-                "desc": "It's being pitched as a small tablet that works more like a big phone. A few days ago, Honor Tablet X10 Note pre-orders went live in China, and the store...",
-                "image": "https://fdn.gsmarena.com/imgroot/news/26/12/honor-x10-note-teaser/-952x498w6/gsmarena_000.jpg",
-                "url": "https://www.gsmarena.com/honor_confirms_key_details_about_the_upcoming_tablet_x10_note-news-75981.php",
-                "source": "GSMArena.com",
-                "date": "2026-12-19T02:03:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "GIGABYTE Teases Z990 AERO Wood for Intel Nova Lake-S",
-                "desc": "If you're looking to make a certain kind of statement with your Nova Lake-S build, this upcoming GIGABYTE motherboard just might be for you. The company's Japanese AORUS account on X has posted a short teaser of the Z990 AERO Wood motherboard. It's easy enough to spot the \"Z990 AERO Wood\" printed...",
-                "image": "https://www.techpowerup.com/img/drDCy68sFuTSab9m.jpg",
-                "url": "https://www.techpowerup.com/355958/gigabyte-teases-z990-aero-wood-for-intel-nova-lake-s",
-                "source": "TechPowerUp",
-                "date": "2026-12-19T01:45:25Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Testing Photoshop’s AI tools: What happens to a photograph’s metadata?",
-                "desc": "As artificial intelligence becomes increasingly integrated into photo-editing software, distinguishing between routine photographic adjustments and AI-generated content is becoming more complicated for photographers.   Last month, The New York Times instructed its freelance photographers not to use Photoshop 2027 on assignments, citing concerns about the software’s generative AI features and the metadata attached to edited...",
-                "image": "https://columbiachronicle.com/wp-content/uploads/2026/12/FeaturePhoto.png",
-                "url": "https://columbiachronicle.com/campus/testing-photoshops-ai-tools-what-happens-to-a-photographs-metadata/",
-                "source": "The Columbia Chronicle",
-                "date": "2026-12-19T01:35:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "thread traffic jam in PhysX classics · Digg",
-                "desc": "The open-source tool reportedly spreads supported games' physics across up to 32 CPU threads, with no GeForce required.",
-                "image": "https://digg.com/tech/wnttdtxu/opengraph-image?d05e320490a96d63",
-                "url": "https://digg.com/tech/wnttdtxu",
-                "source": "Digg",
-                "date": "2026-12-19T01:26:36Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Five High-Severity Vulnerabilities in Chrome Could Enable Attacks Targeting Crypto Wallets",
-                "desc": "Google has fixed five high-severity vulnerabilities in Chrome. Desktop and Android versions prior to 159.0.8154.112 are affected. GoPlus Security…",
-                "image": "https://img.biggo.com/nBwoH-59gjr_JAtIojMihGEkVBDng3z6MGn_WTge_dg/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzQ3ZTRhM2JhLWFkNTUtNDdiNC1hMzZiLTFiYzhiNjRjOWQ4Ml8xNzk3NjQzODIyX2RlZmF1bHQud2VicA.jpg",
-                "url": "https://finance.biggo.com/news/47e4a3ba-ad55-47b4-a36b-1bc8b64c9d82",
-                "source": "BigGo Finance",
-                "date": "2026-12-19T01:25:00Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "2027: Tinubu the only presidential candidate truly contesting, others merely participating - Archbishop Kawas",
+                "desc": "Archbishop Leonard Kawas says Tinubu is the only candidate genuinely contesting the 2027 election, at his 60th birthday attended by Akume and APC officials.",
+                "image": "https://cdn.thesun.ng/wp-content/uploads/2026/12/enhance-and-upscale-this-3.jpg",
+                "url": "https://thesun.ng/2027-tinubu-the-only-presidential-candidate-truly-contesting-others-merely-participating-archbishop-kawas/",
+                "source": "The Sun Nigeria",
+                "date": "2026-12-20T08:45:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Thai Queen Mother’s ornate crematorium opens for three-day public viewing",
+                "desc": "BANGKOK: Crowds of Thais dressed in black or white posed for photos in front of the glittering crematorium of the late Queen Mother Sirikit which opened to the public Sunday (Dec 20), days after her cremation.",
+                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4271264.jpg",
+                "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/thai-queen-mothers-ornate-crematorium-opens-for-three-day-public-viewing",
+                "source": "The Star",
+                "date": "2026-12-20T08:44:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Chinese national charged over Singapore house break-in, linked to another case nearby on same day",
+                "desc": "SINGAPORE: A Chinese national who was charged on Dec 14 over breaking into a Bukit Timah house is believed to be involved in another break-in on the same day, a stone's throw away from the first reported incident.",
+                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4271253.png",
+                "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/chinese-national-charged-over-singapore-house-break-in-linked-to-another-case-nearby-on-same-day",
+                "source": "The Star",
+                "date": "2026-12-20T08:44:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
+                "desc": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
+                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
+                "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
+                "source": "CBS News",
+                "date": "2026-12-20T08:42:31Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Thaksin insists has right to seek amnesty, rules out political comeback",
+                "desc": "Former prime minister Thaksin Shinawatra has defended his decision to seek amnesty, saying it is his right as a Thai citizen, while insisting he has no intention of returning to politics as he approaches his 78th birthday.",
+                "image": "https://static.bangkokpost.com/media/content/20261220/c1_3375714_700.jpg",
+                "url": "https://www.bangkokpost.com/thailand/general/3375714/thaksin-insists-has-right-to-seek-amnesty-rules-out-political-comeback",
+                "source": "Bangkok Post",
+                "date": "2026-12-20T08:38:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Report once, use often: tracking global progress in ocean accounting for sustainable development",
+                "desc": "Global commitments to measure ocean sustainability are multiplying, yet most nations lack systematic frameworks to track marine assets. Ocean accounting adapts established statistical standards (SNA, SEEA) to marine contexts. Here we present the first global stocktake: 68 initiatives across 50 countries and 7 regional efforts. Implementation is advancing but uneven, and the binding constraint is mainly institutional, rather than technical, a pattern that defines whether commitments become lasting governance infrastructure.",
+                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+                "url": "https://www.nature.com/articles/s44183-026-00260-8?error=cookies_not_supported&code=a12db6dd-9372-4318-b5fc-89705eb42655",
+                "source": "Nature",
+                "date": "2026-12-20T08:35:47Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sol Fest 2026 turns chaotic as two men are stabbed, organizers break silence!",
+                "desc": "Two men have been rushed to hospital with stab wounds following a disturbing incident at the Sol Fest 2026 festival.",
+                "image": "https://www.tv47.digital/wp-content/uploads/2026/12/Sol-Fest-2026-1.png",
+                "url": "https://www.tv47.digital/sol-fest-2026-turns-chaotic-as-two-men-are-stabbed-organizers-break-silence-172677/",
+                "source": "TV47 Digital",
+                "date": "2026-12-20T08:32:48Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ukraine attacks Crimea bridge for the second time in days",
+                "desc": "Temporary holiday ceasefire due to begin in less than a week",
+                "image": "https://www.irishtimes.com/resizer/v2/5LZUO6NMEL36PJMOVC32KMYZBE.jpg?smart=true&auth=653c1902dcc4c3b996718992197e5405e098738dfc7267a6b3c9efbe845392e6&width=1200&height=630",
+                "url": "https://www.irishtimes.com/world/europe/2026/12/20/ukraine-attacks-crimea-bridge-for-the-second-time-in-days/",
+                "source": "The Irish Times",
+                "date": "2026-12-20T08:32:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
+                "desc": "Hezbollah supporters are due to gather near the Lebanese prime minister's office in Beirut on Sunday after almost three weeks of protests and roadblocks. The Iran-backed group, led by Naim Qassem, wants…",
+                "image": "https://s.france24.com/media/display/8525a372-fc4f-11f1-b499-b345180e84f4/w:1280/p:16x9/AFP-20261219-AA-19122026-3091816-v1-HighRes-ProtestsEnter18thDayInBeirutOverGov.jpg",
+                "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+                "source": "France 24",
+                "date": "2026-12-20T08:30:52Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Bloomberg: Zelenskyy turned down Zaluzhnyi’s bid to become Ukraine’s ambassador to US",
+                "desc": "Former commander-in-chief Valerii Zaluzhnyi has expressed interest in becoming Ukraine’s ambassador to the US, but President Volodymyr Zelenskyy rejected the proposal, Bloomberg has reported.",
+                "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/7/980895/a75ff5cde09e1887ecc9b7ba39b0f1c8.jpeg?w=1200&q=85&stamp=1797755356",
+                "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068578/",
+                "source": "Українська правда",
+                "date": "2026-12-20T08:26:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Brazil reporter robbed live on air, thief's face caught on camera as he flees",
                 "desc": "A reporter in Brazil was robbed of her phone during a live broadcast, but the camera kept rolling and captured the thief's face as he fled.",
@@ -1806,98 +1896,8 @@
                 "source": "УкрАгроКонсалт",
                 "date": "2026-12-19T06:31:21Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "US planning possible military operation in Cuba, high-level meeting held: Report",
-                "desc": "The possibility of military action against Cuba, located about 90 miles south of Florida, was discussed at a high-level meeting chaired earlier this week by Ricky Buria, chief of staff to US Defense Secretary Pete Hegseth, CNN reported.",
-                "image": "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/us-cuba-tensions-192840802-16x9_0.jpeg?VersionId=07wgbyn_l9Usyx4nPwV3WvHQQtyBJ1w0",
-                "url": "https://www.indiatoday.in/world/story/us-planning-for-possible-military-operation-in-cuba-high-level-meeting-held-report-3064595-2026-12-19",
-                "source": "India Today",
-                "date": "2026-12-19T02:30:52Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "‘Is he home?’ The art of an $11b scandal and a flying visit to an ex-PM’s palace prison",
-                "desc": "An exhibition featuring recovered works by Picasso and other masters makes a bold statement about Malaysia’s 1MDB government scandal, which plundered the people’s money and assets.",
-                "image": "https://static.ffx.io/images/$zoom_0.2554%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_71/t_crop_custom/q_86%2Cf_auto/t_metro_analysis_no_age_social_wm/b125809166f0b5e28e1fd8817f4f14dd6950dc9168c8215495a2afcf305ca878",
-                "url": "https://www.smh.com.au/world/asia/is-he-home-the-art-of-an-11b-scandal-and-a-flying-visit-to-an-ex-pm-s-palace-prison-20261219-p61l8l.html",
-                "source": "SMH.com.au",
-                "date": "2026-12-19T02:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Norwegian Adds Billund to Prague, Munich, Pisa: When to Book",
-                "desc": "Norwegian will fly Billund to Prague, Munich and Pisa from June 2027 and add Aalborg to Barcelona. Start dates, days and what it means for LEGOLAND trips.",
-                "image": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-ece704c573068e23a2f05ae3503fabe1123e8be33d3bc5ca980ed65bd4d8e451-d806354f9162b6d8.jpg",
-                "url": "https://deeparrival.com/news/norwegian-billund-prague-munich-pisa-2027/",
-                "source": "deeparrival.com",
-                "date": "2026-12-19T02:28:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Shifting Alliances in the Horn of Africa: Red Sea Access, Nile Politics, and Regional Instability",
-                "desc": "The Horn of Africa has always been volatile and unstable, but it is now undergoing a structural realignment that has broken down the post-Cold War security order says the author. Read.",
-                "image": "https://borkena.com/wp-content/uploads/2026/12/Ephrem-Madebo-4.webp",
-                "url": "https://borkena.com/ethiopia-shifting-alliances-in-the-horn-of-africa-red-sea-access-nile-politics-and-regional-instability/",
-                "source": "Borkena",
-                "date": "2026-12-19T02:26:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Japan warns of risk of further quakes after 7.2-magnitude tremor",
-                "desc": "Japan warns of further earthquakes after a 7.2-magnitude tremor off Hokkaido, with residents told to stay prepared. Read more at straitstimes.com.",
-                "image": "https://cassette.sphdigital.com.sg/image/straitstimes/4c20bc57e7825957d7f309ed45281ddbb80afc493db5d7c7c53a91185de86f8d?t=og",
-                "url": "https://www.straitstimes.com/asia/east-asia/japan-warns-of-risk-of-further-quakes-after-7-2-magnitude-tremor",
-                "source": "The Straits Times",
-                "date": "2026-12-19T02:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
-                "desc": "State’s attorney general says move is about protecting victims and holding perpetrators accountable",
-                "image": "https://i.guim.co.uk/img/media/b9b8039600f6a03b057c969340b192043c8db15b/0_177_3600_2879/master/3600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ada5d92c62db1b837eead7c6666c662e",
-                "url": "https://www.theguardian.com/us-news/2026/dec/18/oklahoma-sues-trump-administration-epstein",
-                "source": "The Guardian",
-                "date": "2026-12-19T02:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Tanks, Aircraft and Ships",
-                "desc": "Namibia fields T-54 tanks, locally built Wer’wolf MRAPs, Chinese F-7NM fighters and two Type 037 corvettes. A 2026 guide to its inventory and ties with Türkiye.",
-                "image": "https://envantermedya.com/wp-content/uploads/2026/12/envanter-namibya-savunma-kuvvetleri-arandis-egitim.webp",
-                "url": "https://envantermedya.com/en/en-namibia-military-inventory/",
-                "source": "Envanter Medya",
-                "date": "2026-12-19T02:25:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Luigi Mangione gets more than 35 years in prison in killing of UnitedHealthcare's Brian Thompson",
-                "desc": "Mangione, 28, pleaded guilty in August to federal stalking-to-kill charges, admitting he trailed Thompson, 50, to UnitedHealth Group's annual investor conference and then shot him on December 4, 2024.",
-                "image": "https://images.moneycontrol.com/static-mcnews/2026/12/20261219021900_luigi-uh.jpg",
-                "url": "https://www.moneycontrol.com/world/luigi-mangione-gets-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-s-brian-thompson-article-14107398.html",
-                "source": "Moneycontrol.com",
-                "date": "2026-12-19T02:22:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "A new economic frontier beckons",
-                "desc": "SARAWAK Premier Tan Sri Abang Johari Openg (pic) is a man with a vision for the future.",
-                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/19/4269909.JPG",
-                "url": "https://www.thestar.com.my/news/nation/2026/12/19/a-new-economic-frontier-beckons",
-                "source": "The Star",
-                "date": "2026-12-19T02:18:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Japan warns of possible major earthquakes after magnitude 7.2 tremor off Hokkaido",
-                "desc": "An official from the National Disaster Management Agency warned against misinformation predicting an exact date or time, saying the government would issue no such forecasts.",
-                "image": "https://dam.mediacorp.sg/image/upload/s--jmeMJ9eS--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/19/ap26352598947505.jpg?itok=d0UEpXyN",
-                "url": "https://www.channelnewsasia.com/east-asia/japan-earthquake-hokkaido-warning-advisory-6726611",
-                "source": "CNA",
-                "date": "2026-12-19T02:15:00Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-20T17:39:43.549590Z"
+    "lastGlobalSync": "2026-12-20T20:46:40.424480Z"
 }
