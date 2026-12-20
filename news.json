@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "These home sellers were forced to reveal their reserve prices. Here's what buyers actually paid",
+                "desc": "New data reveals that Victoria's reserve price transparency laws have helped buyers, with little impact on auction sales.",
+                "image": "https://assets.sbs.com.au/dims4/default/d4b4d90/2147483647/strip/true/crop/5480x3083+0+285/resize/1280x720!/quality/90/?url=https%3A%2F%2Fsbs-au-brightspot.s3.ap-southeast-2.amazonaws.com%2F8b%2F74%2F64e445c849b8a1ce96b26cb46c58%2F20261201133533651227-original.jpg",
+                "url": "https://www.sbs.com.au/news/article/reserve-prices-data-reveals-impact-on-auction-results/g3irsz067",
+                "source": "SBS",
+                "date": "2026-12-20T00:48:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "KCNA5 reprograms metabolic-immune crosstalk in non-small cell lung cancer through the Ca²⁺/NFATC1/OGT axis",
+                "desc": "Non-small cell lung cancer (NSCLC) remains a leading cause of cancer-related mortality. Metabolic reprogramming and immune evasion are recognized as core drivers of NSCLC progression, and identification of novel molecular targets that govern these processes is crucial for developing effective therapies. This study investigates the expression, biological functions, and underlying mechanisms of KCNA5, a voltage-gated potassium channel gene, in NSCLC. Bioinformatic analysis revealed significant downregulation of KCNA5 in NSCLC tissues, correlating with adverse clinical outcomes. Decreased KCNA5 expression was further confirmed in human NSCLC tissues and cells. Ectopic KCNA5 expression suppressed NSCLC cell proliferation and metastasis in vitro and in vivo, whereas KCNA5 depletion accelerated these malignant phenotypes. Transcriptomic and metabolic profiling indicated that KCNA5 suppresses glycolytic reprogramming, with overexpression reducing glucose uptake, lactate production, and extracellular acidification rate. Mechanistically, KCNA5 attenuated intracellular Ca²⁺ signaling, sequestering NFATC1 in the cytosol and impeding its direct transactivation of O-GlcNAc transferase (OGT), thereby restraining glycolytic activity. Elevated KCNA5 expression correlated with increased CD8⁺ T-cell infiltration and GZMB⁺ effectors. KCNA5 knockout reduced the proportion of CD8⁺ GZMB⁺ T cells upon PBMC co-culture, an effect partially rescued by OGT silencing. In syngeneic murine models, KCNA5 overexpression further enhanced the antitumor efficacy of PD-1 blockade. Finally, a novel KCNA5-targeting nanobody, VHH957, suppressed NSCLC progression in vivo, with no obvious histopathological abnormalities observed in the heart, liver, and kidneys. Collectively, these findings indicate that KCNA5 functions as a tumor suppressor in NSCLC by restraining glycolysis and immune evasion via the Ca²⁺/NFATC1/OGT axis. Enhancing KCNA5 expression or function may represent a potential therapeutic strategy to overcome metabolic adaptation and sensitize NSCLC to immunotherapy.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41419-026-09562-8/MediaObjects/41419_2026_9562_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41419-026-09562-8?error=cookies_not_supported&code=91dc081c-c590-439d-9c8e-536fa66ebc45",
+                "source": "Nature",
+                "date": "2026-12-20T00:46:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Your AI assistant could be your company's next security nightmare",
+                "desc": "Personal AI agents that can access work emails, messaging apps and financial accounts are emerging as a new cybersecurity risk for companies, with CISOs worried that convenience is expanding the number of ways attackers can reach sensitive systems. Security experts warn that autonomous agents with broad permissions could become a new form of insider risk, especially as organisations struggle to distinguish legitimate agent activity from human actions.",
+                "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-77034,resizemode-75,msid-136887740/news/company/corporate-trends/your-ai-assistant-could-be-your-companys-next-security-nightmare.jpg",
+                "url": "https://economictimes.indiatimes.com/news/company/corporate-trends/your-ai-assistant-could-be-your-companys-next-security-nightmare/articleshow/136887740.cms?from=mdr",
+                "source": "The Economic Times",
+                "date": "2026-12-20T00:42:25Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "AI bot phone calls are turning the tables on call centres",
+                "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+                "url": "https://www.bbc.com/news/articles/cm0eve81dlxro",
+                "source": "BBC",
+                "date": "2026-12-20T00:40:33Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "AI bot phone calls are turning the tables on call centres",
+                "desc": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+                "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
+                "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+                "source": "BBC",
+                "date": "2026-12-20T00:40:33Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "BDO scam warning: Why Aussies face a 2027 onslaught",
+                "desc": "Australians are being warned to prepare for an onslaught of scam activity in 2027 following a spate of high-profile data breaches.",
+                "image": "https://content.api.news/v3/images/bin/3079fb1acbe12605d1b3e58c3ae4c16c",
+                "url": "https://www.news.com.au/technology/online/security/australians-face-major-scam-onslaught-as-cybercriminals-weaponise-stolen-data/news-story/5d7c6887ffc008ce79c817a8a20c4e77",
+                "source": "News.com.au",
+                "date": "2026-12-20T00:32:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Rheology and oil binding of sodium caseinate oleogels containing Pistacia atlantica gum depend on formulation and template processing",
+                "desc": "This study investigated how sodium caseinate (1–4 g/100 g), Baneh gum (Pistacia atlantica gum; 1–8 g/100 g), and template-based processing affect the rheological and oil-binding properties of oleogels. A 26-run central composite design compared emulsion-template/vacuum-drying and foam-template/freeze-drying routes. Responses comprised strain, apparent viscosity, three-interval thixotropy (3ITT) recovery, and oil-binding capacity (OBC). Significant formulation–processing interactions and nonlinear effects were observed, particularly for strain, 3ITT recovery, and OBC. Sodium caseinate and processing route primarily influenced strain and viscosity, whereas Baneh gum showed nonlinear and interaction-dependent effects. Foam-template/freeze-dried samples generally showed higher viscosity and OBC in selected regions, whereas emulsion-template/vacuum-dried samples favored strain tolerance and structural recovery under specific conditions. Overall, neither processing route was universally superior across the measured rheological and oil-binding responses. Multi-response optimization identified 3.56 g/100 g sodium caseinate and 2.03 g/100 g Baneh gum with emulsion-template/vacuum-drying as optimal (desirability = 0.668). Predicted strain, viscosity, 3ITT recovery, and OBC were 0.495%, 44.56 Pa·s, 30.02%, and 58.60%, respectively. Four independent confirmation batches yielded respective means of 0.480%, 38.07 Pa·s, 29.98%, and 58.73%, all within the corresponding 95% prediction intervals",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-85220-5/MediaObjects/41598_2026_85220_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41598-026-85220-5?error=cookies_not_supported&code=d7cb066b-1600-4c46-8873-0b82948809e9",
+                "source": "Nature",
+                "date": "2026-12-20T00:32:10Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+                "desc": "The government department said it had taken some online forms and portals offline on Sunday as fallout over widespread hacks continues",
+                "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f9ae3a5fa430a3711e38763940709b08",
+                "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+                "source": "The Guardian",
+                "date": "2026-12-20T00:31:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "MARK MARANDO LIFESTYLE MAGAZINE COMMENCE MONTHLY FEATURES ON AN ARRAY OF MOBILE PHONE RELATED MATTERS",
+                "desc": "Management of Mark Marando Media confirmed to Eleven Media they will commence in January feature posts ranging from data recovery to common phone repairs done.",
+                "image": "https://img.einnews.com/facebook/924010/fone-fix-pty-ltd.png",
+                "url": "https://www.einpresswire.com/article/963841104/mark-marando-lifestyle-magazine-commence-monthly-features-on-an-array-of-mobile-phone-related-matters",
+                "source": "EIN Presswire",
+                "date": "2026-12-20T00:28:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Down 81%, Is Archer Aviation Stock a Buy for 2027?",
+                "desc": "The eVTOL specialist has seen a massive valuation drawdown and has a lot to prove in 2027.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe1e143728f0500c0ee2e3b058c360c3e4a68f60f-3234x2059.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2026/12/19/down-81-is-archer-aviation-stock-a-buy-for-2027/",
+                "source": "The Motley Fool",
+                "date": "2026-12-20T00:19:00Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "How the year of AI-pocalypse ate your Christmas lunch",
                 "desc": "First AI came for our money, then our confidential data. Now it wants your Christmas roast. It’s been that kind of year.",
                 "image": "https://static.ffx.io/images/$zoom_0.51708984375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_89/t_crop_custom/q_86%2Cf_auto/ae892b4e42f18863cf5f8b17c523e359dcfa7a59c39b1ea0e3e96226f4cdd7c7",
@@ -542,99 +632,99 @@
                 "source": "PLOS",
                 "date": "2026-12-18T20:10:56Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "MAIA Biotechnology Director Ramiro Guerrero Expands 2026 Open-Market Stake with Additional $100,000 Share Purchase",
-                "desc": "Ramiro Guerrero increases his stake in MAIA Biotechnology through stock purchases, totaling approxim",
-                "image": "https://www.quiverquant.com/images/maia_rect_new.png",
-                "url": "https://www.quiverquant.com/news/MAIA+Biotechnology+Director+Ramiro+Guerrero+Expands+2026+Open-Market+Stake+with+Additional+%24100%2C000+Share+Purchase",
-                "source": "Quiver Quantitative",
-                "date": "2026-12-18T14:41:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nvidia Taught Me to Love Selling",
-                "desc": "The best-performing stock in a portfolio can still become a problem.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F29c24fb5238b37c274744ab9350ca896dac6ddf5-1290x860.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/12/18/nvidia-taught-me-to-love-selling/",
-                "source": "The Motley Fool",
-                "date": "2026-12-18T14:35:11Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Decrease in Dublin Airport passenger charges ‘great news for Ireland’, says Michael O’Leary",
-                "desc": "Ryanair boss says ‘it feels very unusual to compliment a regulator’",
-                "image": "https://www.irishtimes.com/resizer/v2/YTXYAGAPDSFKAEXLVWNMLNR2TY.jpg?smart=true&auth=21c91efbb45a500592167d9774a9bf7d309185b8d90bd313c49c3b4cabf10024&width=1200&height=630",
-                "url": "https://www.irishtimes.com/business/2026/12/18/decrease-in-dublin-airport-passenger-charges-great-news-for-ireland-says-michael-oleary/",
-                "source": "The Irish Times",
-                "date": "2026-12-18T14:35:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Lina Khan on whether the blue wave can save consumer protections: ‘Corporate predation has gone unchecked’",
-                "desc": "The chair of Zohran Mamdani’s economic board speaks on what the next two years could hold as demands for corporate accountability sweep the US",
-                "image": "https://i.guim.co.uk/img/media/8b056e0da6d89cd780ac9ca0e63a3191ef09a005/100_508_2667_2132/master/2667.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a1dd1494b59853d492e5bdbc165e5c81",
-                "url": "https://www.theguardian.com/us-news/2026/dec/18/lina-khan-blue-wave-consumer-protections",
-                "source": "The Guardian",
-                "date": "2026-12-18T14:35:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-                "desc": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-                "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
-                "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-                "source": "CNBC",
-                "date": "2026-12-18T14:32:22Z",
-                "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "Mark Zuckerberg and Priscilla Chan Introduce Their First Son Just a Week After Pregnancy Reveal",
-                "desc": "Mark Zuckerberg and Dr. Priscilla Chan have welcomed their fourth child and first son, Leo. “Welcome baby Leo! ❤️” Zuckerberg wrote in a joint Instagram post with Chan on Dec. 17, just a week after the couple announced they were expecting. The Meta CEO, 42, and the pediatrician, 41, became parents in 2015 when their […]",
-                "image": "https://s.yimg.com/lo/mysterio/api/1f1e5382d5fdb45f0d99792b82bda6390c252f9ff047f1c9c4d7595ea6b20a62/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F880321b6ac8659f96c0a8a997ad26726.jpg",
-                "url": "https://www.yahoo.com/entertainment/celebrity/articles/mark-zuckerberg-priscilla-chan-introduce-143058321.html",
-                "source": "Yahoo",
-                "date": "2026-12-18T14:30:58Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Anthropic UK employees worth £89m each after blockbuster listing",
-                "desc": "AI company’s ballooning valuation has minted hundreds of ‘centimillionaires’",
-                "image": "https://www.telegraph.co.uk/content/dam/business/2026/12/18/TELEMMGLPICT000512342667_17976033757240_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwWJKHVq56c9sYypHqwk1f_A.jpeg?impolicy=OG-Standard",
-                "url": "https://www.telegraph.co.uk/business/2026/12/18/anthropic-uk-employees-worth-89m-each-blockbuster-listing/",
-                "source": "The Telegraph",
-                "date": "2026-12-18T14:30:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "New Mahindra Beacon Electric SUV Teased - Premium Flagship Over 4.7m, Launch 11 Jan 2027",
-                "desc": "Ahead of its 11th January 2027 launch, Mahindra has just teased their Beacon electric SUV, based on the BE.07 concept, powered by INGLO.",
-                "image": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-electric-suv-teased.jpg",
-                "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html",
-                "source": "RushLane",
-                "date": "2026-12-18T14:28:21Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Depot Owners, Marketers May Change Petrol, Diesel Prices as Crude Nears $90",
-                "desc": "Depot owners and major marketers may raise petrol and diesel prices as Brent crude holds near $89.42, reversing Thursday's cuts to ₦1,053 and ₦1,365 per litre.",
-                "image": "https://cdn.legit.ng/images/1200x675/78940ad8b05aa38c.jpeg?v=1",
-                "url": "https://www.legit.ng/business-economy/energy/1747488-depot-owners-marketers-change-petrol-diesel-prices-crude-nears-90/",
-                "source": "Legit.ng",
-                "date": "2026-12-18T14:26:20Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Mahindra BE.07 Has Been Officially Named the Beacon",
-                "desc": "The India debut on is 11 January",
-                "image": "https://imgd.aeplcdn.com/642x336/n/cw/ec/233736/be07-exterior-rear-view.jpeg?isig=0&art=1&q=80",
-                "url": "https://www.carwale.com/news/mahindra-be07-has-been-officially-named-the-beacon/",
-                "source": "CarWale",
-                "date": "2026-12-18T14:17:34Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "CVE-2026-98432 without MPTCP: lab test explained",
+                "desc": "Jann Horn’s lab test triggered CVE-2026-98432 without MPTCP using RSS and fragmented packets on a modified kernel; it focused on race conditions, not exploitability.",
+                "image": "https://www.nitroindex.com/opengraph/www.neoteo.com/og.png?url=https%3A%2F%2Fwww.neoteo.com%2Fen%2Fcve-2026-98432-can-be-triggered-without-mptcp",
+                "url": "https://www.neoteo.com/en/cve-2026-98432-can-be-triggered-without-mptcp",
+                "source": "NeoTeo",
+                "date": "2026-12-20T00:17:33Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "slim mini PC hits shelves with up to 32 GB RAM and triple 2.5G Ethernet",
+                "desc": "OnLogic has introduced the Helix HX430 - an ultra-slim fanless mini PC with up to a 6-core CPU and 32 GB RAM. A healthy array of connectivity options are also on offer, including triple 2.5G Ethernet and optional 4G/5G.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/onlogic_helix_hx430_mini_pc_launch.jpg",
+                "url": "https://www.notebookcheck.net/Ultra-slim-mini-PC-hits-shelves-with-up-to-32-GB-RAM-and-triple-2-5G-Ethernet.1483124.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-20T00:17:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "in requirement and limited results",
+                "desc": "Google may ask users to sign in before showing more search results. Here is what the reported restriction means for private browsing and SEO tools.",
+                "image": "https://karlobag.eu/images/upload/zjb0i.jpg",
+                "url": "https://karlobag.eu/en/technology/google-search-asks-users-to-sign-in-for-more-results-what-the-change-means-for-b-sl0ng/",
+                "source": "KarloBag.eu",
+                "date": "2026-12-20T00:08:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "A Private, Self-Hosted 5G Network On Consumer Hardware",
+                "desc": "Over the last few decades, cellular networks have allowed a large percentage of humanity to have always-on access to the world's information. Generally, these networks are built and run by huge corpor...",
+                "image": "https://hackaday.com/wp-content/uploads/2026/12/private-5g-main.jpg",
+                "url": "https://hackaday.com/2026/12/19/a-private-self-hosted-5g-network-on-consumer-hardware/",
+                "source": "Hackaday",
+                "date": "2026-12-20T00:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "7 years of software updates sounds great until you look at the battery",
+                "desc": "The flagship 7-year software promise on Android sounds wonderful, but it doesn't match the state of smartphone hardware durability.",
+                "image": "https://static0.howtogeekimages.com/wordpress/wp-content/uploads/wm/2026/10/android-phone-cracked-old-android-figurine-2.jpg?w=1600&h=900&fit=crop",
+                "url": "https://www.howtogeek.com/7-years-of-software-updates-sounds-great-until-you-look-at-the-battery/",
+                "source": "How-To Geek",
+                "date": "2026-12-20T00:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Quordle hints and answers for Sunday, December 20 (game #1791)",
+                "desc": "Looking for Quordle clues? We can help. Plus get the answers to Quordle today and past solutions.",
+                "image": "https://cdn.mos.cms.futurecdn.net/4XP9iNbdvkijJyZnzx3WoL-1920-80.jpg",
+                "url": "https://www.techradar.com/computing/websites-apps/quordle-today-answers-clues-20-december-2026",
+                "source": "TechRadar",
+                "date": "2026-12-20T00:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "EA’s reported Savvy Entertainment team",
+                "desc": "Insider Gaming reports EA's Andrew Wilson would lead Savvy Entertainment, with the proposed reorganization subject to regulatory approval.",
+                "image": "https://digg.com/gaming/og6t36ql/opengraph-image?d05e320490a96d63",
+                "url": "https://digg.com/gaming/og6t36ql",
+                "source": "Digg",
+                "date": "2026-12-19T23:54:55Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "New Zealand Scientists Are Building An ‘OpenStreetMap For Trees’",
+                "desc": "Researchers, working with citizen scientists, arborists, and local government, are tracking millions of individual trees over time, and sharing the data for free.",
+                "image": "https://s.yimg.com/lo/mysterio/api/30bca5d90310877e1aeba1a4637829ed9c7b283f4d0993c09a53292bbcca1479/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fb05bcd88310adea9fde99741ef3103e5.jpg_up.jpg",
+                "url": "https://tech.yahoo.com/science/articles/zealand-scientists-building-openstreetmap-trees-233152504.html",
+                "source": "Yahoo Tech",
+                "date": "2026-12-19T23:31:52Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Pocket-sized 7-inch tablet with replaceable processor and open-source hardware revealed",
+                "desc": "MNT Research has shown a new working prototype of its MNT Vector Linux tablet. The compact device features an open-source hardware design, a replaceable processor module and plans for a 29.6 Wh battery.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/mnt-vector-linux-tablet-prototype.png",
+                "url": "https://www.notebookcheck.net/Pocket-sized-7-inch-tablet-with-replaceable-processor-and-open-source-hardware-revealed.1483595.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-19T23:20:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Phantom Blade Zero Officially Getting Physical Release on PS5 in 2027",
+                "desc": "S-Game's Phantom Blade 0 will get a 2027 physical release, including a disc-based version for PlayStation 5.",
+                "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/phantom-blade-0.jpg?w=1600&h=900&fit=crop",
+                "url": "https://www.polygon.com/phantom-blade-zero-physical-release-ps5-2027/",
+                "source": "Polygon.com",
+                "date": "2026-12-19T23:10:16Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Head Into the New Year With 10TB of Cloud Space for a One-Time $334",
                 "desc": "You can also edit documents, collect feedback, and send the finished work through a password-protected link. Save 74% when you use code GIFT30 right now!",
@@ -1174,99 +1264,99 @@
                 "source": "Nine.com.au",
                 "date": "2026-12-18T20:20:32Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "The Legend of Zelda Movie Trailer Release Date Confirmed, And It's a Christmas Miracle",
-                "desc": "The first footage from The Legend of Zelda movie is scheduled to premiere on Tuesday, December 22 in a Nintendo Direct.",
-                "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/08/legend-of-zelda-movie.jpg?resize=2000,1125",
-                "url": "https://comicbook.com/movies/news/the-legend-of-zelda-movie-trailer-release-date-confirmed-and-its-a-christmas-miracle/",
-                "source": "ComicBook.com",
-                "date": "2026-12-18T14:42:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Redmi Pad 3 arrives with familiar looks and larger battery",
-                "desc": "According to Xiaomi, Pad 3 should be good for over 13 hours of online video playback and 70 days of standby. The latest addition to Xiaomi’s tablet lineup...",
-                "image": "https://fdn.gsmarena.com/imgroot/news/26/12/redmi-pad-3-ofic/-952x498w6/gsmarena_000.jpg",
-                "url": "https://www.gsmarena.com/redmi_pad_3_arrives_with_familiar_looks_and_larger_battery_-news-75974.php",
-                "source": "GSMArena.com",
-                "date": "2026-12-18T14:41:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Physicists discover a new way to control nuclear spins in silicon",
-                "desc": "Researchers at the University of Rochester have found a new way to make qubits—the building blocks of quantum computers—work more reliably. The approach uses moving electrons to get thousands of tiny atomic magnets inside a silicon chip to line up and spin together, rather than using external magnetic fields to control the magnets directly.",
-                "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/physicists-discover-a.jpg",
-                "url": "https://phys.org/news/2026-12-physicists-nuclear-silicon.html",
-                "source": "Phys.org",
-                "date": "2026-12-18T14:40:06Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "98% positive reviews: Cozy strategy game drops below $10 for the first time on Steam",
-                "desc": "Cascadia features simple rules but requires quite a bit of brainpower. The digital adaptation of the award-winning board game boasts 98% positive reviews on Steam and is currently available for less than $10 for the first time thanks to a 35% discount.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Cascadia-Steam-Deal.jpg",
-                "url": "https://www.notebookcheck.net/98-positive-reviews-Cozy-strategy-game-drops-below-10-for-the-first-time-on-Steam.1482803.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-18T14:40:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Snap Specs are a disaster",
-                "desc": "Snap’s Specs are an ambitious set of smart glasses, using augmented reality displays. But their screen, battery, and user experience just don’t work very well.",
-                "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268891_Snap_Specs_JSoares_0021.jpg?quality=90&strip=all&crop=0%2C4.3150736704869%2C100%2C78.504944735311&w=1200",
-                "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-                "source": "The Verge",
-                "date": "2026-12-18T14:39:32Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Amazon's Boxing Day sale includes a 'compact but powerful' $510 vacuum for $130: 'My new favourite cleaning tool'",
-                "desc": "Don't miss this epic vacuum deal — shoppers say it's \"compact but powerful.\"",
-                "image": "https://s.yimg.com/lo/mysterio/api/afc12b43e9f87a92a5109344a78bdf8d92ac2b8cfe31fbb2986b87a3f79ea987/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F567a8307-0bde-4eae-9cbb-57c11b0e9f64",
-                "url": "https://ca.style.yahoo.com/amazons-boxing-day-sale-includes-a-compact-but-powerful-510-vacuum-for-130-my-new-favourite-cleaning-tool-143832064.html",
-                "source": "Yahoo Lifestyle Canada",
-                "date": "2026-12-18T14:38:32Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Best gaming monitor deal: Samsung's ViewFinity S5 is now under $190",
-                "desc": "Samsung’s 34-inch ViewFinity S5 ultrawide monitor is back at its record-low $189.99 price at Amazon, saving you $140.",
-                "image": "https://helios-i.mashable.com/imagery/articles/02oZSrnIkSJEHOShOx0vpcc/hero-image.fill.size_1200x675.v1797602962.jpg",
-                "url": "https://mashable.com/tech/dec-18-samsung-34-inch-viewfinity-s5-monitor-deal",
-                "source": "Mashable",
-                "date": "2026-12-18T14:37:30Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Apple, TV and Laptop Deals",
-                "desc": "We're covering the top holiday tech deals and gift-worthy bargains you can still get in time for the big day.",
-                "image": "https://www.cnet.com/wp-content/uploads/sites/2/Christmas-live-blog.jpg",
-                "url": "https://www.cnet.com/news-live/live-christmas-tech-deals/",
-                "source": "CNET",
-                "date": "2026-12-18T14:37:09Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "MOSS AI Introduces MOSS-Live 1.1 with Faster Responses to Visual Cues and Customizable Turn-Taking",
-                "desc": "SHANGHAI, Dec. 18, 2026 (GLOBE NEWSWIRE) -- MOSS AI announced MOSS-Live 1.1, an update to its full-duplex real-time interaction system with faster responses to visual cues and customizable turn-taking.",
-                "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/18/1400539.jpg",
-                "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/moss-ai-introduces-moss-live-11-with-faster-responses-to-visual-cues-and-customizable-turn-taking/2494467",
-                "source": "The Manila Times",
-                "date": "2026-12-18T14:34:16Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Legend of Zelda Movie Direct Announced for Next Week",
-                "desc": "Nintendo has announced The Legend of Zelda Movie Direct for December 22, 2026, which will give players a first look at the live-action film",
-                "image": "https://static.beebom.com/wp-content/uploads/2026/12/zelda-in-the-legend-of-zelda-movie.jpeg",
-                "url": "https://beebom.com/the-legend-of-zelda-movie-direct-announced-for-next-week/",
-                "source": "Beebom",
-                "date": "2026-12-18T14:33:20Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Hasina loyalists clash with BD forces, six killed",
+                "desc": "Hasina loyalists clash with BD forces, six killed",
+                "image": "https://i.tribune.com.pk/media/images/untitled-1-recovered1797727737-0/untitled-1-recovered1797727737-0-640x480.webp",
+                "url": "https://tribune.com.pk/story/2646456/hasina-loyalists-clash-with-bd-forces-six-killed",
+                "source": "The Express Tribune",
+                "date": "2026-12-20T00:52:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Pope Leo XIV Awards 2026 Ratzinger Prize to Notre Dame Theologian John Cavadini",
+                "desc": "The pontiff highlighted the importance of theology as a way of life, encouraging theologians to build up the Church and serve society as witnesses to wisdom.",
+                "image": "https://www.aciafrica.org/images/9ccfad6b-372d-4591-bb09-b89160129e7f.?w=1200&format=jpeg",
+                "url": "https://www.aciafrica.org/news/26109/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini",
+                "source": "ACI Africa",
+                "date": "2026-12-20T00:50:37Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "US satellite expansion and the emerging space arms race: Russian general assesses military risks",
+                "desc": "Russian Lieutenant General Andrey Gurulyov discusses US satellite dominance, the military capabilities of Starshield and X-37B, China’s reported orbital missile interception technology and American plans for lunar satellites.",
+                "image": "https://voennoedelo.com/uploads/en_materials/big/ECtclamJ3JKZCUrg7CKR.jpg",
+                "url": "https://voennoedelo.com/en/posts/id23718-us-satellite-expansion-and-the-emerging-space-arms-race-russian-general-assesses-military-risks",
+                "source": "Военное дело",
+                "date": "2026-12-20T00:40:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "El Salvador concludes second mass trial of alleged gang members",
+                "desc": "International, MNA | El Salvador's prosecutors said on Friday they were seeking life sentences for more than 500 suspected members of a powerful Central American gang on terrorism charges, at the end of a mass trial that was part of President Nayib Bukele's anti-gang crackdown.",
+                "image": "https://hogo.sgp1.digitaloceanspaces.com/macaubusiness/wp-content/uploads/2025/12/opengraph-image.webp",
+                "url": "https://macaubusiness.com/el-salvador-concludes-second-mass-trial-of-alleged-gang-members/",
+                "source": "Macau Business",
+                "date": "2026-12-20T00:38:53Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Luigi Mangione fans break down outside court, insist he’s a ‘good person’ as killer is jailed for 35 years",
+                "desc": "Fans of the convicted murderer Luigi Mangione have reacted to his lengthy prison sentence with distress.",
+                "image": "https://content.api.news/v3/images/bin/56a2895fe55fb5bd22b445142d23070d",
+                "url": "https://www.news.com.au/lifestyle/real-life/news-life/luigi-mangione-fans-break-down-outside-court-insist-hes-a-good-person-as-killer-is-jailed-for-35-years/news-story/83724e18f684fd099ffdae13a0f354bf",
+                "source": "News.com.au",
+                "date": "2026-12-20T00:35:41Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Israel foils Hamas terror plot, arrests 230 suspects in West Bank operations",
+                "desc": "Israeli forces thwarted a “complex” Hamas terror plot in the West Bank and arrested 230 suspects in separate operations across the territory, the IDF said, vowing to expand its counterterrorism campaign to protect Israeli civilians.",
+                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152694469.jpg?quality=75&strip=all&w=1200",
+                "url": "https://nypost.com/2026/12/19/world-news/israel-foils-hamas-terror-plot-arrests-230-suspects-in-west-bank-operations/",
+                "source": "New York Post",
+                "date": "2026-12-20T00:34:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Cuba leader vows 'hell on Earth' if attacked, after Trump comments",
+                "desc": "HAVANA, Cuba — President Miguel Diaz-Canel vowed Saturday that anyone who attacks Cuba would find 'hell on Earth,' delivering a stark response to threats from his US counterpart Donald Trump.",
+                "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/20/1401545.jpg",
+                "url": "https://www.manilatimes.net/2026/12/20/world/americas-emea/cuba-leader-vows-hell-on-earth-if-attacked-after-trump-comments/2494871",
+                "source": "The Manila Times",
+                "date": "2026-12-20T00:33:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Air force’s first F-35 fighter unveiled in Texas",
+                "desc": "The first of the island nation's F-35 fighter jets have rolled off the production line, bound for a US airbase.",
+                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4270694.png",
+                "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/air-forces-first-f-35-fighter-unveiled-in-texas",
+                "source": "The Star",
+                "date": "2026-12-20T00:32:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "NSPCA warns animal owners to prepare for extreme summer heat",
+                "desc": "armers, wildlife managers and pet owners are urged to protect animals against heatwaves, drought and veld fires as El Niño conditions intensify.",
+                "image": "https://images.caxton.co.za/wp-content/uploads/sites/31/2023/10/adog_22074.jpg",
+                "url": "https://www.citizen.co.za/germiston-city-news/news-headlines/local-news/2026/12/20/nspca-warns-animal-owners-to-prepare-for-extreme-summer-heat/",
+                "source": "The Citizen",
+                "date": "2026-12-20T00:27:09Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Explosions reported near Crimean Bridge amid suspected renewed attack",
+                "desc": "Russia may be preparing to repurpose part of the bridge's railway section as a bypass for road traffic following damage sustained in November, ASTRA reported, citing satellite imagery published by an open-source intelligence channel.",
+                "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309946857_20261220-000327_20261220-000756-16x9.jpg",
+                "url": "https://kyivindependent.com/explosions-reported-near-crimean-bridge-amid-suspected-renewed-attack/",
+                "source": "The Kyiv Independent",
+                "date": "2026-12-20T00:14:35Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "US intelligence believes Russia's spy agency is behind Serbia explosives factory blast: Report",
                 "desc": "US intelligence reportedly suspects Russia’s GRU behind a Serbian explosives factory blast that killed 16 and injured over 1,700. | World News",
@@ -1806,98 +1896,8 @@
                 "source": "CBC",
                 "date": "2026-12-18T20:18:48Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Families mourn Nepali peacekeepers killed in Israeli strike",
-                "desc": "The family of Nepali soldier Bikram Singh Karki was looking forward to celebrating his newborn son's naming ceremony. Instead, they are now preparing to receive the man's body.",
-                "image": "https://s.france24.com/media/display/2061684a-faf1-11f1-b3ca-b345180e84f4/w:1280/p:16x9/8e7cdf75d3d15fe1f66ef21e09eb94da5154bc02.jpg",
-                "url": "https://www.france24.com/en/live-news/20261218-families-mourn-nepali-peacekeepers-killed-in-israeli-strike",
-                "source": "France 24",
-                "date": "2026-12-18T14:41:36Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Will Russian and Belarusian Athletes Be Allowed on the Latvian Ski Track?",
-                "desc": "### International Rules and Latvian Restrictions",
-                "image": "https://news.inbox.eu/w/img/1b/27/1b272b019440f3507e.webp",
-                "url": "https://news.inbox.lv/1514ne2-will-russian-and-belarusian-athletes-be-allowed-on-the-latvian-ski-track?language=en",
-                "source": "Inbox.lv",
-                "date": "2026-12-18T14:41:23Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "What We Still Haven’t Learned From 9/11",
-                "desc": "A military-first understanding of the post-9/11 years has important limitations. We’re all living the consequences.",
-                "image": "https://democracyjournal.org/wp-content/uploads/2026/12/070123014766.jpg",
-                "url": "https://democracyjournal.org/magazine/83/what-we-still-havent-learned-from-9-11/",
-                "source": "Democracy Journal",
-                "date": "2026-12-18T14:41:12Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Temporary solution reached for trash crisis as MPs demand landfill opening by force",
-                "desc": "Naharnet is the leading Lebanese news destination, breaking the news as it happens!",
-                "image": "http://images0.naharnet.com/images/278144/w140.jpg?1797604798",
-                "url": "https://www.naharnet.com/stories/en/324544-temporary-solution-reached-for-trash-crisis-as-mps-demand-landfill-opening-by-force",
-                "source": "Naharnet",
-                "date": "2026-12-18T14:40:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Economist Crowns Hungary ‘Country of the Year’ for Ousting Orbán",
-                "desc": "Voting for Viktor Orbán brought Hungarian democracy years of criticism from The Economist; voting against him has earned Hungary the newspaper’s Country of the Year award for 2026. What makes this change of heart particularly revealing is that essentially the same electorate, voting under the same electoral system, has elected a prime minister whose approach to power politics is strikingly similar to Orbán’s.",
-                "image": "https://www.hungarianconservative.com/wp-content/uploads/2026/04/tisza-party-election-final-count-fidesz-kdnp-hungary-scaled-e1776475353280.jpg",
-                "url": "https://www.hungarianconservative.com/articles/current/the-economist-hungary-country-of-the-year/",
-                "source": "Hungarian Conservative",
-                "date": "2026-12-18T14:38:33Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Asean-China Week 2026 in Chongqing charts new era of regional growth",
-                "desc": "Asean-China Week 2026 in Chongqing charts new era of regional growth",
-                "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/18/1400550.jpg",
-                "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/asean-china-week-2026-in-chongqing-charts-new-era-of-regional-growth/2494502",
-                "source": "The Manila Times",
-                "date": "2026-12-18T14:37:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Communications Committee Chair warns AI could widen Africa's rural-urban digital divide",
-                "desc": "The Chairperson of Parliament's Select Committee on Information and Communications, Dr Abed-Nego Lamangin Bandim, has cautioned African...",
-                "image": "https://www.businessghana.com/site/img/../../cms/img/news/2026-12-18-1058440.jpg",
-                "url": "https://www.businessghana.com/site/news/general/361706/Communications-Committee-Chair-warns-AI-could-widen-Africa&",
-                "source": "BusinessGhana",
-                "date": "2026-12-18T14:36:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Norwegian Parliament lifts Norfund funding by 75%, paving the way for more investments in West and Central Africa",
-                "desc": "The Norwegian Parliament today approved an increase in funding for Norfund, Norway’s investment fund for developing countries, by about USD 240 million. The...",
-                "image": "https://mnd-assets.mynewsdesk.com/image/upload/b_auto,c_pad,f_jpeg,h_630,q_auto:good,w_1200/ijddgrlniy5d1kztisbysl",
-                "url": "https://www.mynewsdesk.com/norfund/pressreleases/norwegian-parliament-lifts-norfund-funding-by-75-percent-paving-the-way-for-more-investments-in-west-and-central-africa-3490476?utm_source=rss&utm_medium=rss&utm_campaign=Alert&utm_content=pressrelease",
-                "source": "Mynewsdesk",
-                "date": "2026-12-18T14:34:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Norwegian Parliament lifts Norfund funding by 75%, paving the way for more investments in East Africa",
-                "desc": "The Norwegian Parliament today approved an increase in funding for Norfund, Norway’s investment fund for developing countries, by about USD 240 million. The...",
-                "image": "https://mnd-assets.mynewsdesk.com/image/upload/c_limit,dpr_auto,f_auto,q_auto:good,w_600/yto3n7s1yzs3nwiqe1tg69",
-                "url": "https://www.mynewsdesk.com/norfund/pressreleases/norwegian-parliament-lifts-norfund-funding-by-75-percent-paving-the-way-for-more-investments-in-east-africa-3490475?utm_source=rss&utm_medium=rss&utm_campaign=Alert&utm_content=pressrelease",
-                "source": "Mynewsdesk",
-                "date": "2026-12-18T14:34:53Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Town of Aurora CAO Doug Nadorozny Announces Decision to Step Down",
-                "desc": "After more than a decade leading the Town’s administration, Nadorozny will leave the role at the end of January 2027",
-                "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/18/1400537.jpg",
-                "url": "https://www.manilatimes.net/2026/12/18/tmt-newswire/globenewswire/town-of-aurora-cao-doug-nadorozny-announces-decision-to-step-down/2494465",
-                "source": "The Manila Times",
-                "date": "2026-12-18T14:34:14Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-20T06:00:58.093346Z"
+    "lastGlobalSync": "2026-12-20T12:54:15.280542Z"
 }
