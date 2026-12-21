@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "2027 petrol and diesel car tax bands - check out how much you'll pay",
+                "desc": "Drivers face fresh vehicle tax hikes as the government announces new tax bands for 2027/2028.",
+                "image": "https://cdn.images.express.co.uk/img/dynamic/24/1200x630/7281967.jpg",
+                "url": "https://www.express.co.uk/life-style/cars/2275858/2027-petrol-diesel-car-tax-bands",
+                "source": "Daily Express",
+                "date": "2026-12-21T11:15:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "WTTC forecasts 11 per cent business travel jump in 2027",
+                "desc": "Worldwide: WTTC projects international business travel arrivals to rise 11.2 per cent to 206.6 million and spend to $274.1 billion.",
+                "image": "https://servicedapartmentnews.com/wp-content/uploads/2026/12/asset-generation-91611521-979f-4ad0-9d44-c067050bfd71-0-upscaled-1-1536x1130-1.jpg",
+                "url": "https://servicedapartmentnews.com/news/industry/wttc-business-travel-forecast/",
+                "source": "Serviced Apartment News",
+                "date": "2026-12-21T11:10:38Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Long-lived photonic quantum memory at a magic magnetic field",
+                "desc": "Long-lived storage of single photons is a fundamental requirement for enabling quantum communication and foundational tests of quantum physics over extended distances. While the implementation of a global-scale quantum network requires quantum storage times on the order of seconds to minutes, existing photonic quantum memories have so far been limited to subsecond lifetimes. Although 151Eu3+:Y2SiO5 crystals exhibit substantially extended spin coherence times at the ‘magic’ magnetic field, the concomitant weak optical absorption has until now prevented single-photon storage. Here, we overcome this challenge by integrating a noiseless photon echo protocol—which makes full use of the crystal’s natural absorption for photonic storage—with a universally robust dynamical decoupling sequence incorporating adiabatic pulses to efficiently protect delocalized spin-wave excitation, enabling long-lived quantum storage at the ‘magic’ magnetic field. At a storage time of 5.6 s, we achieve a time-bin qubit storage fidelity of 88.0  ± 1.3%, surpassing the maximum fidelity attainable via classical strategies. Our device reaches a 1/e storage lifetime of 27.6  ± 0.5 s, enabling single-photon-level storage for 42 s with a signal-to-noise ratio greater than unity. This demonstration of long-lived photonic quantum memory lays a solid foundation for global-scale quantum networks and deep-space quantum experiments. Long-lived photonic quantum memories are essential for quantum networks, but storage times have remained below one second. Here, the authors store time–bin qubits in a Eu3+:Y2SiO5 crystal for tens of seconds, achieving a 27.6 s memory lifetime and quantum storage beyond classical fidelity limits.",
+                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+                "url": "https://www.nature.com/articles/s41467-026-80188-2?error=cookies_not_supported&code=cc05c273-b2a9-4a2e-ad88-e926eda79f94",
+                "source": "Nature",
+                "date": "2026-12-21T11:07:49Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Prediction: A $20,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2028",
+                "desc": "The chipmaker's stock could double in the next two years.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6f5a59159f5819ca5f35d05325b204bd32263990-1290x860.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2026/12/21/prediction-a-usd20-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2028/",
+                "source": "The Motley Fool",
+                "date": "2026-12-21T11:06:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Photon-energy-programmable subnanometric electron birth-site control",
+                "desc": "Optical control of electron-generation sites has broadly enabled ultrafast nanoscale imaging, spectroscopy, and functional control. Existing approaches achieve nanoscale site selectivity by shaping localized optical fields around nanostructures, thereby limiting independent site selectivity within the same local-field hotspot. Here, using a single-molecule electron emitter, we show that site selectivity can instead be encoded in the electronic excitation pathway, enabling subnanometric control of electron birth sites within a common local-field hotspot. By tuning the photon energy, we selectively access different groups of molecular states whose combined contributions define emission channels with distinct spatial character, thereby reversibly switching the electron birth site within the same emitter. The switching is read out directly in the far-field emission pattern and occurs upon changing the photon energy, but not upon varying the intensity or polarization. Our results establish optical birth-site selectivity that is not dictated by the local-field distribution, opening a route to electron birth-site control through the electronic excitation pathway. Nanoscale electron sources typically rely on engineered optical fields to define where electrons are emitted. Here, the authors use pulsed photoexcitation to demonstrate reversible, subnanometric switching of the emission site within a single optical hotspot of a C₆₀ emitter, with the selected site determined by the photon energy.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-80705-3/MediaObjects/41467_2026_80705_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41467-026-80705-3?error=cookies_not_supported&code=d4880f6d-a4a5-455e-975d-de84e80017e1",
+                "source": "Nature",
+                "date": "2026-12-21T11:05:25Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Santam due to delist on 12 January after R58bn Sanlam buyout",
+                "desc": "Santam is set to delist from the JSEnext month following an offer from parent Sanlam that valued SA’s biggest short-term insurer at about R58 billion.",
+                "image": "https://media24-news24-prod.web.arc-cdn.net/resizer/v2/WDNZDKKG4JJGVPLANPTCJIBTKM.jpg?smart=true&auth=c9c4ecb73fca78a32dc4dd236ec49cee61c154c7f0de5f34060fd82cec4a2a6e&width=1200&height=630",
+                "url": "https://www.news24.com/business/companies/santam-due-to-delist-on-12-january-after-r58bn-sanlam-buyout-20261221/",
+                "source": "News24",
+                "date": "2026-12-21T11:04:04Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "McLaren engine builder Ricardo put up for sale",
+                "desc": "Ricardo, the company that builds McLaren's engines and helped JCB set a new land speed record is being sold",
+                "image": "https://images.evo.co.uk/evo/2026/12/small-12943-mclarenarturaengine.jpg?w=1260&h=710&fit=crop&auto=format&v=20261221104431",
+                "url": "https://www.evo.co.uk/mclaren/209372/mclaren-engine-builder-ricardo-put-up-for-sale",
+                "source": "Evo",
+                "date": "2026-12-21T11:02:25Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "10 discounted models to end 2026",
+                "desc": "A new study names Dec. 31 the best day to buy a car in two of the last three years. See 10 models offering major discounts.",
+                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/23/USAT/92933409007-20261123-094128.jpg?crop=3999,2251,x0,y374&width=3200&height=1802&format=pjpg&auto=webp",
+                "url": "https://www.usatoday.com/story/cars/shopping/2026/12/21/new-years-eve-car-discounts-2026/93265082007/",
+                "source": "USA Today",
+                "date": "2026-12-21T11:01:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Anthropic blocks Claude pretraining research while keeping limits internal",
+                "desc": "Anthropic will block Claude users from AI pretraining research while keeping the capability internally, sparking developer boycotts and a Washington fight over AI regulation.",
+                "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/Anthropic-Dario-Amodei-Nasdaq.jpg",
+                "url": "https://www.foxnews.com/us/asra-nomani-anthropic-sparked-backlash-topple-empire-cuffing-claude-customers",
+                "source": "Fox News",
+                "date": "2026-12-21T11:00:30Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Black Friday iced coffee run sparks viral tip fatigue debate online",
+                "desc": "A New York woman's viral TikTok about skipping a digital tip prompt on a nearly $9 Black Friday iced coffee has reignited debate over tip fatigue and point-of-sale pressure.",
+                "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/alyssa-lam-split-tip-prompts.jpg",
+                "url": "https://www.foxnews.com/food-drink/no-seat-no-tip-woman-gets-side-eye-over-8-iced-coffee-reigniting-tipping-debate",
+                "source": "Fox News",
+                "date": "2026-12-21T11:00:28Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Rajiv Jain’s GQG faces test of conviction after $41 billion exodus",
                 "desc": "GQG Partners co-founder Rajiv Jain is holding his bullish AI positions after a year in which he first shunned tech stocks as they soared, then bought heavily over the summer ahead of a sharp selloff.",
                 "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-121252,resizemode-75,msid-136909989/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus.jpg",
@@ -542,99 +632,99 @@
                 "source": "The Motley Fool",
                 "date": "2026-12-20T00:19:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "How the year of AI-pocalypse ate your Christmas lunch",
-                "desc": "First AI came for our money, then our confidential data. Now it wants your Christmas roast. It’s been that kind of year.",
-                "image": "https://static.ffx.io/images/$zoom_0.51708984375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_89/t_crop_custom/q_86%2Cf_auto/ae892b4e42f18863cf5f8b17c523e359dcfa7a59c39b1ea0e3e96226f4cdd7c7",
-                "url": "https://www.smh.com.au/business/companies/how-the-year-of-ai-pocalypse-ate-your-christmas-lunch-20261220-p61j82.html",
-                "source": "SMH.com.au",
-                "date": "2026-12-19T18:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How the year of AI-pocalypse ate your Christmas lunch",
-                "desc": "First AI came for our money, then our confidential data. Now it wants your Christmas roast. It’s been that kind of year.",
-                "image": "https://static.ffx.io/images/$zoom_0.51708984375%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_89/t_crop_custom/q_86%2Cf_auto/ae892b4e42f18863cf5f8b17c523e359dcfa7a59c39b1ea0e3e96226f4cdd7c7",
-                "url": "https://www.theage.com.au/business/companies/how-the-year-of-ai-pocalypse-ate-your-christmas-lunch-20261220-p61j82.html",
-                "source": "The Age",
-                "date": "2026-12-19T18:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Former CBA exec pays $30m for renovated Bellevue Hill mansion",
-                "desc": "The retired CBA executive has emerged as the buyer of an architecturally designed property in the eastern suburbs. The seller used to own a luxury car dealership.",
-                "image": "https://static.ffx.io/images/$zoom_0.6537037037037037%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_0%2C$y_55/t_crop_custom/q_86%2Cf_auto/10ab6eb5e4821279db3dc5e819005cb34c7a03d0",
-                "url": "https://www.smh.com.au/property/news/former-commonwealth-bank-exec-pays-30-75m-for-bellevue-hill-mansion-20261220-p61m8v.html",
-                "source": "SMH.com.au",
-                "date": "2026-12-19T18:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "11 Winter Car Battery Facts to Help Avoid a Dead Battery",
-                "desc": "Winter battery trouble may start in July.",
-                "image": "https://s.yimg.com/lo/mysterio/api/449e765c1c4968baee693a5272887b92cc657e5ea9f354f6f997529bd5b50139/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffood_drink_life_articles_511%2F1733a9d1e740b0304a5ff02a5b1f2d4b.jpg",
-                "url": "https://autos.yahoo.com/ownership/articles/11-winter-car-battery-facts-180000559.html",
-                "source": "Yahoo Autos",
-                "date": "2026-12-19T18:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Empty supermarket shelves prompt calls for Australians to be more prepared for cyber attack disruptions",
-                "desc": "As cyber attacks lead to empty supermarket shelves, does Australia need to rethink how it prepares for emergency disruptions? Experts believe national campaigns rolled out by the UK, New Zealand and Canada have value.",
-                "image": "https://live-production.wcms.abc-cdn.net.au/28d20853b5473f1f28027dedac954303?impolicy=wcms_watermark_news&cropH=1406&cropW=2500&xPos=0&yPos=88&width=862&height=485&imformat=generic",
-                "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
-                "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-                "date": "2026-12-19T18:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud",
-                "desc": "A detailed assessment is currently underway and appropriate remedial measures are being implemented as required, Bank of Maharashtra added.",
-                "image": "https://c.ndtvimg.com/2026-12/ozoh78m7s_bank-of-maharashtra-reports-cybersecurity-incident-says-business-operations-unlikely-to-be-affected_625x300_19_December_26.jpg?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
-                "url": "https://www.ndtv.com/india-news/government-funds-cricket-boards-bank-account-hit-in-rs-92-crore-cyber-fraud-12488537",
-                "source": "NDTV",
-                "date": "2026-12-19T17:48:53Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry",
-                "desc": "An environmental court in Chile on Saturday suspended operations at one of British mining giant Anglo American's main copper mines in the country following a new pollution spill into a tributary of a…",
-                "image": "https://s.france24.com/media/display/45284d54-fbd4-11f1-80ed-c96e65c7c051/w:1280/p:16x9/ba6dcb5a1a85edba4273b8416de85fa38c98aabb.jpg",
-                "url": "https://www.france24.com/en/live-news/20261219-operations-at-anglo-american-copper-mine-in-chile-suspended-after-spill-ministry",
-                "source": "France 24",
-                "date": "2026-12-19T17:47:34Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Fed Just Raised Rates During a December Sell-Off. History Says What Could Happen in 2027.",
-                "desc": "A rate hike in a falling market sounds like bad news. History says it’s often been the opposite.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9956f9783a50b79bbfa2ea36135aff65f44423fb-2048x1365.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/12/19/the-fed-just-raised-rates-during-a-december-sell-off-history-says-what-could-happen-in-2027/",
-                "source": "The Motley Fool",
-                "date": "2026-12-19T17:46:01Z",
-                "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos)",
-                "desc": "SpaceX has stacked its Starship megarocket ahead of a test flight tomorrow (Dec. 20) that will attempt to catch both of the vehicle's stage.",
-                "image": "https://cdn.mos.cms.futurecdn.net/2hihnnfyjmCoWG2jhDxGz6-2560-80.jpg",
-                "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-stacks-starship-megarocket-ahead-of-flight-16-double-catch-mission-photos",
-                "source": "Space",
-                "date": "2026-12-19T17:45:09Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Operations at Anglo American copper mine in Chile suspended after spill: ministry",
-                "desc": "An environmental court in Chile on Saturday suspended operations at one of British mining giant Anglo American's main copper mines in the country following a new pollution spill into a tributary of a ...",
-                "image": "https://s.yimg.com/lo/mysterio/api/15816bb52e36e2010aebbcb0136c4a947ce46fd66981cb6730f5fc6ce4898a7a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F89737092bcf5cdb1d1093cf29242f612.jpg_up.jpg",
-                "url": "https://www.yahoo.com/news/world/articles/operations-anglo-american-copper-mine-174411365.html",
-                "source": "Yahoo",
-                "date": "2026-12-19T17:44:11Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "PS3 emulator fixes Ridge Racer 7 and Black Ops II on Android",
+                "desc": "The free Android PlayStation 3 emulator Armsx3 has received another compatibility update, addressing crashes in Ridge Racer 7 and split-screen freezes in Call of Duty: Black Ops II. Several other PS3 titles benefit from the update, which follows yesterday's introduction of Lossless Scaling 4 frame generation.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/teaser26.jpg",
+                "url": "https://www.notebookcheck.net/PS3-emulator-fixes-Ridge-Racer-7-and-Black-Ops-II-on-Android.1485003.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-21T11:11:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Apple is giving third-party smartwatches better iPhone access in Japan.",
+                "desc": "The company’s Fair Trade Commission announced that some time in 2027, iPhone users with non-Apple smartwatches will be able to reply to message notifications, quickly connect with proximity pairing, and automatically connect to the iPhone’s Wi-Fi network. The changes echo those forced on Apple in Europe, though the Japan FTC attributes them to “voluntary work by Apple.”\n[Link: Apple plans iPhone notification replies on rival watches in Japan | https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/ | 9to5Mac]",
+                "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+                "url": "https://www.theverge.com/tech/1060068/apple-is-giving-third-party-smartwatches-better-iphone-access-in-japan",
+                "source": "The Verge",
+                "date": "2026-12-21T11:07:04Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Nintendo kicks off 14-day Play the Hits eShop sale",
+                "desc": "Nintendo's Play the Hits eShop sale starts December 21 at 9:00 AM PT for Switch 2 and Switch through January 3, 2027, while Europe and Australia run Holiday Deals.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Nintendo-Game-Discounts.jpg",
+                "url": "https://www.notebookcheck.net/Nintendo-kicks-off-14-day-Play-the-Hits-eShop-sale.1485105.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-21T11:06:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Neuronal activation triggers rapid biphasic FMRP-mediated translational control coupling synaptic and nuclear responses",
+                "desc": "A central question in protein synthesis-dependent synaptic plasticity is how translation of neuronal mRNAs is dynamically regulated in time and space. Here, we develop Opto-CLIP, integrating optogenetic stimulation with cell-type-specific crosslinking immunoprecipitation (CLIP) of the RNA binding protein, FMRP, in CA1 neurons to define activity-dependent RNA regulation. Following patterned neuronal activation, we identify dynamic changes in FMRP-mediated RNA regulation at minute-scale resolution. Within five minutes, FMRP is released from synaptic function-related transcripts, accompanied by increased ribosome association. By 30 minutes, FMRP dissociates from transcripts encoding nuclear factors, also accompanied by increased ribosome association. At this stage, despite a marked reduction in protein levels, FMRP selectively reassociates with transcripts involved in synaptic functions, coincident with reduced ribosome association. These coordinated shifts define a biphasic program of FMRP neuronal function that couples rapid and delayed regulation of transcripts associated with synaptic and nuclear functions, respectively, providing a mechanistic framework for understanding activity-dependent RNA regulation and its disruption in Fragile X syndrome. Here the authors combine optogenetics with cell-type-specific CLIP to reveal a biphasic pattern of FMRP-mediated RNA regulation and reciprocal changes in ribosome association, linking synaptic and nuclear responses to neuronal activity.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-80124-4/MediaObjects/41467_2026_80124_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41467-026-80124-4?error=cookies_not_supported&code=faa138b4-c6cc-4c1f-8d9f-cba19234a7a6",
+                "source": "Nature",
+                "date": "2026-12-21T11:05:26Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Edge Models Challenged Across 22 Simulated Worlds – Top Pass Rate Hits Only 73%",
+                "desc": "A collaborative research team from Princeton University, New York University, and Boston University has unveiled DiscoverPhysics, a pioneering interactive benchmark tailored to assess large language model (LLM) agents’ capacity to independently uncover motion laws within custom simulated environments with physical rules intentionally diverging from real-world physics. The research team constructed 22 distinct simulated physical worlds, and conducted comprehensive evaluations on 13 state-of-the-art large language models. Empirical results demonstrate that the highest-performing LLM agent achieved a 73% test pass rate across general simulated scenarios, yet failed completely in worlds requiring the identification of deep underlying physical structures. Notably, open-source large language models exhibit dramatically inferior performance compared to proprietary commercial models in two core capabilities: designing information-efficient physical experiments and extracting accurate physical laws from observed experimental data. This benchmark fills a critical gap in evaluating LLM agents’ scientific discovery competencies, offering valuable insights for advancing AI-driven autonomous scientific research.",
+                "image": "https://img.36krcdn.com/hsossms/20261221/v2_1a3c940d797a4cd283c39e1d5265c1d1@46958@ai_oswg689794oswg1053oswg495_img_png~tplv-1marlgjv7f-ai-v3:600:400:600:400:q70.jpg",
+                "url": "https://eu.36kr.com/en/p/4121747132420097",
+                "source": "36Kr",
+                "date": "2026-12-21T11:03:36Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The 50 Best Video Games of 2026",
+                "desc": "Despite the Grand Theft Auto 6 of it all, 2026 was a pivotal year for new games, where creativity stood out more than ever.",
+                "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/polygon-50-best-games-of-the-year-2026.jpg?w=1600&h=900&fit=crop",
+                "url": "https://www.polygon.com/best-games-2026/",
+                "source": "Polygon.com",
+                "date": "2026-12-21T11:01:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "NYT Connections Answers for December 22, 2026",
+                "desc": "Scroll down for hints and conversation about the puzzle for Tuesday, Dec. 22, 2026.",
+                "image": "https://static01.nyt.com/images/2026/12/21/crosswords/22connection-art-1423/22connection-art-1423-facebookJumbo.jpg",
+                "url": "https://www.nytimes.com/2026/12/21/crosswords/connections-companion-1290.html",
+                "source": "The New York Times",
+                "date": "2026-12-21T11:00:07Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "McLaren shares behind-the-scenes footage of Matt Damon’s 740-hp Abu Dhabi hot lap",
+                "desc": "McLaren shares behind-the-scenes footage of Matt Damon's 740-hp 750S Abu Dhabi hot lap with Leonardo Fornaroli",
+                "image": "https://cdn-1.motorsport.com/images/amp/6O7zVWm6/s6/matt-damon-a10884044-b708-4.jpg",
+                "url": "https://www.motorsport.com/culture/news/mclaren-shares-behind-the-scenes-footage-of-matt-damons-740-hp-abu-dhabi-hot-lap/10884044/",
+                "source": "Motorsport.com",
+                "date": "2026-12-21T11:00:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "McLaren shares behind-the-scenes footage of Matt Damon's 740-hp Abu Dhabi hot lap",
+                "desc": "McLaren shares behind-the-scenes footage of Matt Damon's 740-hp 750S Abu Dhabi hot lap with Leonardo Fornaroli",
+                "image": "https://s.yimg.com/lo/mysterio/api/acf5858aae6e262823f2ae26a7303546ff15ea8c59ae650f55f689ac8b146acf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2F08040463c0a33947b51bc009c41b4bf2.jpg_up.jpg",
+                "url": "https://sports.yahoo.com/f1/articles/mclaren-shares-behind-scenes-footage-110002691.html",
+                "source": "Yahoo Sports",
+                "date": "2026-12-21T11:00:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Two New Xbox Games Are Out Today, Including One With Hugely Positive Reviews (December 21)",
+                "desc": "Because we all need a bit of chill in our lives right now - We're in the quiet period for new releases across all platforms right now — it is Christmas wee...",
+                "image": "https://images.purexbox.com/375e54478a6e8/1280x720.jpg",
+                "url": "https://www.purexbox.com/news/2026/12/two-new-xbox-games-are-out-today-including-one-with-hugely-positive-reviews-december-21",
+                "source": "Pure Xbox",
+                "date": "2026-12-21T11:00:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Philips reveals an affordable smartphone with a 6.56-inch display, 5000 mAh battery, and expandable storage",
                 "desc": "Philips has revealed a new budget smartphone equipped with an 8-core SoC and a 6.56-inch IPS display. Although the brand hasn't announced an official price, the specs indicate that it will likely be an affordable offering.",
@@ -1174,99 +1264,99 @@
                 "source": "Polygon.com",
                 "date": "2026-12-19T23:10:16Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Head Into the New Year With 10TB of Cloud Space for a One-Time $334",
-                "desc": "You can also edit documents, collect feedback, and send the finished work through a password-protected link. Save 74% when you use code GIFT30 right now!",
-                "image": "https://i.pcmag.com/imagery/articles/07fxtTi0H0HRETVZ9p8EAbg-1.fit_lim.size_1200x630.v1797456828.png",
-                "url": "https://www.pcmag.com/deals/head-into-the-new-year-with-10tb-of-cloud-space-for-a-one-time-334",
-                "source": "PCMag",
-                "date": "2026-12-19T18:00:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Steam lands gorgeous free taster for Stardew Valley-style RPG set within a fantasy world",
-                "desc": "Collect and train dragon companions to help you out 🐉",
-                "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/blt425876c2f0a27cd3/6b255b090202c68beedbff1a/dragonacresdemo_(1).png",
-                "url": "https://www.gamingbible.com/news/platform/steam/steam-free-taster-stardew-valley-rpg-fantasy-world-771009-20261218",
-                "source": "GAMINGbible",
-                "date": "2026-12-19T18:00:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "PS5's Most Pre-Ordered 2027 Games Puts God of War Laufey on Top",
-                "desc": "No Kratos? No problem - Even with a new playable protagonist, God of War Laufey looks set to dominate the PS5 in 2027, as Alinea Analytics tips the title to ...",
-                "image": "https://images.pushsquare.com/cc2201c5d51bd/1280x720.jpg",
-                "url": "https://www.pushsquare.com/news/2026/12/ps5s-most-pre-ordered-2027-games-puts-god-of-war-laufey-on-top",
-                "source": "Push Square",
-                "date": "2026-12-19T18:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How one of the world's first internet gaming services came to own one of Japan's most famous developers",
-                "desc": "A tale of two Dwangos.",
-                "image": "https://s.yimg.com/lo/mysterio/api/2bdb2443c1f213126f81c63a703b5230af83bad30d49543af47bec6a179fa84f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpc_gamer_708%2F1cd1b6729d0d8f0c70ad5a670c5c03ab.png",
-                "url": "https://tech.yahoo.com/gaming/articles/one-worlds-first-internet-gaming-180000537.html",
-                "source": "Yahoo Tech",
-                "date": "2026-12-19T18:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "NVIDIA may release the GeForce RTX 6090 and GeForce RTX 6080 in February 2027.",
-                "desc": "NVIDIA is preparing to announce GeForce RTX 60 series graphics cards based on the Rubin architecture with GR202, GR203, GR204, and GR206 chips and up to 32 GB of GDDR7.",
-                "image": "https://gamegpu.com/images/1_2026/NEWS/Q4/Dec/19/rtx_60_1_gpu.webp",
-                "url": "https://en.gamegpu.com/news/zhelezo/nvidia-mozhet-vypustit-geforce-rtx-6090-i-geforce-rtx-6080-v-fevrale-2027-goda",
-                "source": "GameGPU",
-                "date": "2026-12-19T17:56:07Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Dominick Barlow was out of practice with an illness, Nick Nurse said.",
-                "desc": "Adam Aaronson: Dominick Barlow was out of practice with an illness, Nick Nurse said. Everyone else was available, though some veterans were given",
-                "image": "https://s.yimg.com/cv/apiv2/default/icons/favicon_y24_48x48.svg",
-                "url": "https://uk.sports.yahoo.com/news/dominick-barlow-practice-illness-nick-175352567.html",
-                "source": "Yahoo",
-                "date": "2026-12-19T17:53:52Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nova Lake With Up To 85 TOPS NPU, 9600 MT/s Memory, Launches In March",
-                "desc": "HP unveiled its 2027 fleet of laptops, which will come in EliteBook & ZBook flavors, featuring Intel Core Ultra Series 4 & AMD Ryzen AI 500.",
-                "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/HP-EliteBook-2027-1920x1079.jpg",
-                "url": "https://wccftech.com/hp-next-gen-elitebook-x-intel-core-ultra-series-4-zbook-ultra-amd-ryzen-ai-500-laptops/",
-                "source": "Wccftech",
-                "date": "2026-12-19T17:45:08Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Best Magic The Gathering deal: The Hobbit Scene Box is slipped under market price on Amazon in a last-minute holiday deal.",
-                "desc": "Grab MTG’s The Hobbit Crack the Plates Scene Box for just $36.74 at Amazon, 13% off and below market price for Christmas.",
-                "image": "https://helios-i.mashable.com/imagery/articles/05XOcJfrrkBxPhjUzMxHEtT/hero-image.fill.size_1200x675.v1797699368.jpg",
-                "url": "https://mashable.com/life/dec-19-best-amazon-super-saturday-magic-the-gathering-the-hobbit-scene",
-                "source": "Mashable",
-                "date": "2026-12-19T17:15:54Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "POCO Nigeria Cuts Smartphone Prices: Win ₦1m This Christmas",
-                "desc": "POCO Nigeria has cut prices on selected smartphones and is offering a ₦1 million cash prize in its Year-End Carnival, running until 31 December.",
-                "image": "https://brandspurng.com/wp-content/uploads/2026/12/poco-nigeria-christmas-prices-phone.webp",
-                "url": "https://brandspurng.com/2026/12/19/poco-nigeria-christmas-prices/",
-                "source": "Brand Spur",
-                "date": "2026-12-19T17:14:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Meta Ray-Ban Display Hologram: Setup, Delay and Limits",
-                "desc": "Hologram calls are in US Early Access on Meta Ray-Ban Display. How to set one up, how long the delay is, what runs the video and what Meta stores.",
-                "image": "https://vr.org/share-images/meta-hologram-ray-ban-display-h100-call-delay-2026.jpg",
-                "url": "https://vr.org/articles/meta-hologram-ray-ban-display-h100-call-delay-2026",
-                "source": "https://vr.org/",
-                "date": "2026-12-19T17:09:27Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Vance 2028 betting odds drop after he’s booed by his own supporters at Turning Point",
+                "desc": "Vice President JD Vance is touted as President Donald Trump’s heir apparent but heckles at conservative event in Arizona Saturday have raised doubts about his future",
+                "image": "https://static.independent.co.uk/2026/12/19/21/2026-12-19T204946Z_1705228747_RC28BPAUFCFH_RTRMADP_3_USA-TURNING-POINT.JPG?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+                "url": "https://www.independent.co.uk/news/world/americas/us-politics/jd-vance-republican-nominee-2028-odds-b3106291.html",
+                "source": "The Independent",
+                "date": "2026-12-21T11:16:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sun Rock Generates Power Without Hiding Its 2,270 Solar Panels",
+                "desc": "From a distance, the dark surface looks almost like a layer of scales. Follow it closer and the pattern resolves into rows of rectangular panels, each one sitting at an angle along the curve of an unusually large rock. The interruptions are just as intriguing: openings cut through the dark shell wherever the building needs",
+                "image": "https://www.yankodesign.com/images/design_news/2026/12/sun-rock-generates-power-without-hiding-its-2270-solar-panels/sunrock-01.jpg",
+                "url": "https://www.yankodesign.com/2026/12/21/sun-rock-generates-power-without-hiding-its-2270-solar-panels/",
+                "source": "Yanko Design",
+                "date": "2026-12-21T11:15:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Iran Presses UAE Over Ex-Commander's Air Raid Claims",
+                "desc": "Iran has called on the United Arab Emirates to answer for a former Emirati air force commander's claim that the country carried out air operations inside Iran at the height of the war with the United States and Israel.",
+                "image": "https://gdb.rferl.org/DBD08D84-3989-4ECE-9A7C-5FA2B6FA8A1F.jpg",
+                "url": "https://www.rferl.org/a/iran-uae-attack-tehran-us-war/33924960.html",
+                "source": "Radio Free Europe/Radio Liberty",
+                "date": "2026-12-21T11:12:04Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Africa’s investment outlook improves, but risks persist-report",
+                "desc": "Africa's investment outlook is improving, with cooling inflation and rising equity returns supporting growth, while Medarion warns of debt, currency and fiscal risks across 17 economies.",
+                "image": "https://www.kbc.co.ke/wp-content/uploads/2026/12/Untitled.png",
+                "url": "https://www.kbc.co.ke/africas-investment-outlook-improves-but-risks-persist-report/",
+                "source": "KBC Digital",
+                "date": "2026-12-21T11:11:54Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Over 400 former Russian POWs dead shortly after returning to front, Ukraine's military intelligence says",
+                "desc": "HUR said 33 Russian soldiers were in Ukrainian captivity for a second time.",
+                "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1243258704_20261221-110805_20261221-110924-16x9.jpg",
+                "url": "https://kyivindependent.com/over-400-former-russian-pows-die-shortly-after-returning-to-front-ukraines-military-intelligence-says/",
+                "source": "The Kyiv Independent",
+                "date": "2026-12-21T11:10:33Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump’s envoys Kushner and Witkoff are treating Ukraine like a business deal and making another war in Europe more likely",
+                "desc": "As the year ends, Europe is caught between the Russian hammer and the American anvil. President Donald Trump’s personal envoys are talking to Vladimir Putin’s Kremlin over the heads of the United States’ closest allies.",
+                "image": "https://static.euobserver.com/2026/12/14457110-2400x1601.jpg",
+                "url": "https://euobserver.com/261088/trumps-envoys-kushner-and-witkoff-are-treating-ukraine-like-a-business-deal-and-making-another-war-in-europe-more-likely/",
+                "source": "EUobserver",
+                "date": "2026-12-21T11:09:45Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Iran Denounces Europe’s Actions as Complicity in Israeli Crimes against Palestinians",
+                "desc": "TEHRAN (Tasnim) – Iran’s Foreign Ministry spokesman Esmaeil Baqaei condemned Europe’s contradictory approach to developments in the occupied territories, saying European actions amount to overlooking Israeli crimes and contributing to their continuation.",
+                "image": "https://newsmedia.tasnimmedia.com/Tasnim/Uploaded/Image/1405/09/30/1405093014161441839402694.jpg",
+                "url": "https://www.tasnimnews.ir/en/news/2026/12/21/3778204/iran-denounces-europe-s-actions-as-complicity-in-israeli-crimes-against-palestinians",
+                "source": "Tasnim",
+                "date": "2026-12-21T11:09:32Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Africa Must Move From Potential to Performance",
+                "desc": "Opinion - Why decades of unfulfilled promises demand a private sector-led approach to Africa's economic and technological transformation.",
+                "image": "https://cdn.allafrica.com/static/images/structure/aa-logo-rgba-no-text-square.png",
+                "url": "https://allafrica.com/stories/202612210437.html",
+                "source": "allAfrica.com",
+                "date": "2026-12-21T11:09:22Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Over 1,000 Migrants Left Libya for Italy Over 3 Days - Reports",
+                "desc": "MOSCOW, December 21 (RIA Novosti) - More than 1,000 migrants departed Libya for Italy by boat over three days last week, with around 890 rescued in the central Mediterranean, Italian newspaper La Repubblica reported.\nA total of 642 migrants had landed on the Pelagie Islands as of Sunday. A further 167 were heading to Catania, while 80 arrived in Pozzallo​​​.\nSearch continued over the weekend for those missing following a shipwreck off Lampedusa o...",
+                "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
+                "url": "https://www.nampa.org/text/23095574",
+                "source": "www.nampa.org",
+                "date": "2026-12-21T11:09:21Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Rosatom Head Tells Grossi 15 ZNPP Employees Killed in Increased Kiev Attacks - Rosatom",
+                "desc": "MOSCOW, December 21 (RIA Novosti) - Russian state nuclear corporation Rosatom CEO Alexey Likhachev told International Atomic Energy Agency (IAEA) Director General Rafael Grossi that the intensity of Kiev's attacks on the Zaporozhye Nuclear Power Plant (ZNPP) has increased significantly, with 15 plant employees killed since the escalation began, the Russian corporation said on Monday.\nEarlier in the day, Kaliningrad hosted the final round of inter...",
+                "image": "https://www.nampa.org/storage/images/nampa-office-windhoek.webp",
+                "url": "https://www.nampa.org/text/23095575",
+                "source": "www.nampa.org",
+                "date": "2026-12-21T11:09:13Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "118 refusals in a year: Latvia's security services deny companies access to important facilities. What concerns them?",
                 "desc": "## The company worked on the railway for years but did not receive a new contract",
@@ -1806,98 +1896,8 @@
                 "source": "The Kyiv Independent",
                 "date": "2026-12-20T00:14:35Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "US intelligence believes Russia's spy agency is behind Serbia explosives factory blast: Report",
-                "desc": "US intelligence reportedly suspects Russia’s GRU behind a Serbian explosives factory blast that killed 16 and injured over 1,700. | World News",
-                "image": "https://www.hindustantimes.com/ht-img/img/2026/12/19/1600x900/logo/SERBIA-BLAST_1797702051147_pHKc_1797702051309_j2LB_945f0850-2a7e-4fe9-8c12-13e9260f3c37_g1kN.JPG",
-                "url": "https://www.hindustantimes.com/world-news/us-intelligence-believes-russias-spy-agency-is-behind-serbia-explosives-factory-blast-report-101797702061176.html",
-                "source": "Hindustan Times",
-                "date": "2026-12-19T17:56:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT",
-                "desc": "U.S. officials and an allied intelligence official told the NYT that according to Washington's assessment, the destruction of the Prva Iskra plant was a deliberate act of sabotage by Russia's GRU.",
-                "image": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-2309083151_20261219-175205_20261219-175339-16x9.jpg",
-                "url": "https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt/",
-                "source": "The Kyiv Independent",
-                "date": "2026-12-19T17:53:53Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Cuba leader vows ‘hell on Earth’ if Trump invades",
-                "desc": "Miguel Díaz-Canel says the country has prepared ‘the theatre of operations’ after US troops deployed to Guantanamo Bay",
-                "image": "https://www.telegraph.co.uk/content/dam/world-news/2026/12/19/TELEMMGLPICT000515787462_17977095513930_trans_NvBQzQNjv4BqDhIEjf5P1JHnNnAVT9IyQ0BVgD_rNW2xhoCn0ksetZA.jpeg?impolicy=OG-Standard",
-                "url": "https://www.telegraph.co.uk/world-news/2026/12/19/us-marines-defend-guantanamo-bay-trump-cuba-invasion/",
-                "source": "The Telegraph",
-                "date": "2026-12-19T17:52:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "2 killed when high-speed train hits car at railway crossing in Germany",
-                "desc": "Train traveling from Bonn to Berlin strikes car near Potsdam, killing both occupants and derailing its lead power car; none of the passengers is injured | Anadolu",
-                "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_b20420ed506c620d6421be83d80cc4c2.jpg",
-                "url": "https://aa.com.tr/en/europe/2-killed-when-high-speed-train-hits-car-at-railway-crossing-in-germany/4164749",
-                "source": "Anadolu Ajansı",
-                "date": "2026-12-19T17:48:40Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "2 killed when high-speed train hits car at railway crossing in Germany",
-                "desc": "Train traveling from Bonn to Berlin strikes car near Potsdam, killing both occupants and derailing its lead power car; none of the passengers is injured | Anadolu",
-                "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/19/thumbs_b_c_b20420ed506c620d6421be83d80cc4c2.jpg",
-                "url": "https://www.aa.com.tr/en/europe/2-killed-when-high-speed-train-hits-car-at-railway-crossing-in-germany/4164749",
-                "source": "Anadolu Ajansı",
-                "date": "2026-12-19T17:47:38Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Pope Leo XIV Awards 2026 Ratzinger Prize to Notre Dame Theologian John Cavadini",
-                "desc": "The Holy Father highlighted the importance of theology as a way of life, encouraging theologians to build up the Church and serve society as witnesses to wisdom.",
-                "image": "https://publisher-assets.ncregister.com/pb-ncregister/swp/hv9hms/media/20261219111232_c24e9d5d3999b991f0e385ad521d8a7ed23a1ff1505fee15b9e1dd2744b5e5e5.jpg",
-                "url": "https://www.ncregister.com/news/pope-leo-xiv-awards-2026-ratzinger-prize-to-notre-dame-theologian-john-cavadini",
-                "source": "National Catholic Register",
-                "date": "2026-12-19T17:25:56Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "China Expands Its Soft Power in Africa Through Education, Development and Cultural Ties",
-                "desc": "China is expanding its influence in Africa beyond trade, investment and infrastructure, placing greater emphasis on educational exchanges, cultural diplomacy",
-                "image": "https://africa.dailynewsegypt.com/wp-content/uploads/2026/12/IMG_252cb857-f2bd-4150-b272-03ad0135ea8e.jpg",
-                "url": "https://africa.dailynewsegypt.com/china-expands-its-soft-power-in-africa-through-education-development-and-cultural-ties/",
-                "source": "DNE Africa",
-                "date": "2026-12-19T17:17:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "National Guard Establishes Recruitment Center For Foreign Nationals",
-                "desc": "National Guard Establishes Recruitment Center For Foreign Nationals. According to an Ukrinform correspondent, National Guard Commander Oleksandr Pivnenko announ",
-                "image": "https://menafn.com/updates/pr/2026-12/19/U_106b6image_story.jpg",
-                "url": "https://menafn.com/1112140128/National-Guard-Establishes-Recruitment-Center-For-Foreign-Nationals",
-                "source": "Mena FN",
-                "date": "2026-12-19T17:06:33Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-                "desc": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
-                "image": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-17T140421Z_482661186_RC2PPOA7ORPD_RTRMADP_3_HEALTH-WHO-2-1024x683.jpg",
-                "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
-                "source": "PBS",
-                "date": "2026-12-19T17:04:41Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The 2026 Interesties Awards",
-                "desc": "The 2026 Interesties Awards featuring Anna Breman, AI, oil, the housing market, ASB, ANZ, Fonterra, Donald Trump, Jensen Huang, the FMA, Qiulae Wong, Warren Buffett & more",
-                "image": "https://www.interest.co.nz/sites/default/files/2026-12/2026-yearend-payne.jpg",
-                "url": "https://www.interest.co.nz/economy/141419/2026-interesties-awards-featuring-anna-breman-ai-oil-housing-market-asb-anz-fonterra",
-                "source": "Interest.co.nz",
-                "date": "2026-12-19T17:00:00Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-21T16:17:49.067081Z"
+    "lastGlobalSync": "2026-12-21T23:16:24.113033Z"
 }
