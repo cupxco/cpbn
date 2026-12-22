@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Pageant industry leaders launch international network for collaboration",
+                "desc": "Eventista's Pageantry Leader Council aims to create a community among the pageant field, giving them opportunities to exchange experiences, establish connection",
+                "image": "https://od2-image-api.abs-cbn.com/prod/20261222071236/7c7551287dd2c34ed146b88ad5e272cd67fa01cd0b2d2a28b45df2fbe4f587b8.png?w=1200&h=800",
+                "url": "https://www.abs-cbn.com/lifestyle/pageants-beauty-queens/2026/12/22/pageant-industry-leaders-launch-international-network-for-collaboration-1538",
+                "source": "ABS-CBN",
+                "date": "2026-12-22T07:38:26Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Jail for Scoot passenger who assaulted man after dispute over reclined seat on flight",
+                "desc": "SINGAPORE: A man who assaulted two passengers on a Scoot flight after a dispute over a reclined seat, and then attacked a policeman after the plane landed, was sentenced to two months and five weeks' jail.",
+                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/22/4274292.jpg",
+                "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/jail-for-scoot-passenger-who-assaulted-man-after-dispute-over-reclined-seat-on-flight",
+                "source": "The Star",
+                "date": "2026-12-22T07:34:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "South African billionaire’s luxury empire outperforms Louis Vuitton and Gucci as European giants lose $375 billion",
+                "desc": "South African billionaire Johann Rupert’s Richemont outperforms European luxury rivals as the sector loses $375 billion in market value in 2026. | Business Insider Africa",
+                "image": "https://ocdn.eu/pulscms-transforms/1/DrCktkpTURBXy80OGEyN2MxYTY4YTVlNDQ4OTkyNDlkNDQxNmQ0Yzk1Ni5qcGeSlQMAzErNCWDNBUaTBc0EsM0Cdg",
+                "url": "https://africa.businessinsider.com/local/markets/south-african-billionaires-luxury-empire-outperforms-louis-vuitton-and-gucci-as/2lc0tm6",
+                "source": "Business Insider Africa",
+                "date": "2026-12-22T07:32:03Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "SAP enters exclusive talks to buy AI business planning startup Pigment",
+                "desc": "After spending tens of billions of dollars to build up a cloud portfolio, SAP is now opening its wallet in an attempt to play a bigger role in AI.",
+                "image": "https://image.cnbcfm.com/api/v1/image/108575748-1797885925638-gettyimages-2271672785-GERMANY_HANNOVER.jpeg?v=1797886074&w=1920&h=1080",
+                "url": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+                "source": "CNBC",
+                "date": "2026-12-22T07:30:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hybrid rule LLM and human review decision support for context aware loan risk evaluation",
+                "desc": "Hybrid decision architectures that combine deterministic rule engines, selective large language model (LLM) reasoning, and human review have been proposed as a way to bring contextual, multi-attribute judgment to CRM-integrated credit decisioning while preserving auditability. This paper presents HAICD (Hybrid AI-CRM Decisioning), a five-layer architecture of this kind, and subjects it to a rigorous empirical test against a fixed-threshold rule engine (System A), a stronger interpretable decision-tree comparator (System A’), and three standard supervised machine learning baselines (logistic regression, random forest, XGBoost), across three independent real-world credit datasets — German Credit (N = 1,000), Credit Approval (N = 678), and Default of Credit Card Clients (N = 30,000, with a predetermined stratified n = 500 robustness sample) — and a secondary author-designed synthetic stress-test benchmark. In the evaluated configuration the LLM layer was applied to every test case and System A’s routing outcome was not an input to it, so the HAICD results characterise the LLM decision layer operating on rule-derived features rather than a rule-gated pipeline (Section “Configuration Evaluated in the Experiments”). Because HAICD and System A can defer a case to human review, this revision evaluates them within a selective-classification framework: Review is treated as abstention, not as a Reject prediction, and performance on autonomously resolved cases is always reported together with the coverage at which it was achieved. At the primary German Credit operating point HAICD autonomously resolves 44.33% of cases (review rate 55.67%) with 77.44% autonomous accuracy (selective risk 22.56%), against System A’s 43.00% coverage and 72.09% autonomous accuracy. Under abstention-compatible paired McNemar testing on the cases HAICD resolved autonomously, its paired accuracy was not statistically distinguishable from the stronger interpretable comparator System A’ (p = 0.105), logistic regression (p = 1.000), random forest (p = 1.000), or XGBoost (p = 0.176). This analysis is conditioned on HAICD’s own abstention mechanism and does not establish full-cohort equivalence. On the other two real datasets the findings are unfavorable to HAICD and are reported as obtained. On Credit Approval, HAICD is significantly worse than System A, System A’, and all three ML baselines under the same abstention-compatible tests, and across five predetermined splits it exhibits stable, severe over-conservatism (coverage 83.13%±1.95%, autonomous accuracy 65.10%±0.87%, balanced accuracy 52.08%±0.85%, FPR 0.00%±0.00%, FNR 95.85%±1.70%). On the matched Taiwan sample HAICD is significantly worse than System A’, logistic regression, random forest, and XGBoost, though significantly better than System A. A first evaluation of System A’ on Credit Approval reaches 89.71% accuracy, close to random forest’s 90.20%, indicating that the weak performance of the simple fixed-threshold System A should not be generalized to interpretable deterministic approaches more broadly. Five-seed repeated-split robustness (seeds 42, 52, 62, 72, 82, fixed before execution) confirms that HAICD’s qualitative conclusions are stable across the tested partitions. We additionally report subgroup fairness diagnostics, proxy-mapping representation sensitivity measured for System A (an 11.3-percentage-point accuracy spread across 15 alternative feature-construction choices), LLM reproducibility across three axes (94–98% same-model agreement; 72% same-provider cross-model agreement; 72.33% cross-provider agreement against gpt-4o-mini on identical records), and a perturbation-based rationale-sensitivity diagnostic (67.5%) presented as a limited signal rather than validated explainability. We conclude that HAICD is best characterized as an experimentally evaluated decision-support design with mixed results — capable of improving autonomous decision quality relative to a simple fixed-threshold rule engine under certain selective settings, at a substantial coverage cost, but not consistently competitive with stronger interpretable or conventional machine learning methods across datasets.",
+                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
+                "url": "https://www.nature.com/articles/s41598-026-77403-x?error=cookies_not_supported&code=68e9a25c-e08a-4e6e-8483-7ec3368c0666",
+                "source": "Nature",
+                "date": "2026-12-22T07:29:30Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Man punched passenger over reclined seat on Scoot flight, gets jail",
+                "desc": "The plane was diverted back to Singapore after the incident, but the man went on to slap another traveller and attack a police officer.",
+                "image": "https://dam.mediacorp.sg/image/upload/s--sM_dvllu--/c_crop,h_450,w_800,x_0,y_0/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-08-24T051401Z_2_LYNXMPEM7N0A7_RTROPTP_3_ASIA-AIRLINES-OUTLOOK.JPG?itok=92RP2iiM",
+                "url": "https://www.channelnewsasia.com/singapore/scoot-flight-passenger-reclined-seat-assault-jail-6731426",
+                "source": "CNA",
+                "date": "2026-12-22T07:27:42Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Hub Push: Integrated LCC to Move HQ to Busan as Gimhae Airport International Flights Rise to 339 Weekly — BigGo Finance",
+                "desc": "An integrated low-cost carrier (LCC) combining Jin Air, Air Busan and Air Seoul is set to launch in March next year, expanding Gimhae International…",
+                "image": "https://img.biggo.com/m3QZ27ck9Iud-P-7Xx7AmE4KPL9h8sEj52IM0jluAEk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyL2E2NTEwZjNkLWRmYjAtNDFjZi04ZTY5LWY3YjI0ZGQ3NzBlNF8xNzk3OTI0NzYyX2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/a6510f3d-dfb0-41cf-8e69-f7b24dd770e4",
+                "source": "BigGo Finance",
+                "date": "2026-12-22T07:25:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Nomura's Crypto Asset Subsidiary Effectively Halts Trading at Dubai Base; Sale Consideration Continues",
+                "desc": "Trading has nearly halted at the Dubai base of Laser Digital, the crypto asset subsidiary of Nomura Holdings. Since recording losses the previous year…",
+                "image": "https://img.biggo.com/hgpx-Is5UrApacpo97F65XkCBXlqQy4-RAzMTMlnVi8/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI2LTEyLzBhNjQ4NGFiLWFlNGItNDgxMC1hMmJjLTIwZmJmOTk1M2MzMF8xNzk3OTI0NzU3X2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/0a6484ab-ae4b-4810-a2bc-20fbf9953c30",
+                "source": "BigGo Finance",
+                "date": "2026-12-22T07:25:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "UK government borrows less than expected in November",
+                "desc": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+                "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/c3d5/live/ffde8720-fdce-11f1-9d23-63936650c656.png",
+                "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o",
+                "source": "BBC",
+                "date": "2026-12-22T07:24:58Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "UK current account deficit widens to $18.1B in Q3",
+                "desc": "Underlying deficit excluding precious metals reaches 1.8% of GDP, driven by wider goods trade gap, official figures show | Anadolu",
+                "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/22/thumbs_b_c_14a9ff23095d6fa2bd72b8c2b0a29d1d.jpg",
+                "url": "https://aa.com.tr/en/economy/uk-current-account-deficit-widens-to-181b-in-q3/4166795",
+                "source": "Anadolu Ajansı",
+                "date": "2026-12-22T07:24:53Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
                 "desc": "US-based AI companies could extract hundreds of millions of pounds in fees from UK businesses without paying tax",
                 "image": "https://i.guim.co.uk/img/media/1818a93a6cfdddd975267b9942aa8146908d511c/455_0_4560_3647/master/4560.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2734446927b1fd4e67aa99a29fe0e7dd",
@@ -542,99 +632,99 @@
                 "source": "The Verge",
                 "date": "2026-12-20T11:59:15Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Here's the Nvidia Stock Price I Expect When 2031 Ends",
-                "desc": "My estimate counts on growth of only 8% a year from a chipmaker whose earnings per share more than doubled last quarter.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F996ff0ef889a44793c43b5f00f3287d8fc801d7e-2000x1200.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/12/20/here-s-the-nvidia-stock-price-i-expect-when-2031-ends/",
-                "source": "The Motley Fool",
-                "date": "2026-12-20T08:45:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Stop Expecting an Average Year From the S&P 500",
-                "desc": "Monster rallies and painful losses are both normal for stocks, and knowing this could help investors stay the course.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77bd33c1fe89fc60e72fc5ac20792353cda86b3e-4500x3000.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/12/20/stop-expecting-an-average-year-from-the-s-and-p-500/",
-                "source": "The Motley Fool",
-                "date": "2026-12-20T08:40:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027",
-                "desc": "These leading e-commerce companies are getting stronger, while their stocks are trading off their highs.",
-                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4203bcbb9b6a360e6e1f18f3660f767f2b2767b1-6014x4014.jpg&w=1200&op=resize",
-                "url": "https://www.fool.com/investing/2026/12/20/2-no-brainer-e-commerce-stocks-to-buy-hand-over-fist-before-2027/",
-                "source": "The Motley Fool",
-                "date": "2026-12-20T08:40:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Canada's Alberta province says cyberattack on government systems may affect 350,000 people",
-                "desc": "Compromised information includes names, dates of birth, addresses and social insurance numbers.",
-                "image": "https://dam.mediacorp.sg/image/upload/s--Apvy8iPv--/c_crop,h_562,w_1000,x_0,y_21/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/US-Canada-Tariffs_51756.jpg?itok=SeMUvVFE",
-                "url": "https://www.channelnewsasia.com/world/canada-alberta-cyberattack-may-affect-350000-people-6727821",
-                "source": "CNA",
-                "date": "2026-12-20T08:39:27Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Pressure relief by upper protective layer mining in deep closely spaced coal seams",
-                "desc": "The mechanisms of pressure relief and the criteria for delineating its effective extent remain insufficiently understood in deep, closely spaced coal seams. We investigated the 1101 upper protective layer and the underlying 1402 working face at a coal mine in Shaanxi, China, using theoretical calculations, FLAC3D simulations and field monitoring. The centre stress release rate decreased and the pressure relief zone narrowed with increasing depth below the protective layer floor. On the target survey line 38.5 m below that floor, the analytical and simulated centre stress release rates were 27.69% and 27.05%, respectively. Protective layer mining reduced peak advance abutment pressure during subsequent extraction of the underlying seam. The theoretical reduction was 27.69% under equal concentration factors, and simulated reductions ranged from 30.18 to 46.64% over advances of 50–250 m. Compared with the unprotected face, peak stresses at the protected face were 12.46–21.69% lower during roadway driving and 7.68–15.13% lower during extraction. Mean roadway deformation ahead of the face decreased by 35.00%. The three approaches consistently indicated that mining the upper protective layer first reduces stress in the underlying working face.",
-                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41598-026-85112-8/MediaObjects/41598_2026_85112_Fig1_HTML.png",
-                "url": "https://www.nature.com/articles/s41598-026-85112-8?error=cookies_not_supported&code=ffac3225-9605-4121-8e54-eeaa9b6efeee",
-                "source": "Nature",
-                "date": "2026-12-20T08:32:24Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Acoustic feature-based speech depression recognition using bidirectional LSTM and transformer architectures",
-                "desc": "Despite the challenges in accurate diagnosis, the social stigma, and the limited access to treatment, depression is still surprisingly underdiagnosed worldwide, and therefore the development of objective, non-invasive computational screening tools is needed. Acoustic analysis of speech is a promising direction for preliminary screening of depression as it can reflect vocal features of depressive affect and psychomotor alterations. In this work, we propose DepAudioBiLSTM, an attention-augmented bidirectional long short-term memory network for the 3-class (Normal, Depression1, Depression2) audio classification problem. The dataset consists of 2,400 audio samples, 800 in each class. There were 400 original and 400 sample samples per class (1,200 original and 1,200 sample samples). The 61-dimensional acoustic feature set consisted of MFCCs, chroma features, spectral contrast, zero crossing rate (ZCR), the root mean square of energy, and other acoustic descriptors capturing spectral, temporal, and tonal characteristics. We employed five-fold source-grouped cross-validation to avoid data leakage and to verify speaker-independent generalizability. All synthetic voices of an original recording were assigned the source-group ID of their source. In each fold, samples with the same source-group ID were placed in either the training or testing partition, ensuring no source-group overlap between the training and testing partitions. DepAudioBiLSTM recorded a balanced accuracy, macro-F1, and ROC-AUC of 1.000 across the 5 folds. Baseline models such as CNN, XGBoost, KNN, and SVM also achieved an absolute score for all metrics. Although these results suggest good class separability of our constructed dataset, the perfect results when employing a different architecture should be interpreted with caution. Especially the effect of the diversity of the source group of synthetic examples.DepAudioBiLSTM might be a good one to screen initially in an automated way to help health practitioners.",
-                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-                "url": "https://www.nature.com/articles/s41598-026-80609-8?error=cookies_not_supported&code=bc759c0c-57d9-419e-a5a1-5829644e4767",
-                "source": "Nature",
-                "date": "2026-12-20T08:32:23Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Norton Atlas, 450 Urban India Debut at Bharat Mobility Global Expo 2027",
-                "desc": "Norton has confirmed that it will participate in the Bharat Mobility Global Expo 2027 for the first time with multiple new bikes",
-                "image": "https://bikeadvice.in/wp-content/uploads/2026/11/Norton-450cc-Roadster.jpg",
-                "url": "https://bikeadvice.in/norton-atlas-450-urban-india-debut-at-bharat-mobility-global-expo-2027/",
-                "source": "BikeAdvice",
-                "date": "2026-12-20T08:32:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Hour-by-hour forecast as Devon to be hit by horrendous wall of rain",
-                "desc": "It's going to be a rainy start to the Christmas week",
-                "image": "https://i2-prod.devonlive.com/article11287194.ece/ALTERNATES/s1200d/0_South-West-rainfall-map.jpg",
-                "url": "https://www.devonlive.com/news/devon-news/hour-hour-forecast-devon-hit-11287186",
-                "source": "Devon Live",
-                "date": "2026-12-20T08:29:12Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Startup Valuations Are Falling. India's Venture Capital Funds Face Cash Test In 2027",
-                "desc": "Earlier this month, the US Federal Reserve raised interest rates by 25 basis points to 4.00-4.25%. It was the second hike this year.",
-                "image": "https://i.ndtvimg.com/i/2016-08/start-up-650-400_650x400_41470560407.jpg?im=FitAndFill,algorithm=dnn,width=1600,height=900",
-                "url": "https://www.ndtv.com/business-news/start-up-valuations-are-falling-indias-venture-capital-funds-face-cash-test-in-2027-12487902",
-                "source": "NDTV",
-                "date": "2026-12-20T08:28:51Z",
-                "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "Election uncertainty and cyber attack worries hit business and consumer confidence",
-                "desc": "Election uncertainty, an Official Cash Rate hike and concerns about cyber security have dented business and consumer confidence heading into Christmas, new...",
-                "image": "https://www.nzherald.co.nz/resizer/v2/5RKVWFTATRFA7OMX7FQ534NC2M.jpg?auth=0c2e198ee170a658ac5ba16a3e8aa042c8667f7029db592bee8d2382a70729d5&width=1200&height=675&quality=70&focal=4913%2C2275&smart=false",
-                "url": "https://www.nzherald.co.nz/business/election-uncertainty-and-cyber-attack-worries-hit-consumer-confidence/premium/EG5NX4HTUFBBPKANJQZWAZOEVQ/",
-                "source": "NZ Herald",
-                "date": "2026-12-20T08:28:16Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Ditch your passwords: What is a passkey, how it stops phishing, and which accounts need one amid cyber attacks",
+                "desc": "Passkeys replace passwords, stopping phishing attacks in their tracks. Here’s how they work and why you should chose them for your high-value services.",
+                "image": "https://images.thenightly.com.au/publication/C-23331460/572835bb28c1ae5f435756b98f2880ab6a6b5d3d-16x9-x0y0w1832h1031.webp?imwidth=1200",
+                "url": "https://thenightly.com.au/australia/ditch-your-passwords-what-is-a-passkey-how-it-stops-phishing-and-which-accounts-need-one-amid-cyber-attacks-c-23331460",
+                "source": "The Nightly",
+                "date": "2026-12-22T07:38:56Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Fair City on Tuesday: 'You don't want them knowing...'",
+                "desc": "After their kiss at the party, Nikki and Danny discuss their next move in Tuesday's Fair City on RTÉ One and the RTÉ Player.",
+                "image": "https://www.rte.ie/images/00256662-1600.jpg",
+                "url": "https://www.rte.ie/entertainment/2026/1221/1602904-fair-city-on-tuesday-you-dont-want-them-knowing/",
+                "source": "RTE.ie",
+                "date": "2026-12-22T07:37:20Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "#legendgiveaway: 1 lucky winner stands a chance to win a Fancl skincare set",
+                "desc": "What if the secret to radiant, youthful-looking skin this season wasn’t a complicated routine, but targeted, additive-free science? For beauty lovers who value purity and proven results, Fancl has long been a trusted name in Japanese skincare and wellness. Designed to revitalise skin from both the inside and out, this curated duo pairs daily collagen replenishment with potent topical brightening.",
+                "image": "https://hashtaglegend.com/api/media/file/FANCL%20-%20Intensive%20Skin%20Booster%20%26%20Tense%20Up.jpg.jpeg",
+                "url": "https://hashtaglegend.com/post/1-lucky-winner-stands-a-chance-to-win-a-fancl-skincare-set",
+                "source": "Hashtag Legend",
+                "date": "2026-12-22T07:31:04Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Rapper Rick Ross to front Bitcoin Mobile launch on Dec. 31",
+                "desc": "Cuentas Inc. aims to launch Bitcoin Mobile, a phone plan with planned bitcoin rewards, on Dec. 31 with Rick Ross, paid in shares, as its face.",
+                "image": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/2026/12/rick-ross.webp",
+                "url": "https://www.billionaires.africa/2026/12/22/rapper-rick-ross-paid-in-shares-to-promote-new-bitcoin-rewards-phone-plan/",
+                "source": "Billionaires.Africa",
+                "date": "2026-12-22T07:30:31Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ball by Ball Commentary & Live Score",
+                "desc": "Check the full commentary and live score updates of the Sydney Sixers vs Melbourne Renegades 9th Match 2026 in Sydney dated December 22, 2026 on Cricinfo.",
+                "image": "https://www.cricinfo.com/static/images/v2/cricinfo-og.png",
+                "url": "https://www.cricinfo.com/series/big-bash-league-2026-27-1545470/sydney-sixers-vs-melbourne-renegades-9th-match-1545506/ball-by-ball-commentary",
+                "source": "Cricinfo",
+                "date": "2026-12-22T07:29:18Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "How I spotted the signs of a scam",
+                "desc": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
+                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/8085/live/e4df14c0-fe06-11f1-857b-116d6e26972c.jpg",
+                "url": "https://www.bbc.com/news/articles/c8n500k4694wo",
+                "source": "BBC",
+                "date": "2026-12-22T07:28:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "LPDIMM Memory Integrates LPDDR5 DRAM on Pluggable SODIMM Sticks, Brings 20% Lower Cost & 60% Power Reduction While Offering Similar or Better Performance",
+                "desc": "Longsys developed a new memory form factor which it's calling LPDIMM, as it combines LPDDR5 DRAM with SODIMM sticks for cost effectiveness.",
+                "image": "https://cdn.wccftech.com/wp-content/uploads/2026/12/LPDIMM-Memory.jpg",
+                "url": "https://wccftech.com/lpdimm-memory-lpddr5-dram-pluggable-sodimm-sticks-lower-cost-better-performance/",
+                "source": "Wccftech",
+                "date": "2026-12-22T07:25:44Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "5 Most Popular Games This Season and the Fortunes Behind Them",
+                "desc": "Big lobbies tell you who’s playing. They don’t tell you who’s getting paid.\nDecember 2026 charts put five video games in focus, but the rankings depend on what’s counted. The most played games on PC don’t necessarily lead on consoles or in every market.\nKey",
+                "image": "https://storage.ghost.io/c/08/35/0835e1b0-0cd7-4c1a-8c28-d6f7bc4d9c84/content/images/size/w1200/2026/12/five-game-controllers-on-a-table-in-a-dimly-lit-gaming-loung-1ee618.webp",
+                "url": "https://www.billionaires.africa/2026/12/22/5-most-popular-games-this-season-and-the-fortunes-behind-them/",
+                "source": "Billionaires.Africa",
+                "date": "2026-12-22T07:25:31Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Oppo Find X10 Pro Max edges past the Google Pixel 11 Pro XL in new smartphone camera rankings",
+                "desc": "The Oppo Find X10 Pro Max could end up being Oppo's most premium traditional smartphone for this generation, not unlike the Xiaomi 18 Pro Max. It has now been evaluated by DxOMark, beating out devices like the Google Pixel 11 Pro XL and Xiaomi 17 Ultra.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/oppo-find-x10-pro-max-3.jpg",
+                "url": "https://www.notebookcheck.net/Oppo-Find-X10-Pro-Max-edges-past-the-Google-Pixel-11-Pro-XL-in-new-smartphone-camera-rankings.1485893.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-22T07:07:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "NASA working to fix faulty cooling pump on International Space Station",
+                "desc": "NASA is working to fix a faulty pump that shut down one of the International Space Station's two external cooling loops. The crew is safe, and a spacewalk may be needed.",
+                "image": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/international-space-station.png?ve=1&tl=1",
+                "url": "https://www.foxbusiness.com/fox-news-air-space/nasa-working-fix-faulty-cooling-pump-international-space-station",
+                "source": "Fox Business",
+                "date": "2026-12-22T07:04:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Thermaltake Launches Xaser II Heritage Mid-Tower Chassis",
                 "desc": "Thermaltake listed on its website the new Xaser II Heritage mid-tower chassis. The first Xaser II chassis was introduced in 2002 and gained popularity during the LAN-party era. The updated PC case keeps the original distinctive X-shaped front panel and curved intake vents. 25 years later,...",
@@ -1174,99 +1264,99 @@
                 "source": "Techish Kenya",
                 "date": "2026-12-20T11:30:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Wifi-Games turns your ESP32-S3 into an offline multiplayer game server",
-                "desc": "You can give it a spin right now.",
-                "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/12/esp32-s3-on-washer.jpg?w=1600&h=900&fit=crop",
-                "url": "https://www.xda-developers.com/wifi-games-turns-your-esp32-s3-into-an-offline-multiplayer-game-server/",
-                "source": "XDA",
-                "date": "2026-12-20T08:37:35Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Xiaomi Outdoor Camera CW401 Dual launches with two lenses, fewer blind spots, and a reasonable price",
-                "desc": "Xiaomi’s new security camera is now available in additional markets. Designed for outdoor use, the Xiaomi Outdoor Camera CW401 Dual features two separate image sensors.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Xiaomi-Outdoor-Camera-CW401-Dual219.jpg",
-                "url": "https://www.notebookcheck.net/Xiaomi-Outdoor-Camera-CW401-Dual-launches-with-two-lenses-fewer-blind-spots-and-a-reasonable-price.1484080.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-20T08:14:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Fans use AI to run an unofficial version of GTA VI on PCs: Read Take-Two Interactive’s takedown notice published by Microsoft-owned GitHub",
-                "desc": "Two weeks after Grand Theft Auto VI launched on consoles, footage has emerged of a player cruising through Vice City, taking on a robbery mission,",
-                "image": "https://static.toiimg.com/thumb/msid-136891850,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/technology/tech-news/fans-use-ai-to-run-an-unofficial-version-of-gta-vi-on-pcs-read-take-two-interactives-takedown-notice-published-by-microsoft-owned-github/articleshow/136891842.cms",
-                "source": "The Times of India",
-                "date": "2026-12-20T08:06:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Google restricts Search results for users who aren't signed into a Google account",
-                "desc": "Google is big enough to get away with something like this, but that doesn't make it acceptable. The internet giant has started restricting...",
-                "image": "https://stuff.co.za/wp-content/uploads/2025/07/Google-Web-Guide.png",
-                "url": "https://stuff.co.za/2026/12/20/google-restricts-search-results-for-users-who-arent-signed-into-a-google-account/",
-                "source": "Stuff South Africa",
-                "date": "2026-12-20T08:05:50Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "A Season Worth Writing About: The Montblanc Holiday Edit",
-                "desc": "With a festive collection that brings timeless icons and modern-day essentials together, Montblanc finds new ways to make the art of giving more meaningful.",
-                "image": "https://www.datocms-assets.com/42755/1796725314-group-kv-2.jpg?auto=format&fit=max&w=1200",
-                "url": "https://www.lofficielph.com/fashion/montblanc-holiday-gift-guide-2026",
-                "source": "L'Officiel Philippines",
-                "date": "2026-12-20T08:04:59Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "DJI Osmo Pocket 4P teleconverter: price and specs",
-                "desc": "DJI's 1.7x teleconverter takes the Osmo Pocket 4P to 5x optical zoom for 299 yuan (about $45) in China, and the wide camera stays usable.",
-                "image": "https://www.redsharknews.com/hubfs/dji%201.7x%20converter.jpg",
-                "url": "https://www.redsharknews.com/dji-osmo-pocket-4p-teleconverter-price-and-specs",
-                "source": "Red Shark News",
-                "date": "2026-12-20T08:01:05Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Soulcalibur gives Soul Edge’s Japanese PS1 debut a sharp 30th",
-                "desc": "Soulcalibur's account marks 30 years since Soul Edge's Japanese PlayStation release, thanking players who joined its swords-and-souls journey.",
-                "image": "https://digg.com/gaming/g0x2osbn/opengraph-image?d05e320490a96d63",
-                "url": "https://digg.com/gaming/g0x2osbn",
-                "source": "Digg",
-                "date": "2026-12-20T08:00:01Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Stardew Valley add-on adds limitless Skyrim-style radiant quests to do every day",
-                "desc": "The perfect way to expand your quests in Stardew!",
-                "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/bltee476b80cabf2c34/6b23da8c9ef1610237589631/custom-14e3d8b1-1602-4d4a-aaf4-ed71ffc0e8d7-reference-only-16x9-clean.png",
-                "url": "https://www.gamingbible.com/news/platform/pc/stardew-valley-dynamic-help-wanted-mod-698117-20261217",
-                "source": "GAMINGbible",
-                "date": "2026-12-20T08:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "7 Key Details You Need to Know",
-                "desc": "Iran prohibits GTA VI over adult themes and explicit content, sparking debates on censorship and accessibility. Explore the reasons behind the ban and its impact on Iranian gamers.",
-                "image": "https://media.openthemagazine.com/openthemagazine/2026-11-30/1bsig4fs/ANI-20261119022327.jpg?w=1200&ar=40:21&auto=format,compress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
-                "url": "https://openthemagazine.com/world/quick-take-iran-bans-gta-vi-over-violence-nudity-and-sexual-content-7-things-to-know",
-                "source": "Open Magazine",
-                "date": "2026-12-20T07:50:43Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "New single-board computer offers powerful SoCs, up to 128 GB RAM, and modular expansion",
-                "desc": "With fast networking and up to 128 GB of RAM, a new single-board computer can also be equipped with additional slots. The SBC-PTL comes in a 3.5-inch form factor.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/KontronSBC-PTL3.5.jpg",
-                "url": "https://www.notebookcheck.net/New-single-board-computer-offers-powerful-SoCs-up-to-128-GB-RAM-and-modular-expansion.1484076.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-20T07:35:00Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Trump to size up Israel’s new leader Eisenkot in first face-to-face talks",
+                "desc": "President Donald Trump will meet Israeli Prime Minister Gadi Eisenkot for the first time to discuss regional security issues, focusing on Iran, Gaza, and Syria. The meeting is aimed at building a relationship between the two leaders.",
+                "image": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797925007547-49b06c9e98d9adfa.jpg",
+                "url": "https://www.arabnews.com/middle-east/trump-to-size-up-israels-new-leader-eisenkot-in-first-face-to-face-talks-3017364",
+                "source": "Arab News",
+                "date": "2026-12-22T07:37:40Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Africa and Europe must become true partners, not merely neighbours",
+                "desc": "Africa and Europe need to find a new way of working together. And it’s not enough just to talk about partnerships of equals: Europe must be prepared to break with historical hierarchies, renegotiate interests and embrace Africa’s ability to shape its own future.",
+                "image": "https://www.dandc.eu/sites/default/files/article/2026-12/ma-rompel-gronemeyer-web-africa-eu-relations-578687609.jpg",
+                "url": "https://www.dandc.eu/en/article/africa-europe-relationship-partnership-cooperation",
+                "source": "dandc.eu",
+                "date": "2026-12-22T07:30:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Two Kenyans Arrested at Mumbai Airport After 4.5kg of Cocaine Found in Luggage",
+                "desc": "Mumbai airport has seen a series of smuggling arrests involving Kenyans, with several travellers detained over suspected trafficking in recent months.",
+                "image": "https://www.kenyans.co.ke/files/styles/article_style/public/images/media/indian_police_officers_during_a_patrol.jpg.webp?itok=r7e_iXGB",
+                "url": "https://www.kenyans.co.ke/news/130473-two-kenyans-arrested-mumbai-airport-after-45kg-cocaine-found-luggage",
+                "source": "Kenyans.co.ke",
+                "date": "2026-12-22T07:29:55Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "How 3 Ambassadors of Christ Choir Members Died in a Road Accident Resurfaces Following Agape Tragedy",
+                "desc": "The 2011 Tanzania road crash that killed three Ambassadors of Christ Choir members has resurfaced after the Agape Gospel Band tragedy claimed nine lives.",
+                "image": "https://cdn.yen.com.gh/images/1200x675/aebf92701120a758.jpeg?v=1",
+                "url": "https://yen.com.gh/world/africa/317860-how-3-ambassadors-christ-choir-members-died-a-road-accident-resurfaces-following-agape-tragedy/",
+                "source": "Yen News",
+                "date": "2026-12-22T07:28:17Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Lawyers To Actors: Dhaka Fills Jails Ahead Of Sheikh Hasina's Possible Return",
+                "desc": "The arrests are seen as a larger crackdown on dissent and voicing any kind of support for the banned Awami League. Bangladesh has seen a spike in violence ahead of the anticipation of Hasina's return to Bangladesh.",
+                "image": "https://c.ndtvimg.com/2026-12/vy5zgj6gv_bangladesh-reuters_625x300_22_December_26.jpeg",
+                "url": "https://www.ndtv.com/world-news/lawyers-to-actors-dhaka-fills-jails-ahead-of-sheikh-hasinas-possible-return-12498006",
+                "source": "NDTV",
+                "date": "2026-12-22T07:23:15Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Two Thais Missing in Russia as Alleged Broker Is Arrested",
+                "desc": "Thai police arrested an alleged Buriram broker linked to a farmer who died fighting for Russia and to two local men missing for more than three months.",
+                "image": "https://stoprussianrecruiters.org/uploads/thai_recruiter_arrested_1cd5c750dc.jfif",
+                "url": "https://stoprussianrecruiters.org/news/two-thai-men-missing-in-russia-as-alleged-broker-is-arrested-on-court-warrant",
+                "source": "Stop Russian Recruiters",
+                "date": "2026-12-22T07:18:58Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Sociodemographic disparities and childhood correlates of loneliness across 22 countries",
+                "desc": "Loneliness is a global challenge, yet cross-national patterns across sociodemographic and early-life factors remain understudied. Using nationally representative data from the Global Flourishing Study (N = 202,898) across 22 countries, we examine nine sociodemographic correlates and 13 childhood correlates of frequency of loneliness among adults. Mean frequency of loneliness ranges from 2.30 (out of 10) in Israel to 4.56 in Turkey. Meta-analyses show higher frequency of loneliness among younger, separated or divorced, unemployed, and less-educated adults and those without religious service attendance. Higher childhood self-rated health, higher family financial status, more frequent religious service attendance, good parental relationships, and having married parents are each associated with lower frequency of loneliness in adulthood, whereas experiencing abuse and feeling like an outsider in one’s family are associated with higher frequency of loneliness. These patterns vary across countries, suggesting that efforts to address loneliness may benefit from attention to national contexts. Loneliness is a public health concern, but its correlates across countries are unclear. Using data from 22 countries, the authors examine several sociodemographic and childhood correlates of loneliness, and how these relationships vary across countries.",
+                "image": "https://media.springernature.com/m685/springer-static/image/art%3A10.1038%2Fs41467-026-81274-1/MediaObjects/41467_2026_81274_Fig1_HTML.png",
+                "url": "https://www.nature.com/articles/s41467-026-81274-1?error=cookies_not_supported&code=ba1f6bce-7836-4cf3-ad05-f460779c09e0",
+                "source": "Nature",
+                "date": "2026-12-22T07:17:23Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The year climate impacts outpaced climate talks",
+                "desc": "India's environmental science and conservation news",
+                "image": "https://imgs.mongabay.com/wp-content/uploads/sites/30/2026/12/22111959/AP26341524751990-scaled.jpg",
+                "url": "https://india.mongabay.com/2026/12/the-year-climate-impacts-outpaced-climate-talks/",
+                "source": "Mongabay India",
+                "date": "2026-12-22T07:16:16Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Mt. Fuji climbers may face helicopter rescue fees",
+                "desc": "NHK has learned that the central Japanese prefecture of Yamanashi has decided to charge about 10,300 yen, or roughly 63 dollars, for every five minutes of flight time for rescues by the prefecture's disaster-response helicopter on Mount Fuji outside of the official climbing season.",
+                "image": "https://www3.nhk.or.jp/nhkworld/upld/thumbnails/news/20261222de95711_E0000300358_L.jpg",
+                "url": "https://www3.nhk.or.jp/nhkworld/news/20261222de95711/",
+                "source": "NHKニュース",
+                "date": "2026-12-22T07:15:56Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Faster, fairer recognition of social rights and skills to boost Europe's cross-border labour mobility",
+                "desc": "The European Council agreed on the European Social Security Pass and an expanded European Labour Authority mandate. An important milestone for the Commission’s Fair Labour Mobility Package, but citizens will have to wait for the full benefits.",
+                "image": "https://images.euronews.com/articles/stories/10/04/04/15/1200x675_cmsv2_6d4a4acd-a57d-571f-9c09-41d27500b349-10040415.jpg",
+                "url": "https://www.euronews.com/2026/12/22/faster-fairer-recognition-of-social-rights-and-skills-the-eus-plan-to-boost-cross-border-l",
+                "source": "Euronews.com",
+                "date": "2026-12-22T07:15:36Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "World news live: Political row erupts in Britain over anti-Islam joke",
                 "desc": "Welcome to our live coverage of world events.",
@@ -1806,98 +1896,8 @@
                 "source": "The Guardian",
                 "date": "2026-12-20T12:00:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "2027: Tinubu the only presidential candidate truly contesting, others merely participating - Archbishop Kawas",
-                "desc": "Archbishop Leonard Kawas says Tinubu is the only candidate genuinely contesting the 2027 election, at his 60th birthday attended by Akume and APC officials.",
-                "image": "https://cdn.thesun.ng/wp-content/uploads/2026/12/enhance-and-upscale-this-3.jpg",
-                "url": "https://thesun.ng/2027-tinubu-the-only-presidential-candidate-truly-contesting-others-merely-participating-archbishop-kawas/",
-                "source": "The Sun Nigeria",
-                "date": "2026-12-20T08:45:42Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Thai Queen Mother’s ornate crematorium opens for three-day public viewing",
-                "desc": "BANGKOK: Crowds of Thais dressed in black or white posed for photos in front of the glittering crematorium of the late Queen Mother Sirikit which opened to the public Sunday (Dec 20), days after her cremation.",
-                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4271264.jpg",
-                "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/thai-queen-mothers-ornate-crematorium-opens-for-three-day-public-viewing",
-                "source": "The Star",
-                "date": "2026-12-20T08:44:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Chinese national charged over Singapore house break-in, linked to another case nearby on same day",
-                "desc": "SINGAPORE: A Chinese national who was charged on Dec 14 over breaking into a Bukit Timah house is believed to be involved in another break-in on the same day, a stone's throw away from the first reported incident.",
-                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/20/4271253.png",
-                "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/chinese-national-charged-over-singapore-house-break-in-linked-to-another-case-nearby-on-same-day",
-                "source": "The Star",
-                "date": "2026-12-20T08:44:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Romania accuses Russia of attacks on ships, as F-16 shoots down drone in NATO airspace",
-                "desc": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
-                "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
-                "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
-                "source": "CBS News",
-                "date": "2026-12-20T08:42:31Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Thaksin insists has right to seek amnesty, rules out political comeback",
-                "desc": "Former prime minister Thaksin Shinawatra has defended his decision to seek amnesty, saying it is his right as a Thai citizen, while insisting he has no intention of returning to politics as he approaches his 78th birthday.",
-                "image": "https://static.bangkokpost.com/media/content/20261220/c1_3375714_700.jpg",
-                "url": "https://www.bangkokpost.com/thailand/general/3375714/thaksin-insists-has-right-to-seek-amnesty-rules-out-political-comeback",
-                "source": "Bangkok Post",
-                "date": "2026-12-20T08:38:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Report once, use often: tracking global progress in ocean accounting for sustainable development",
-                "desc": "Global commitments to measure ocean sustainability are multiplying, yet most nations lack systematic frameworks to track marine assets. Ocean accounting adapts established statistical standards (SNA, SEEA) to marine contexts. Here we present the first global stocktake: 68 initiatives across 50 countries and 7 regional efforts. Implementation is advancing but uneven, and the binding constraint is mainly institutional, rather than technical, a pattern that defines whether commitments become lasting governance infrastructure.",
-                "image": "https://www.nature.com/oscar-static/images/favicons/nature/favicon-48x48-b52890008c.png",
-                "url": "https://www.nature.com/articles/s44183-026-00260-8?error=cookies_not_supported&code=a12db6dd-9372-4318-b5fc-89705eb42655",
-                "source": "Nature",
-                "date": "2026-12-20T08:35:47Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Sol Fest 2026 turns chaotic as two men are stabbed, organizers break silence!",
-                "desc": "Two men have been rushed to hospital with stab wounds following a disturbing incident at the Sol Fest 2026 festival.",
-                "image": "https://www.tv47.digital/wp-content/uploads/2026/12/Sol-Fest-2026-1.png",
-                "url": "https://www.tv47.digital/sol-fest-2026-turns-chaotic-as-two-men-are-stabbed-organizers-break-silence-172677/",
-                "source": "TV47 Digital",
-                "date": "2026-12-20T08:32:48Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ukraine attacks Crimea bridge for the second time in days",
-                "desc": "Temporary holiday ceasefire due to begin in less than a week",
-                "image": "https://www.irishtimes.com/resizer/v2/5LZUO6NMEL36PJMOVC32KMYZBE.jpg?smart=true&auth=653c1902dcc4c3b996718992197e5405e098738dfc7267a6b3c9efbe845392e6&width=1200&height=630",
-                "url": "https://www.irishtimes.com/world/europe/2026/12/20/ukraine-attacks-crimea-bridge-for-the-second-time-in-days/",
-                "source": "The Irish Times",
-                "date": "2026-12-20T08:32:17Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
-                "desc": "Hezbollah supporters are due to gather near the Lebanese prime minister's office in Beirut on Sunday after almost three weeks of protests and roadblocks. The Iran-backed group, led by Naim Qassem, wants…",
-                "image": "https://s.france24.com/media/display/8525a372-fc4f-11f1-b499-b345180e84f4/w:1280/p:16x9/AFP-20261219-AA-19122026-3091816-v1-HighRes-ProtestsEnter18thDayInBeirutOverGov.jpg",
-                "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-                "source": "France 24",
-                "date": "2026-12-20T08:30:52Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Bloomberg: Zelenskyy turned down Zaluzhnyi’s bid to become Ukraine’s ambassador to US",
-                "desc": "Former commander-in-chief Valerii Zaluzhnyi has expressed interest in becoming Ukraine’s ambassador to the US, but President Volodymyr Zelenskyy rejected the proposal, Bloomberg has reported.",
-                "image": "https://uimg.pravda.com.ua/buckets/upstatic/images/doc/a/7/980895/a75ff5cde09e1887ecc9b7ba39b0f1c8.jpeg?w=1200&q=85&stamp=1797755356",
-                "url": "https://www.pravda.com.ua/eng/news/2026/12/20/8068578/",
-                "source": "Українська правда",
-                "date": "2026-12-20T08:26:00Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2026-12-22T12:09:01.124105Z"
+    "lastGlobalSync": "2026-12-22T19:39:36.754507Z"
 }
