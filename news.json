@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "NYC law firm Weil Gotshal tells partners not to expect January payouts",
+                "desc": "Weil, Gotshal & Manges is the 95-year-old legal powerhouse that helped steer Lehman Brothers, General Motors and Enron through bankruptcy.",
+                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153385897.jpg?quality=75&strip=all&w=1200",
+                "url": "https://nypost.com/2026/12/31/business/nyc-law-firm-weil-gotshal-tells-partners-not-to-expect-january-payouts-as-2-lawyers-stand-to-make-12m/",
+                "source": "New York Post",
+                "date": "2026-12-31T20:01:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Christchurch tech hub: Aerospace, medtech and cleantech drive a new boom",
+                "desc": "As we look back on 2026, we’re republishing some of the NZ Herald’s best stories of the year. This was one of them - it was first published on September 10,...",
+                "image": "https://www.nzherald.co.nz/resizer/v2/4TW7UE4HSJHVNBENEYL2I7BCZA.jpg?auth=627dbd61d0e9631f861f5a9b787af125783f7e40af39d11c59457bc572d1388a&width=1200&height=675&quality=70&smart=true",
+                "url": "https://www.nzherald.co.nz/business/business-reports/project-canterbury/christchurch-tech-hub-aerospace-medtech-and-cleantech-drive-a-new-boom/premium/Q7SYRPGW7NDSBNX44MPJDMUG3E/",
+                "source": "NZ Herald",
+                "date": "2026-12-31T20:00:13Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Increased $80 fee for all airline and cruise passengers leaving Australia from January 1",
+                "desc": "The fee hike will net Australia $755m over five years.",
+                "image": "https://s.yimg.com/lo/mysterio/api/c95d292acb33a5e70732458a7d1fceffc3fb7abce69ded1d4536fa278c94fcd2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ftravel-fee_9648.jpg",
+                "url": "https://au.news.yahoo.com/increased-80-fee-for-all-airline-and-cruise-passengers-leaving-australia-from-january-1-200000397.html",
+                "source": "Yahoo News Australia",
+                "date": "2026-12-31T20:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ethereum to Block New 0x00 Validators in 2027 Hegotá Upgrade, Putting 312,232 ETH at Risk",
+                "desc": "Ethereum's Hegotá upgrade, expected in 2027, will stop processing deposits that create new validators using the legacy 0x00 withdrawal credential…",
+                "image": "https://img.biggo.com/7NHfTc5tgKZ_6TVoHV4rhM2GXeeAcooJEHiDSVtEQRk/fit/1200/0/sm/0/aHR0cHM6Ly9pbWcuYmdvLm9uZS9uZXdzLWltYWdlL2FpX2dlbmVyYXRlZC8yMDI3LTAxLzUwNTMzNDRjLWFiMTQtNDZlNC1hMjhiLWQyODQxZTgxOTVkOV8xNzk4NzQ3MTIxX2RlZmF1bHQuanBn.jpg",
+                "url": "https://finance.biggo.com/news/5053344c-ab14-46e4-a28b-d2841e8195d9",
+                "source": "BigGo Finance",
+                "date": "2026-12-31T19:55:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It's Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026",
+                "desc": "ARK keeps stacking Rocket Lab across three funds while the stock sinks with its space peers. A record backlog and a delayed rocket now collide, and one unanswered launch date could decide whether 2027 rewards that conviction.",
+                "image": "https://247wallst.com/wp-content/uploads/2025/01/GettyImages-1239809188-scaled.jpg",
+                "url": "https://247wallst.com/investing/2026/12/31/cathie-wood-holds-rocket-lab-in-three-ark-funds-today-its-dropping-4-as-space-stocks-retreat-leaving-it-down-26-for-2026/",
+                "source": "24/7 Wall St.",
+                "date": "2026-12-31T19:51:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "How much higher will mortgage rates climb in 2027?",
+                "desc": "Expectation of more BoC hikes puts upward pressure on variable and fixed rates alike",
+                "image": "https://www.theglobeandmail.com/resizer/v2/O4UUBWQ6AVGCZO6V2IZDT32GI4.JPG?auth=56f167ceef8b6ce960e841ead2ae0f5e708af33e30412faa3d18a3fba57ec96d&width=1200&height=800&quality=80&smart=true",
+                "url": "https://www.theglobeandmail.com/investing/personal-finance/article-how-high-mortgage-rates-2027-variable-fixed-bank-of-canada/",
+                "source": "The Globe and Mail",
+                "date": "2026-12-31T19:50:28Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump signs bill banning Chinese autos from US for at least 15 years",
+                "desc": "The law will ban the import, manufacture and sale of vehicles linked to China, Russia, Iran or North Korea, along with certain automotive software and hardware linked to those countries.",
+                "image": "https://tvnz-1-news-prod.cdn.arcpublishing.com/resizer/v2/trump-UTXDFLL3HVC7TGBRHEHMQ4HN3Q.jpg?auth=b858089a95f57530a47a646efb72004d212f1d7fe960457a965f2259e035d3a5&quality=70&width=600&height=315&focal=1003%2C772",
+                "url": "https://www.1news.co.nz/2027/01/01/trump-signs-bill-banning-chinese-autos-from-us-for-at-least-15-years/",
+                "source": "1News",
+                "date": "2026-12-31T19:45:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump imposes 15% tariff on refined copper, starting Jan. 1",
+                "desc": "U.S. President Donald Trump is imposing a 15 per cent tariff on refined copper imports starting Jan. 1 in a bid to reduce the United States's dependence on overseas supply and expand its domestic refining industry, a move that sent ‌global prices for the metal surging.",
+                "image": "https://i.cbc.ca/ais/a01bb24f-fea1-4630-9774-b10a2c7f840c,1798743314026/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C0%2C6555%2C3687%29%3BResize%3D620",
+                "url": "https://www.cbc.ca/news/business/trump-us-copper-tariff-9.7477981",
+                "source": "CBC",
+                "date": "2026-12-31T19:45:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Stock Market Holiday Today: Are BSE And NSE Closed On January 1, New Year's Day?",
+                "desc": "According to the holiday calendars released by the NSE and BSE, the exchanges will remain closed for regular trading on the following 10 weekdays in 2027.",
+                "image": "https://c.ndtvimg.com/2026-01/7d26c89c_stock-market-holidays.png?im=FeatureCrop,algorithm=dnn,width=1600,height=900",
+                "url": "https://www.ndtvprofit.com/markets/stock-market-holiday-tomorrow-are-bse-and-nse-closed-on-january-1-new-years-day-12525934",
+                "source": "NDTV Profit",
+                "date": "2026-12-31T19:43:36Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Pacific Link pipeline ramps up hiring ahead of final approval",
+                "desc": "Pacific Link is moving ahead with hiring for key positions even though the proposed oil pipeline has yet to receive final regulatory approval.",
+                "image": "https://i.cbc.ca/ais/1.5179559,1560864570000/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C137%2C1620%2C911%29%3BResize%3D620",
+                "url": "https://www.cbc.ca/news/canada/calgary/pacific-link-pipeline-project-is-hiring-9.7477572",
+                "source": "CBC",
+                "date": "2026-12-31T19:43:33Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Bastia From Barcelona Returns June 16, 2027: How to Plan",
                 "desc": "Vueling brings back Barcelona to Bastia in Corsica from June 16 to September 11, 2027. See the flight days, shuttle and taxi prices and trips without a car.",
                 "image": "https://deeparrival.com/wp-content/uploads/2026/12/da-news-87abae2816d719af4af413eacd7adeb8b0bf8a7b5c0b28cf9aadd07e024bae05-c64a2e82cee51ea4.jpg",
@@ -542,99 +632,99 @@
                 "source": "Belga Share",
                 "date": "2026-12-30T06:31:46Z",
                 "priority": "MAJOR_ALERT"
-            },
-            {
-                "title": "Wars added $680bn in fuel costs for energy importers - OilPrice",
-                "desc": "CREA estimates that higher oil, gas and fuel prices added $680 billion to global energy importers' costs in 2026.",
-                "image": "https://cdn-cabinet.ua.news/uploads/images/wars_added_680_billion_to_energy_importe_1798578187168.webp",
-                "url": "https://ua.news/en/dovkolo-svitu/viini-dodali-importeram-energiyi-680-mlrd-vitrat-na-palivo-oilprice",
-                "source": "UA.NEWS",
-                "date": "2026-12-29T21:10:53Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Jerash Holdings Appoints King Wai (Derek) Yau as Chief Operating Officer",
-                "desc": "New role strengthens leadership team and supports long-term succession planningFAIRFIELD, NJ / ACCESS Newswire / December 29, 2026 / (Nasdaq:JRSH) (the \"Company\" or \"Jerash\"), which manufactures and exports custom, ready-made, sportswear and outerwear for leading global brands, today announced it has appointed King Wai (Derek) Yau to the newly created position of Chief Operating Officer, effective January 1, 2027.Yau, 46, has been associated with Jerash since 2016, serving the Company in multipl",
-                "image": "https://s.yimg.com/lo/mysterio/api/2c2f8b8933a727ec715357ee6411ad35f3cfcb42257faf2fb180299030c14cd1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faccesswire.ca%2F7f470231e66b66b5de391b2988d85e7d.jpg",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/jerash-holdings-appoints-king-wai-211000977.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-29T21:10:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Frontier pilots just received message about '5 or 6 bombs on board' while airborne en route to LaGuardia",
-                "desc": "The crew of a Frontier Airlines flight to New York LaGuardia were told by air traffic control that five or six bombs were reported to be on board their aircraft, a threat the airline’s operations centre assessed as not credible as the flight continued to its destination. NEW YORK — Frontier Airlines flight F92652 from […]",
-                "image": "https://airlive.net/wp-content/uploads/2026/12/n360fr.webp",
-                "url": "https://airlive.net/incident/2026/12/29/frontier-pilots-just-received-message-about-5-or-6-bombs-on-board-while-airborne-en-route-to-laguardia/",
-                "source": "airlive",
-                "date": "2026-12-29T21:07:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "I'm 50. There are the 3 ASX blue chips I want to buy and hold until I'm 60",
-                "desc": "ASX blue chips I want to buy and hold for the next decade include BHP Group Ltd (ASX: BHP) and Wesfarmers Ltd (ASX: WES).",
-                "image": "https://www.fool.com.au/wp-content/uploads/2026/08/wooden-piggy-bank-16.9-1200x675.jpg",
-                "url": "https://www.fool.com.au/2026/12/30/im-50-there-are-the-3-asx-blue-chips-i-want-to-buy-and-hold-until-im-60/",
-                "source": "The Motley Fool Australia",
-                "date": "2026-12-29T21:06:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Docebo Announces Participation in Upcoming Investor Conference in January",
-                "desc": "TORONTO, December 29, 2026--Docebo Inc. (NASDAQ: DCBO, TSX: DCBO), the Enterprise Platform for the AI-era workforce, unifying skills intelligence, learning, and knowledge in one closed loop, announced today that members of its management team will present at the following investor and software industry conference in January 2027:",
-                "image": "https://s.yimg.com/lo/mysterio/api/737a9600c6aef59951ebfcb2a73fcfc866c108e1dbe834c14d60cbffe42bb6d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness-wire.com%2Fdbd4b1370e09299154c2ec8b0200c5ba.jpg_up.jpg",
-                "url": "https://finance.yahoo.com/technology/ai/articles/docebo-announces-participation-upcoming-investor-210500294.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-29T21:05:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Nano Dimension Announces Results of 2026 Annual General Meeting of Shareholders",
-                "desc": "Shareholders Overwhelmingly Approve All Seven Proposals and Support All Board RecommendationsWALTHAM, Mass., Dec. 29, 2026 (GLOBE NEWSWIRE) -- Nano Dimension Ltd. (Nasdaq: NNDM) (“Nano Dimension” or the “Company”) today announced the results of its 2026 Annual General Meeting of Shareholders (the “AGM”), held virtually earlier today. At the AGM, shareholders overwhelmingly approved all seven proposals submitted for consideration and supported every recommendation of the Board of Directors. Moshe",
-                "image": "https://s.yimg.com/lo/mysterio/api/2268bdaa8833f1d6a9b61d2479625c665b7f68ee60ee442c45ce6f464c27c346/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobenewswire.com%2Fcfcecac5b9693bfb3f965378e4d4cbda.png",
-                "url": "https://finance.yahoo.com/markets/stocks/articles/nano-dimension-announces-results-2026-210500156.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-29T21:05:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Three USS Enterprise Carriers To Be Included In Pearl Harbor Exhibit",
-                "desc": "Shipbuilder Huntington Ingalls Industries is providing multimedia content depicting the evolution of the U.S. Navy aircraft carriers at the Pearl Harbor Aviation Museum.",
-                "image": "https://s.yimg.com/lo/mysterio/api/24430560b12755de8b4185438c690f9ca708d29da2d2defbddda13180704a199/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F70f600fc524b98465faea7cb12ee93e9.png_up.jpg",
-                "url": "https://www.yahoo.com/news/us/articles/three-uss-enterprise-carriers-included-210336974.html",
-                "source": "Yahoo",
-                "date": "2026-12-29T21:03:36Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Ford Bets on $28,350 Electric Pickup to Drive Growth in 2027",
-                "desc": "The Detroit automaker is targeting affordability as competition in the electric vehicle market intensifies.",
-                "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-                "url": "https://finance.yahoo.com/technology/articles/ford-bets-28-350-electric-210320181.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-29T21:03:20Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
-                "desc": "Anthropic faces a delicate balance between security and growth.",
-                "image": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-                "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-faces-unexpected-challenge-heading-210242206.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-29T21:02:42Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "National Grid wants to hit NYC customers with $410 annual gas bill hike",
-                "desc": "British-owned utility wants Albany's blessing to raise natural gas bills by an average of 14% across Brooklyn, Staten Island and parts of Queens.",
-                "image": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153265815.jpg?quality=75&strip=all&w=1200",
-                "url": "https://nypost.com/2026/12/29/business/national-grid-wants-to-hit-nyc-customers-with-410-annual-gas-bill-hike/",
-                "source": "New York Post",
-                "date": "2026-12-29T21:01:00Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Steam’s 10/10 City-Builder Officially Gets a Limited-Time 70% Off Deal",
+                "desc": "Experience this modern classic city-builder at a low price",
+                "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/06/polygon-steam-stock-art-neon.jpg?w=1600&h=900&fit=crop",
+                "url": "https://www.polygon.com/paradox-interactive-cities-skylines-steam-winter-sale/",
+                "source": "Polygon.com",
+                "date": "2026-12-31T20:00:21Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "$500 AMD mini PC with ageing Radeon 680M runs Forza Horizon 6 at over 40 fps",
+                "desc": "The recently launched GMKtec M10 Plus pairs a nearly four-year-old AMD Ryzen 7 processor with 24 GB of RAM. Despite its ageing hardware, the mini PC manages to run some relatively demanding AAA games, albeit with a few compromises.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/gmktec-m10-plus-amd-ryzen-7-7735hs-radeon-680m-mini-pc.jpg",
+                "url": "https://www.notebookcheck.net/500-AMD-mini-PC-with-ageing-Radeon-680M-runs-Forza-Horizon-6-at-over-40-fps.1493161.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-31T19:58:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "‘It’ll just be like when the communists took over North Korea’: Joe Rogan believes we will elect AI to run the world",
+                "desc": "Podcaster and UFC commentator Joe Rogan hasn’t been concerned about voicing his concerns regarding artificial intelligence. On Thursday’s episode of his podcast, The Joe Rogan Experience, Rogan and his guest, comedian Brian Simpson, discussed what might actually happen if AI takes over after watching a researcher, Tao Lin, at one of the biggest AI companies…",
+                "image": "https://s.yimg.com/lo/mysterio/api/38868b909ed11806a1c33fd026f238541e6e9ba503d5f8a5a8b9009bc2c388ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2Fb1d8fe781b47caf0f5f31db4e9476bb9.jpg",
+                "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ll-just-communists-took-over-195625903.html",
+                "source": "Yahoo",
+                "date": "2026-12-31T19:56:25Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "No needle needed! Play your records with an iPhone camera and GPT instead",
+                "desc": "Does vinyl still sound better when the music comes from pixels?",
+                "image": "https://image.theregister.com/5318783.jpg?imageId=5318783&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+                "url": "https://www.theregister.com/offbeat/2026/12/31/no-needle-needed-play-your-records-with-an-iphone-camera-and-gpt-instead/5318770",
+                "source": "The Register",
+                "date": "2026-12-31T19:42:50Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Huawei confirms a nova 17 phone with a 12,100mAh battery",
+                "desc": "You can already reserve it in China, but there's no price yet. It launches on 5th January 2027.",
+                "image": "https://tech-ish.com/wp-content/uploads/2026/12/huawei-nova-17-super-edition-12100mah-battery.jpg",
+                "url": "https://tech-ish.com/2026/12/31/huawei-nova-17-12100mah-battery-confirmed/",
+                "source": "Techish Kenya",
+                "date": "2026-12-31T19:40:03Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Samsung confirms Galaxy Watch bug is giving false HRV readings after One UI 9 update",
+                "desc": "Samsung says a bug in One UI 9 is producing unusually low heart rate variability readings on some Galaxy Watches, with a fix promised in a future update.",
+                "image": "https://cdn.arageek.com/en-magazine/arageek-en-2026-12-31-2104-galaxy-watch-hrv-bug.jpg",
+                "url": "https://www.arageek.com/en/samsung-confirms-galaxy-watch-bug-is-giving-false-hrv-readings-after-one-ui-9-update",
+                "source": "Arageek",
+                "date": "2026-12-31T19:30:41Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Xbox reportedly canceled Fable voice acting because of generative AI training clause",
+                "desc": "Fable will launch without French, Castilian Spanish, and Italian voiceovers. A leak alleges that Microsoft nullified agreements with actors who rejected a generative AI training clause. Xbox reportedly also replaced performers wary of the tools in Halo: Campaign Evolved.",
+                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/FableBannerNewest.jpg",
+                "url": "https://www.notebookcheck.net/Xbox-reportedly-canceled-Fable-voice-acting-because-of-generative-AI-training-clause.1493156.0.html",
+                "source": "Notebookcheck",
+                "date": "2026-12-31T19:29:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+                "desc": "Car Keys in Apple Wallet keep expanding, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC.",
+                "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&strip=all&resize=1200,628",
+                "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
+                "source": "9to5Mac",
+                "date": "2026-12-31T19:26:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Honor confirms its wide foldable will debut at MWC 2027",
+                "desc": "Honor's upcoming wide foldable, thought to be called the Honor Magic V7, will officially be making its debut at MWC 2027 in March.",
+                "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/weibo-9.jpg?quality=82&strip=all&resize=1200,628",
+                "url": "https://9to5google.com/2026/12/31/honor-confirms-its-wide-foldable-will-debut-at-mwc-2027/",
+                "source": "9to5Google",
+                "date": "2026-12-31T19:09:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "In 20 Years, No Brand Climbed the Collectible Ladder Like Porsche",
+                "desc": "Rob Sass looks back 20 years in the Porsche market, from monumental changes in price to how owners interact with the cars themselves.",
+                "image": "https://media.media-web-prod.hagerty.com/media/wp-content/uploads/2026/12/Porsche-911-Targa-Red-Side-1024x768.jpg",
+                "url": "https://www.hagerty.com/media/market-trends/20-years-of-change-in-the-porsche-market/",
+                "source": "Hagerty",
+                "date": "2026-12-31T19:08:34Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Landlord's Attempt to Make Tenant Pay for His Mistake Backfires When She Calls the Police",
                 "desc": "Her landlord hit her car, and now he wants her to pay for the damages.",
@@ -1174,99 +1264,99 @@
                 "source": "Electronics Weekly",
                 "date": "2026-12-30T06:18:40Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "five gadgets to look out for in 2027",
-                "desc": "From smart glasses to game consoles, 2027 is shaping up to be another bumper year for gadget fans. In January, the Consumer Electronics Show (CES) – the Las Vegas industry event where companies big and small debut their new tech – will once again kick off the year with some exciting showcases. But there’s plenty […]",
-                "image": "https://www.myjoyonline.com/wp-content/uploads/2026/12/download-1-780x630.webp",
-                "url": "https://www.myjoyonline.com/vr-glasses-new-xbox-and-116-inch-tvs-five-gadgets-to-look-out-for-in-2027/",
-                "source": "MyJoyOnline",
-                "date": "2026-12-29T21:09:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
-                "desc": "Oh My Pi's AI reviewer said a security fix needed a maintainer's decision. Maintainers missed it, and a researcher used the flaw to change the main branch.",
-                "image": "https://images.ctfassets.net/jdtwqhzvc2n1/3CuOOvsJApNsI0EysFOiKT/6358f57983595ef4888db40b15ce3869/Gemini_Generated_Image_eb0684c8a6884bba.jpeg?w=800&q=75",
-                "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later",
-                "source": "VentureBeat",
-                "date": "2026-12-29T21:03:13Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "MSPs, Windows 10 and the refresh you carry on your overdraft",
-                "desc": "Late-paying clients could leave managed service providers funding Windows 10 refreshes for 60 days or more, putting overdraft limits under strain.",
-                "image": "https://channellife.com.au/uploads/story/2026/12/16/compatible_AFR_Nicholas%2BLim_06-story-4283f03d69b3d497.jpg",
-                "url": "https://channellife.com.au/story/msps-windows-10-and-the-refresh-you-carry-on-your-overdraft",
-                "source": "ChannelLife Australia",
-                "date": "2026-12-29T21:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Why Big Walk is called Big Walk: \"It felt perfectly stupid\"",
-                "desc": "Year in Review 2026 | House House developers Michael McMaster and Jake Strasser reflect on a busy year for the walker-talker",
-                "image": "https://cdn.mos.cms.futurecdn.net/BiRay6PVGYytGo7dSW5NkM-1920-80.jpg",
-                "url": "https://www.gamesradar.com/games/co-op/why-big-walk-is-called-big-walk-it-felt-perfectly-stupid/",
-                "source": "GamesRadar+",
-                "date": "2026-12-29T21:00:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "How to Watch Hurricanes U13 vs NWCAA Black U13 2027",
-                "desc": "How to watch Hurricanes U13 vs NWCAA Black U13 2027 on FloHockey.",
-                "image": "https://d2779tscntxxsw.cloudfront.net/5b745f971ac02.png",
-                "url": "https://www.flohockey.tv/articles/16716157-how-to-watch-2027-lethbridge-hurricanes-u13-vs-nwcaa-black-u13-hockey?utm_medium=rss",
-                "source": "FloHockey",
-                "date": "2026-12-29T20:56:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Lenovo ThinkPad X9 14 with 32GB RAM and 2.8K OLED discounted by 37%",
-                "desc": "Lenovo's 14-inch alternative to the Apple MacBook Air is currently on sale with a more or less generous amount of memory and a high-res OLED display. The discounted ThinkPad X9 14 Aura Edition also features an Intel Lunar Lake processor with integrated Arc 140V graphics.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/Lenovo/ThinkPad_X9-14_Gen_1_Aura_Edition/Lenovo_ThinkPad_X9-14_G1_teaser36.JPG",
-                "url": "https://www.notebookcheck.net/Lenovo-ThinkPad-X9-14-with-32GB-RAM-and-2-8K-OLED-discounted-by-37.1491186.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-29T20:40:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Google’s New Gemini Helium AI Model Cuts Coding Costs Up to 30% and Impresses Elon Musk. Here’s What That Means for GOOGL Stock.",
-                "desc": "Google's cheaper Gemini Helium model could help it win back developers, and even Elon Musk was impressed.",
-                "image": "https://s.yimg.com/lo/mysterio/api/4706bcfe6a76d38b488d1fa0d03e04fc3785cf3489ca73bbc849481bae7e6149/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbarchart_com_477%2Fda6488d906225fdd04cead51e14850a3.jpg",
-                "url": "https://finance.yahoo.com/technology/ai/articles/google-gemini-helium-ai-model-203851174.html",
-                "source": "Yahoo Finance",
-                "date": "2026-12-29T20:38:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Bambu Lab P3C Review: With This 3D Printer, Tool-Swap Until You Drop",
-                "desc": "Bambu Lab's P3C delivers the quick tool changes and outstanding multicolor output of the company's flagship H3C for less than half the price, with only some moderate compromises on filament loading and chamber heating.",
-                "image": "https://sm.pcmag.com/t/pcmag_au/review/b/bambu-lab-/bambu-lab-p3c-review-with-this-3d-printer-tool-swap-until-yo_j9d9.1200.jpg",
-                "url": "https://au.pcmag.com/3d-printers/121522/bambu-lab-p3c-review-with-this-3d-printer-tool-swap-until-you-drop",
-                "source": "PCMag Australia",
-                "date": "2026-12-29T20:37:59Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Samsung accidentally shows off two big One UI 9.5 photo features",
-                "desc": "Your Galaxy S27 will frame photos for you.",
-                "image": "https://static0.anpoimages.com/wordpress/wp-content/uploads/wm/2026/03/galaxy-s26-ultra-camera-app.JPG?w=1600&h=900&fit=crop",
-                "url": "https://www.androidpolice.com/samsung-one-ui-9-5-features-leak/",
-                "source": "Android Police",
-                "date": "2026-12-29T20:31:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Another leak says the iPhone 18e could gain Camera Control",
-                "desc": "The button first debuted on the iPhone 16 lineup. A recent leak suggested that the iPhone 18e would feature Apple's Camera Control button, and now a...",
-                "image": "https://fdn.gsmarena.com/imgroot/news/26/12/iphone-18e-camera-control-new-leak/-952x498w6/gsmarena_00.jpg",
-                "url": "https://www.gsmarena.com/another_leak_says_the_iphone_18e_could_gain_camera_control-news-76100.php",
-                "source": "GSMArena.com",
-                "date": "2026-12-29T20:31:02Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Cuba opposition leader released after 57-hour detention, NGO says",
+                "desc": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b36824e302d-1798734414.jpg?resize=1920%2C1440",
+                "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says",
+                "source": "Al Jazeera",
+                "date": "2026-12-31T19:52:30Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+                "desc": "Dec 31 (Reuters) - US President Donald Trump told NBC News on Thursday that he was briefed on Israeli intelligence that drones from Cuba could target his estate in southern Florida, but downplayed potential danger.\"It’s not dangerous as long as we know about it,” he said. “We have great defense. If we didn’t know about it, it would have been dangerous. But we knew about it,\" NBC quoted Trump as saying.Details on the briefing were not provided in the NBC News report.",
+                "image": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-31T190040Z_1_LYNXMPEMBU0VO_RTROPTP_3_CUBA-CRISIS.JPG?h=c9f93661&itok=BpQVN6Z-",
+                "url": "https://www.al-monitor.com/originals/2026/12/trump-says-he-was-briefed-israeli-intelligence-cuban-drones-could-target-florida",
+                "source": "Al-Monitor",
+                "date": "2026-12-31T19:51:35Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ukraine Continues Efforts to Sell Ragtag Fleet of Seized Ships",
+                "desc": "Ukraine’s National Agency for Asset Recovery and Management (ARMA) has released a tender for an independent appraisal of one of the vessels the countr...",
+                "image": "https://maritime-executive.com/media/images/article/Photos/Vessels_Small/Anka-seized-cargo-ship-Ukraine.jpg",
+                "url": "https://maritime-executive.com/article/ukraine-continues-efforts-to-sell-ragtag-fleet-of-seized-ships",
+                "source": "The Maritime Executive",
+                "date": "2026-12-31T19:50:30Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Foreign Minister Abbas Araghchi warns of all-out warfare as US officials weigh new strikes",
+                "desc": "Meanwhile, American intelligence assessments have not determined that Cuba is developing missiles that can hit the US – a key justification for Donald Trump’s attack this week.",
+                "image": "https://static.ffx.io/images/$zoom_0.4203817663817664%2C$multiply_0.7554%2C$ratio_1.777778%2C$width_1059%2C$x_200%2C$y_40/t_crop_custom/q_86%2Cf_auto/d4abc4d260a23399cc100c24ec15eef40bf01fe0",
+                "url": "https://www.smh.com.au/world/north-america/we-are-ready-for-war-iran-warns-of-middle-east-wide-conflict-as-trump-mulls-new-strikes-20270101-p61plc.html",
+                "source": "SMH.com.au",
+                "date": "2026-12-31T19:41:31Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "World news live updates: Donald Trump signs sweeping ban on cars from foreign countries",
+                "desc": "Welcome to our live coverage of world events.",
+                "image": "https://content.api.news/v3/images/bin/881a0cafa08479f99a41fd067dbb67a2",
+                "url": "https://www.news.com.au/world/world-news-live-updates-kevin-rudd-labels-meta-ai-chief-a-tool-after-controversial-remarks-leak/live-coverage/c5bd7dfb4301832c1e9fc86cc187ef14",
+                "source": "News.com.au",
+                "date": "2026-12-31T19:31:24Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Pursuing Accountability for the Gaza Genocide and the Future of the Law-Based Global Order",
+                "desc": "The global struggle to hold Israel accountable for war crimes in Gaza represents one of the most significant stress…",
+                "image": "https://arabcenterdc.org/wp-content/uploads/2026/12/Gaza-Book-Front-Cover-Final.png",
+                "url": "https://arabcenterdc.org/resource/pursuing-accountability-for-the-gaza-genocide-and-the-future-of-the-law-based-global-order/",
+                "source": "Arab Center Washington DC",
+                "date": "2026-12-31T19:30:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Kazakhstan reached important milestone on the path toward strengthening its sovereignty - Tokayev",
+                "desc": "While addressing the nation on the New Year’s Eve, President Kassym-Jomart Tokayev of Kazakhstan admitted that the country still faces many challenges, Qazinform News Agency reports.",
+                "image": "https://img.inform.kz/kazinform-photobank/media/2026-12-31/2eb09a92-d4b6-452c-98c6-9aa160a58416.jpeg",
+                "url": "https://qazinform.com/news/kazakhstan-reached-important-milestone-on-the-path-toward-strengthening-its-sovereignty-tokayev-a03324",
+                "source": "Qazinform",
+                "date": "2026-12-31T19:23:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
+                "desc": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
+                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b36970008119-1798739712.jpg?resize=1920%2C1440",
+                "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine",
+                "source": "Al Jazeera",
+                "date": "2026-12-31T19:18:47Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Since the start of the New Year’s ceasefire, the ceasefire has been violated nearly 4,000 times - General Staff",
+                "desc": "Since the 48-hour ceasefire took effect on December 30 at 11:01 p.m., Russian forces had committed 3,940 violations of the ceasefire as of 8:00 p.m. on December 31. This was reported by the General Staff of the Armed Forces of Ukraine.",
+                "image": "https://cdn-cabinet.ua.news/uploads/images/okupanty153434.webp",
+                "url": "https://ua.news/en/war-vs-rf/z-pochatku-novorichnogo-peremiria-porushila-rezhim-tishi-maizhe-4-000-raziv-genshtab",
+                "source": "UA.NEWS",
+                "date": "2026-12-31T19:16:20Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
+                "desc": "President Donald Trump told NBC News on Thursday he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate but downplayed any potential danger.",
+                "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261231-donald-trump-ew-138p-a22879.jpg",
+                "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
+                "source": "NBC News",
+                "date": "2026-12-31T19:11:43Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Trump repeats false claim that US owns Greenland",
                 "desc": "President Donald Trump was branded a ‘Mad Emperor’ after declaring ownership of Arctic island",
@@ -1806,98 +1896,8 @@
                 "source": "The News International",
                 "date": "2026-12-30T06:43:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "After Explosion: City of Jülich Makes a Strong Appeal to Citizens for New Year's Eve - \"Can They Hardly Imagine Themselves?\"",
-                "desc": "After the deadly explosion in Jülich, the city asks citizens to renounce firework and private fireworks on New Year's Eve.",
-                "image": "data:image/svg+xml,path { fill: %23262626 } @media (prefers-color-scheme: dark) { path { fill: %23EEEFE9 } }",
-                "url": "https://ground.news/article/after-explosion-city-of-julich-makes-a-strong-appeal-to-citizens-for-new-years-eve-can-they-hardly-imagine-themselves",
-                "source": "Ground News",
-                "date": "2026-12-29T21:11:41Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Russia to raise tariffs on coffee, seafood, and sweets",
-                "desc": "The Russian government has raised import duties on coffee, seafood, and confectionery from “unfriendly countries.” The order was published on Russia’s official legal information website.",
-                "image": "https://meduza.io/imgly/share/1798578667/en/news/2026/12/30/russia-will-raise-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-in-the-new-year",
-                "url": "https://meduza.io/en/news/2026/12/30/russia-will-raise-tariffs-on-coffee-seafood-and-sweets-from-unfriendly-countries-in-the-new-year",
-                "source": "Meduza",
-                "date": "2026-12-29T21:11:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Trump’s Bombs Hit While U.S. Passenger Plane Was Nearby",
-                "desc": "A United Airlines flight was in Cuban airspace as bombs hit Havana, and it was given one minute to get out.",
-                "image": "https://media.thedailybeast.com/resizer/v2/SUZSEGKATJAUTPBUUKNAPZQS7Q.JPG?auth=52fbdc92126e34bd649c3d0a327845e01b9947352c177f34095285c13491f55a&width=1200&height=630&focal=1453%2C896",
-                "url": "https://www.thedailybeast.com/us-passenger-plane-in-cuban-airspace-as-trumps-bombs-hit",
-                "source": "The Daily Beast",
-                "date": "2026-12-29T21:08:03Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Pritzker Military Foundation Awards $50,000 to Illinois Holocaust Museum & Education Center to Support Digitization and Educational Accessibility",
-                "desc": "Funding will support the digitization of more than 35,000 historical artifacts, expanding access to Holocaust education and preserving history for future generations.",
-                "image": "https://www.manilatimes.net/manilatimes/uploads/images/2026/12/29/1410059.jpg",
-                "url": "https://www.manilatimes.net/2026/12/30/tmt-newswire/globenewswire/pritzker-military-foundation-awards-50000-to-illinois-holocaust-museum-education-center-to-support-digitization-and-educational-accessibility/2498854",
-                "source": "The Manila Times",
-                "date": "2026-12-29T21:07:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-                "desc": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-                "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/2026-09-03T061549Z_1401354305_RC2GBNAX4G4Z_RTRMADP_3_MIGRATION-SPAIN-CANARY-ISLANDS-1788445118.jpg?resize=1920%2C1440",
-                "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says",
-                "source": "Al Jazeera",
-                "date": "2026-12-29T21:06:59Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "5 airline crew members flagged in surprise airport drug screening tests",
-                "desc": "Five pilots and crew members tested positive for drugs in surprise screenings at Soekarno-Hatta International Airport, part of Indonesia's Operation Drug Den, police say.",
-                "image": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/soekarno-hatta-international-airport-passengers.jpg",
-                "url": "https://www.foxnews.com/travel/5-airline-crew-members-flagged-surprise-airport-drug-screening",
-                "source": "Fox News",
-                "date": "2026-12-29T21:05:30Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Europe's Dreaded EES Immigration System Just Made My Entry Easier",
-                "desc": "I expected trouble from Europe's EES immigration system, but my first time using the machines at Amsterdam Schiphol was quick, seamless and saved me time.",
-                "image": "https://cdn.onemileatatime.com/wp-content/uploads/2026/12/Amsterdam-Schiphol-immigration.jpeg",
-                "url": "https://onemileatatime.com/insights/europe-ees-immigration-system/",
-                "source": "One Mile at a Time",
-                "date": "2026-12-29T21:00:06Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "CleverReach cyberattack may expose party subscriber data",
-                "desc": "A cyberattack on German email marketing firm CleverReach may have exposed subscriber data from mailing lists run by parties including the AfD and CDU/CSU.",
-                "image": "https://img.piri.net/mncropresize/1200/675/piri/ys-en/img/2026/12/29/6011ab49-cyberattack-on-german-firm-may-expose-political-2.webp",
-                "url": "https://en.yenisafak.com/technology/cleverreach-cyberattack-may-expose-party-subscriber-data-3727315",
-                "source": "Yeni Safak English",
-                "date": "2026-12-29T20:50:28Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "The Development Stories You Read Most in 2026",
-                "desc": "From escalating wars to energy shocks that disrupted lives and livelihoods, the year underscored both the scale of challenges ahead and the importance of investing in solutions that connect global ambition with local action.",
-                "image": "https://unsdg.un.org/sites/default/files/2026-12/UNICEF%20South%20Africa%202_0.jpg",
-                "url": "https://unsdg.un.org/latest/stories/development-stories-you-read-most-2026",
-                "source": "United Nations Sustainable Development Group",
-                "date": "2026-12-29T20:45:36Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Trump was obsessed with ballroom restrooms before Putin summit: ‘Three toilets and four urinals’",
-                "desc": "No matter where the president was or what he was doing, Trump often paused to consult with architects and staffers on the ballroom project",
-                "image": "https://static.independent.co.uk/2026/12/29/19/2229484916..?trim=27,0,27,0&width=1200&height=800&crop=1200:800",
-                "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ballroom-bathrooms-putin-summit-b3109766.html",
-                "source": "The Independent",
-                "date": "2026-12-29T20:45:00Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2027-01-01T00:56:54.782765Z"
+    "lastGlobalSync": "2027-01-01T08:01:27.911177Z"
 }
