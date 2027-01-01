@@ -4,6 +4,96 @@
     "en": {
         "business": [
             {
+                "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+                "desc": "Anthropic says it sent Claude chat titles to fraud prevention vendor Sift for over two years, potentially exposing exact prompt text.",
+                "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiQxKnpX6dxunqysy-rtmzJUg6IOMq0YPOlTHRW3TC0e4x0dCK87oXUcoz-FHNtOm4qUyfDVivu3FdxJ1-V4NOefRoWSh1zhGx8ZOUAuPJSRAI275nPDNPOl9R03Fkz-HSYqNwh0p85w2lNAakMEEiqN8HYLtlLJ9OWu2kSs9s-Pihjw8oFHE8TEP0lpRM7/s1700-nu-rw-lo-l85-e365/1000136519.jpg",
+                "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+                "source": "The Hacker News",
+                "date": "2027-01-01T10:32:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "The 17 Best EVs Coming in 2027",
+                "desc": "With a slew of new electrics from Ford, Mercedes, BMW, Slate, BYD, and Xiaomi—among others—arriving this year, EV fans are spoiled for choice. Here are the incoming rides we’re most excited about.",
+                "image": "https://media.wired.com/photos/6b197dc07d6b2fd301d227d7/191:100/w_1280,c_limit/120926-Best%20EV%2027.jpg",
+                "url": "https://www.wired.com/story/best-evs-coming-in-2027/",
+                "source": "WIRED",
+                "date": "2027-01-01T10:30:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ather New Plant Trial Production Starts With Konarc",
+                "desc": "After their two manufacturing facilities in Hosur, Ather Energy is expanding total capacity with third facility in Chhatrapati Sambhajinagar.",
+                "image": "https://www.rushlane.com/wp-content/uploads/2027/01/ather-new-plant-trial-production-starts.jpg",
+                "url": "https://www.rushlane.com/ather-new-plant-trial-production-starts-with-konarc-12564263.html",
+                "source": "RushLane",
+                "date": "2027-01-01T10:29:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Tata Car Sales Dec 2026 Up 17% - Nexon, Punch Cross 2.3 Lakh Each In 2026",
+                "desc": "Tata Motors recorded its sixth consecutive year of record passenger vehicle sales, closing 2026 at 7.84 lakh units including exports. EVs accounted for nearly 87% of December’s YoY sales gains.",
+                "image": "https://www.rushlane.com/wp-content/uploads/2026/08/tata-punch-8-lakh-sales-milestone-achieved.jpg",
+                "url": "https://www.rushlane.com/tata-car-sales-dec-2026-up-17-nexon-punch-cross-2-3-lakh-each-in-2026-12564258.html",
+                "source": "RushLane",
+                "date": "2027-01-01T10:24:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "AutoFlight's 2-Ton-Class eVTOL Sets New World Range Record with 905.6 km Flight",
+                "desc": "PR Newswire | ​World Record: Completed a continuous 905.6 km flight i",
+                "image": "https://hogo.sgp1.digitaloceanspaces.com/macaubusiness/wp-content/uploads/2027/01/20261231232945EST_image_1-nO6UUW.jpg",
+                "url": "https://macaubusiness.com/autoflights-2-ton-class-evtol-sets-new-world-range-record-with-905-6-km-flight/",
+                "source": "Macau Business",
+                "date": "2027-01-01T10:23:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "South Korea’s exports hit record $1.19 trillion as chip sales surge",
+                "desc": "Seoul, Jan. 1 (SANA) South Korea’s exports rose 68.2% in 2026 to a record $1.19 trillion, surpassing $1 trillion for the first time as semiconductor shipments",
+                "image": "https://sana.sy/en/wp-content/uploads/2027/01/photo_2027-01-01_12-00-29.jpg",
+                "url": "https://sana.sy/en/economic/2373021/",
+                "source": "سانا",
+                "date": "2027-01-01T10:16:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+                "desc": "The biggest recent launches don't pose direct threats to SoundHound. The quieter ones do.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffc944219823c51008e5ed503fd3809cee2982bb2-1301x867.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2027/01/01/openai-anthropic-and-meta-just-went-all-in-on-voice-ai-here-s-what-that-means-for-soundhound-ai-in-2027/",
+                "source": "The Motley Fool",
+                "date": "2027-01-01T10:14:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "TfL told to 'do better' and fix broken Underground lifts",
+                "desc": "London Underground stations suffered more than 1,150 unplanned lift outages in 2026.",
+                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/0e06/live/045d4a80-05bc-11f2-86e8-45d32d4a2c92.png",
+                "url": "https://www.bbc.com/news/articles/cm8xxgele72eo",
+                "source": "BBC",
+                "date": "2027-01-01T10:11:12Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Half a million pensioner households could pay hundreds more in tax from April",
+                "desc": "Tax on savings and rental income is rising to 24% from April, costing some pensioner couples an extra £336 a year, a think tank warns",
+                "image": "https://hermes.media.transform.aol.com/8ebd7bd2944a96542807f0d3b9165ef2ab803f0d/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2027/01/01/f571af29-a7c1-3fe1-9695-fab9c970ac73/04f174e6-1399-4632-8146-eecf21ea961a.jpg",
+                "url": "https://www.aol.co.uk/articles/half-million-pensioner-households-could-100800000.html",
+                "source": "AOL.co.uk",
+                "date": "2027-01-01T10:08:44Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Upcoming IPOs in 2027: 10 Biggest IPOs to Watch",
+                "desc": "Explore the biggest upcoming IPOs in 2027, including PhonePe, Razorpay, Zepto, Tata Sons and Haldiram, with expected issue sizes and updates.",
+                "image": "https://ipowatch.in/documents//News/119/upcoming-ipo-2027-10-biggest-ipo-to-watch.jpg",
+                "url": "https://ipowatch.in/ipo-news/upcoming-ipo-2027-10-biggest-ipo-to-watch/",
+                "source": "IPO Watch",
+                "date": "2027-01-01T10:08:31Z",
+                "priority": "STANDARD"
+            },
+            {
                 "title": "Chemist Warehouse says customer data stolen in cyber-attack as it shuts down website",
                 "desc": "Hackers accessed 4,300 Australian and New Zealand customers’ details, as sleepwear brand Peter Alexander also notifies customers of website breach",
                 "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=01ef9d9444f7177c063f8f11597c59a8",
@@ -542,99 +632,99 @@
                 "source": "CNA",
                 "date": "2026-12-30T15:25:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Morningstar DBRS Releases November 2026 Canadian Covered Bond Report",
-                "desc": "Morningstar DBRS credit research analyzing sector trends, credit market developments, and rating implications.",
-                "image": "https://dbrs.morningstar.com/images/hero/seo-geo-hero_morningstar.png",
-                "url": "https://dbrs.morningstar.com/research/496712/morningstar-dbrs-releases-november-2026-canadian-covered-bond-report",
-                "source": "Morningstar DBRS",
-                "date": "2026-12-30T10:56:10Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Morningstar DBRS Comments on the Tap Issuance of VCL Master Residual Value S.A. acting for and on behalf of its Compartment 2",
-                "desc": "Morningstar DBRS credit research analyzing sector trends, credit market developments, and rating implications.",
-                "image": "https://dbrs.morningstar.com/images/hero/seo-geo-hero_morningstar.png",
-                "url": "https://dbrs.morningstar.com/research/496709/morningstar-dbrs-comments-on-the-tap-issuance-of-vcl-master-residual-value-sa-acting-for-and-on-behalf-of-its-compartment-2",
-                "source": "Morningstar DBRS",
-                "date": "2026-12-30T10:56:09Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Bet365 boss receives £276m in pay and dividends, taking lifetime earnings past £3bn",
-                "desc": "Denise Coates’s gambling firm reports record revenue of just above £4bn in year to end of March 2026",
-                "image": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=fe50202a9f8b47edef3a82eb0d8225da",
-                "url": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
-                "source": "The Guardian",
-                "date": "2026-12-30T10:56:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Exporters help drive banks' foreign currency loans to $16.5 billion in Q3",
-                "desc": "Banks’ outstanding foreign currency deposit unit (FCDU) loans grew to $16.45 billion in the third quarter of 2026, modestly rising by 0.8 percent from $16.31...",
-                "image": "https://mb.com.ph/manilabulletin/uploads/images/2026/12/30/157328.webp",
-                "url": "https://mb.com.ph/2026/12/30/exporters-help-drive-banks-foreign-currency-loans-to-165-billion-in-q3",
-                "source": "Manila Bulletin",
-                "date": "2026-12-30T10:52:30Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Kering shares drop after CEO compares clients to 'cows'",
-                "desc": "Shares in the struggling French luxury conglomerate Kering tumbled Wednesday after its chief executive reportedly said top-spending clients had an \"illness\" that was to...",
-                "image": "https://www.afp.com/sites/default/files/afp-stories/c0c7f3dd28f6c93103a1da3c5b81b7e0-0-hi.jpg",
-                "url": "https://www.afp.com/en/kering-shares-drop-after-ceo-compares-clients-cows",
-                "source": "AFP.com",
-                "date": "2026-12-30T10:50:40Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Barra faces empty supermarket shelves into the new year as ferries cancelled",
-                "desc": "Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.",
-                "image": "https://ichef.bbci.co.uk/news/1024/branded_news/b9c2/live/7dd14e30-043a-11f2-867a-3f6d23f2a099.jpg",
-                "url": "https://www.bbc.com/news/articles/ckp88y0j2e47o",
-                "source": "BBC",
-                "date": "2026-12-30T10:47:17Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "NUPRC Reports 1.91m bpd Peak Output, Unveils $50.5bn Upstream Investment Pipeline",
-                "desc": "NUPRC reports improved oil production, $50.5 billion in approved investments and fresh targets for Nigeria’s upstream petroleum sector in 2027.",
-                "image": "https://global.ariseplay.com/amg/www.arise.tv/uploads/2026/02/Chief-Executive-of-the-Nigerian-Upstream-Petroleum-Regulatory-Commission-NUPRC-Mrs.-Oritsemeyiwa-Eyesan.jpg",
-                "url": "https://www.arise.tv/nuprc-reports-1-91m-bpd-peak-output-unveils-50-5bn-upstream-investment-pipeline/",
-                "source": "Arise News",
-                "date": "2026-12-30T10:44:04Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "way risk in 2027, could decline 15% or gain 20%: World Gold Council",
-                "desc": "The World Gold Council (WGC) expects gold prices to remain volatile in 2027, with a possible decline of 10-15% or a rise of 10-20%, depending on global economic conditions. US interest rates, dollar movements, geopolitical risks and central bank purchases will be the key factors shaping prices.",
-                "image": "https://img.etimg.com/thumb/width-1200,height-900,imgsize-189432,resizemode-75,msid-137167363/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-or-gain-20-world-gold-council.jpg",
-                "url": "https://economictimes.indiatimes.com/industry/cons-products/fashion-/-cosmetics-/-jewellery/gold-faces-two-way-risk-in-2027-could-decline-15-or-gain-20-world-gold-council/articleshow/137167363.cms?from=mdr",
-                "source": "The Economic Times",
-                "date": "2026-12-30T10:40:51Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Croatia investigates personal data breaches following cyberattacks on banks, retailers",
-                "desc": "National Cybersecurity Center warns AI is enabling attackers to exploit vulnerabilities faster and target more organizations | Anadolu",
-                "image": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/30/thumbs_b_c_0ae6f58d3d234f66f27b4d01879156b9.jpg",
-                "url": "https://aa.com.tr/en/europe/croatia-investigates-personal-data-breaches-following-cyberattacks-on-banks-retailers/4175675",
-                "source": "Anadolu Ajansı",
-                "date": "2026-12-30T10:40:02Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "MATTA looking into cyberattack on travel, ticketing agents",
-                "desc": "KUALA LUMPUR: The Malaysian Association of Tour and Travel Agents (MATTA) is closely monitoring a reported cyberattack on travel and ticketing agents involving compromised ticketing systems, fraudulent transactions and unauthorised airline ticket issuance, with losses potentially running into millions of ringgit.",
-                "image": "https://apicms.thestar.com.my/uploads/images/2026/12/30/4285755.jpg",
-                "url": "https://www.thestar.com.my/news/nation/2026/12/30/matta-looking-into-cyberattack-on-travel-ticketing-agents",
-                "source": "The Star",
-                "date": "2026-12-30T10:40:00Z",
-                "priority": "STANDARD"
             }
         ],
         "technology": [
+            {
+                "title": "Galaxy S27 Ultra and Galaxy S27 Pro dummy units show off Samsung's new design",
+                "desc": "The Korean company is adopting Apple's \"camera plateau\" concept. Dummy units of the Galaxy S27 Ultra in White and the Galaxy S27 Pro in Black have surfaced...",
+                "image": "https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-s27-pro-ultra-dummy-units/-952x498w6/gsmarena_000.jpg",
+                "url": "https://www.gsmarena.com/galaxy_s27_ultra_and_galaxy_s27_pro_dummy_units_show_off_samsungs_new_design-news-76135.php",
+                "source": "GSMArena.com",
+                "date": "2027-01-01T10:35:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "WhatsApp for Mac can map your relationships without reading messages, analysis finds",
+                "desc": "Researchers who reverse engineered WhatsApp for Mac found a 198-field analytics record for a single chat, covering calls, voice notes and disappearing messages.",
+                "image": "https://cdn.arageek.com/en-magazine/arageek-en-2027-01-01-1210-whatsapp-mac-metadata.jpg",
+                "url": "https://www.arageek.com/en/whatsapp-for-mac-can-map-your-relationships-without-reading-messages-analysis-finds",
+                "source": "Arageek",
+                "date": "2027-01-01T10:32:59Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Lake featured as a course in PlayStation's 1Xtreme Crossword Clue",
+                "desc": "Answer help for Starting Over Again (Freestyle), featuring one of today's clues: Lake featured as a course in PlayStation's 1Xtreme, from USA TODAY Daily Crossword Puzzle creators.",
+                "image": "https://www.usatoday.com/gcdn/authoring/authoring-images/2025/04/21/NAUR/83199050007-crossword-clues-article.png?crop=1319,743,x0,y68&width=1319&height=743&format=pjpg&auto=webp",
+                "url": "https://www.usatoday.com/story/entertainment/puzzles/crosswords/2027/01/01/lake-featured-as-a-course-in-playstation-s-1xtreme-crossword-clue/93446258007/",
+                "source": "USA Today",
+                "date": "2027-01-01T10:32:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Microsoft is taking away 4TB of storage from its biggest Microsoft 365 families, effectively quadrupling the price per terabyte",
+                "desc": "Microsoft is replacing individual OneDrive storage allowances with a 2TB shared pool, leaving families with significantly less storage for the same su",
+                "image": "https://static0.makeuseofimages.com/wordpress/wp-content/uploads/wm/2026/04/online-version-of-the-microsoft-office-apps.jpg?w=1600&h=900&fit=crop",
+                "url": "https://www.makeuseof.com/microsoft-365-family-onedrive-storage-cut-6tb-to-2tb/",
+                "source": "MakeUseOf",
+                "date": "2027-01-01T10:30:20Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027.",
+                "desc": "The biggest recent launches don't pose direct threats to SoundHound. The quieter ones do.",
+                "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffc944219823c51008e5ed503fd3809cee2982bb2-1301x867.jpg&w=1200&op=resize",
+                "url": "https://www.fool.com/investing/2027/01/01/openai-anthropic-and-meta-just-went-all-in-on-voice-ai-here-s-what-that-means-for-soundhound-ai-in-2027/",
+                "source": "The Motley Fool",
+                "date": "2027-01-01T10:14:01Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "LeBlancs Former Porsche 911 Slantnose Sells for 1.665 Million",
+                "desc": "Matt LeBlanc's former 1984 Porsche 911 Turbo Slantnose sold for $1.665 million on Bring a Trailer after an earlier unsuccessful auction.",
+                "image": "https://cdn.cwibc.co.id/media/images/2027/01/hIBk5tvOTV.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
+                "url": "https://cwibc.co.id/en/matt-leblanc-porsche-slantnose-sale",
+                "source": "cwibc.co.id",
+                "date": "2027-01-01T10:01:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update",
+                "desc": "2027 could be off to a good start...",
+                "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltbc1876152fcd9f07/blt1aa8fc96ac88e24a/6b3772d04118904e606e60c0/GTA_6_PC_port_leak_suggests_new_release.png",
+                "url": "https://www.gamingbible.com/news/platform/pc/gta-6-pc-port-leak-537243-20270101",
+                "source": "GAMINGbible",
+                "date": "2027-01-01T10:00:03Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Skyblivion Project Manager Rebelzize Says Every Flower, Mud Crab, and Bandit Was Hand-Placed in the Oblivion Remake Launching March 20, 2027",
+                "desc": "The long-awaited The Elder Scrolls IV: Oblivion remake in Skyrim's engine, Skyblivion, now has a final release date: March 20, 2027.",
+                "image": "https://cdn.wccftech.com/wp-content/uploads/2027/01/Skyblivion-Remastered-Release-HD-1920x1080.jpeg",
+                "url": "https://wccftech.com/skyblivion-hand-placed-oblivion-remake-march-20-2027/",
+                "source": "Wccftech",
+                "date": "2027-01-01T10:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "FC Barcelona News: 1 January 2027; Happy New Year!",
+                "desc": "A round-up of the latest Barcelona news and rumors",
+                "image": "https://platform.barcablaugranes.com/wp-content/uploads/sites/21/2026/12/gettyimages-2307915303.jpg?quality=90&strip=all&crop=0%2C10.729193674823%2C100%2C78.541612650355&w=1200",
+                "url": "https://www.barcablaugranes.com/barcelona-news/142253/fc-barcelona-news-1-january-2027-happy-new-year",
+                "source": "Barca Blaugranes",
+                "date": "2027-01-01T10:00:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Give your work laptop the Windows 11 Pro treatment for just $9.97",
+                "desc": "Get a lifetime Microsoft Windows 11 Pro license for one compatible PC for $9.97 through Jan. 3.",
+                "image": "https://helios-i.mashable.com/imagery/articles/062B3fPdPglTo0dJf09j8Eq/hero-image.fill.size_1200x675.v1797506942.png",
+                "url": "https://mashable.com/tech/jan-1-microsoft-windows-11-pro",
+                "source": "Mashable",
+                "date": "2027-01-01T10:00:00Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "Google raises Pixel 11 prices by up to 29% in the US, UK, Germany, and Japan four months after launch",
                 "desc": "(US pricing updated) The Pixel 11 Pro now starts at $1,199 in the US, £1,179 in the UK, and €1,299 in Germany, which is $100, £100, and €100 more than at launch. The increases are even larger for versions with more storage.",
@@ -1174,99 +1264,99 @@
                 "source": "Science Daily",
                 "date": "2026-12-30T15:21:15Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "Russia Blacklists Metro 2039 Developers, Labels Ukrainian Studio As An 'Undesirable Organization'",
-                "desc": "Russia has dubbed 4A Games as undesirable, so gamers participating or supporting its activities could face prosecution under Russian law.",
-                "image": "https://tech4gamers.com/wp-content/uploads/2026/12/4a-games-metro-2039-edit.jpg",
-                "url": "https://tech4gamers.com/russia-blacklists-metro-2039-developers/",
-                "source": "Tech4Gamers",
-                "date": "2026-12-30T10:52:18Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Xiaomi 18 Pro vs iQoo 16: How 2027’s first two upcoming Android flagships compare",
-                "desc": "The Xiaomi 18 Pro and iQoo 16 will both launch in India on January 7, when 2027 will be barely a week old.",
-                "image": "https://static.toiimg.com/thumb/msid-137167700,width-1280,height-720,resizemode-6,overlay-toi_sw,pt-32,y_pad-600/photo.jpg",
-                "url": "https://timesofindia.indiatimes.com/technology/mobiles-tabs/xiaomi-18-pro-vs-iqoo-16-how-2027s-first-two-upcoming-android-flagships-compare/articleshow/137167099.cms",
-                "source": "The Times of India",
-                "date": "2026-12-30T10:52:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Amir Satvat: Games industry layoffs could hit 20,000 in 2027",
-                "desc": "The games industry could be hit with as many as 20,000 layoffs in 2027, according to a new prediction by Always Supporting the Games Community (ASGC) founder...",
-                "image": "https://media.pocketgamer.biz/images/141186/90664/amir-satvat-gamescom-2026_l1200.jpg",
-                "url": "https://www.pocketgamer.biz/amir-satvat-games-industry-layoffs-could-hit-20000-in-2027/",
-                "source": "Pocket Gamer.biz",
-                "date": "2026-12-30T10:50:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "ASUS to showcase agentic AI ecosystem and preview new Zenbook DUO at CES 2027",
-                "desc": "ASUS will unveil its agentic AI ecosystem and preview its next-generation Zenbook DUO at CES 2027 on 5 January.",
-                "image": "https://www.techedt.com/wp-content/uploads/2026/12/ASUS-to-showcase-agentic-AI-ecosystem-and-preview-new-Zenbook-DUO-at-CES-2027.jpg",
-                "url": "https://www.techedt.com/asus-to-showcase-agentic-ai-ecosystem-and-preview-new-zenbook-duo-at-ces-2027",
-                "source": "Tech Edition",
-                "date": "2026-12-30T10:47:41Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Luminox's Latest Dive Watch Takes Inspiration From The Sea Turtle",
-                "desc": "Inspired by the markings of the green sea turtle, the Swiss-made adventure watch combines a 44mm carbon composite case with 100m water resistance.",
-                "image": "https://cdn.sanity.io/images/otg9j4oh/production-v3/29df5f72eb1ab91fa5f078236729a74ca3446641-1420x1080.jpg?w=1200&fm=jpg",
-                "url": "https://www.oneshift.com/articles/news/luminoxs-latest-dive-watch-takes-inspiration-from-the-sea-turtle/",
-                "source": "OneShift by Carousell",
-                "date": "2026-12-30T10:44:53Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Intel Core Ultra 9 4990X BFC \"Nova Lake\" CPU-Z Screenshot Reveals Crazy Core and Cache Configurations",
-                "desc": "Some of the first CPU-Z screenshots of the Intel Core Ultra 9 4990X BFC processor are emerging on social media, revealing its over-the-top CPU core configuration. The 4990X BFC is expected to be the halo-segment SKU in Intel's next-generation Core Ultra Series 4 \"Nova Lake\" processor family that...",
-                "image": "https://www.techpowerup.com/img/UAmylDvg4xWhYc2r.jpg",
-                "url": "https://www.techpowerup.com/356256/intel-core-ultra-9-4990x-bfc-nova-lake-cpu-z-screenshot-reveals-crazy-core-and-cache-configurations",
-                "source": "TechPowerUp",
-                "date": "2026-12-30T10:44:16Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Where Stories Come to Life: Ruth Kadiri Equips Her New Office with TCL’s Flagship 98-Inch C7L SQD-Mini LED TV",
-                "desc": "Award-winning Nollywood filmmaker, actress, and producer Ruth Kadiri has equipped her newly opened production headquarters, the Ruth Kadiri247 office in",
-                "image": "https://cdn.nairametrics.com/wp-content/uploads/2026/12/TCLs-Flagship-98-Inch-C7L-SQD-Mini-LED-TV.webp",
-                "url": "https://nairametrics.com/2026/12/30/where-stories-come-to-life-ruth-kadiri-equips-her-new-office-with-tcls-flagship-98-inch-c7l-sqd-mini-led-tv/",
-                "source": "Nairametrics",
-                "date": "2026-12-30T10:42:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Freenet, a decentralized web alternative, goes 1.0 without flagship privacy guarantee",
-                "desc": "The vision has changed in the last 27 years",
-                "image": "https://image.theregister.com/5318592.jpg?imageId=5318592&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-                "url": "https://www.theregister.com/networks/2026/12/30/freenet-a-decentralized-web-alternative-goes-10-without-flagship-privacy-guarantee/5318588",
-                "source": "The Register",
-                "date": "2026-12-30T10:41:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "OPPO Reno17 Series Brings a Trendsetting Portrait Camera with 50MP 3.5x Telephoto Camera, Launching on 7th January",
-                "desc": "New Delhi, 30 December 2026: OPPO India today announced that the OPPO Reno17 Series, comprising the OPPO Reno17 and OPPO Reno17c, will launch in India on 7th January 2027.Positioned as the Trendsetting Portrait Camera, the series brings together advanced imaging hardware with a 50MP 3.5x Telephoto Camera, complemented by the Natural Tone Image Engine, for true-to-life portraits and a suite of AI-powered creative photography tools. Leading the imaging experience, the OPPO Reno17 features the only 50MP quad-camera setup in its class, ensuring every camera delivers high-resolution imaging without relying on filler cameras.",
-                "image": "https://m.thewire.in/sortd-service/assets/v22-12/dGhld2lyZS1pbi1wcm9kLXNvcnRkLzE5ZjhhNGYwLWNiZWMtMTFlZS1hMDc4LTBiNDhlN2ZkZTk2NA==",
-                "url": "https://m.thewire.in/article/ptiprnews/oppo-reno17-series-brings-a-trendsetting-portrait-camera-with-50mp-3-5x-telephoto-camera-launching-on-7th-january",
-                "source": "TheWire.in",
-                "date": "2026-12-30T10:37:55Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "New affordable 7.5-inch Snapdragon 5G tablet with 9,000 mAh battery and up to 512 GB storage goes on sale",
-                "desc": "Honor has started selling the Tablet X10 Note in China. The compact tablet features a 120 Hz display, dual-SIM 5G connectivity and a 9,000 mAh battery with 45 W charging.",
-                "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/honor-tablet-x10-note.png",
-                "url": "https://www.notebookcheck.net/New-affordable-7-5-inch-Snapdragon-5G-tablet-with-9-000-mAh-battery-and-up-to-512-GB-storage-goes-on-sale.1491692.0.html",
-                "source": "Notebookcheck",
-                "date": "2026-12-30T10:35:06Z",
-                "priority": "STANDARD"
             }
         ],
         "world": [
+            {
+                "title": "Rains Make 85 Dead in Mozambique and Leave More than 8,400 Homes Totally or Partially Destroyed",
+                "desc": "Since Christmas, at least 19 people have lost their lives in Mozambique due to the rains. The number of schools affected almost doubled in six days.",
+                "image": "data:image/svg+xml,path { fill: %23262626 } @media (prefers-color-scheme: dark) { path { fill: %23EEEFE9 } }",
+                "url": "https://ground.news/article/rains-make-85-dead-in-mozambique-and-leave-more-than-8-400-homes-totally-or-partially-destroyed",
+                "source": "Ground News",
+                "date": "2027-01-01T10:34:24Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "When two African Presidents fought over a Woman",
+                "desc": "The Guinean President Ahmed Sékou Touré and Ivorian President Félix Houphouët-Boigny became locked in a bitter rivalry over a woman named Rallou Miloyanis.",
+                "image": "https://i0.wp.com/tanzaniatimes.net/wp-content/uploads/2027/01/two-presidents-love-triangle.webp?fit=1024%2C785&ssl=1",
+                "url": "https://tanzaniatimes.net/when-two-african-presidents-fought-over-a-woman/",
+                "source": "The Tanzania Times",
+                "date": "2027-01-01T10:33:11Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Pope Leo Issues Warning About Power in New Year Message",
+                "desc": "Pope Leo XIV urged people to reject the pursuit of power and superiority, warning that such ambitions undermine peace and justice.",
+                "image": "https://assets.newsweek.com/wp-content/uploads/2027/01/Copy-of-3-2-Split-Screen-76-1.png?w=1200&crop=1",
+                "url": "https://www.newsweek.com/pope-leo-warning-power-new-year-message-12908413",
+                "source": "Newsweek",
+                "date": "2027-01-01T10:31:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Ukraine Ready to Support Baltic States in Event of Russian Attack, Zelenskyy Says",
+                "desc": "Zelenskyy told The Atlantic that Ukraine stands ready to support Lithuania, Latvia, and Estonia if a Russian attack occurs amid heightened Baltic concerns.",
+                "image": "https://storage.united24media.com/og/5/4d/8b3d63306fcbc84205fc0c367be184d5.jpg",
+                "url": "https://united24media.com/world/ukraine-ready-to-support-baltic-states-in-event-of-russian-attack-zelenskyy-says-25741",
+                "source": "UNITED24 Media",
+                "date": "2027-01-01T10:30:56Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "China vows retaliation as Trump's 15-year ban on Chinese cars takes effect",
+                "desc": "Beijing said it would announce retaliatory measures in due course against a US law that restricts Chinese vehicles, automotive software and hardware and can be extended beyond 15 years.",
+                "image": "https://images.moneycontrol.com/static-mcnews/2026/09/20260925164140_Trump-Xi-6.jpg",
+                "url": "https://www.moneycontrol.com/europe/?url=https://www.moneycontrol.com/world/china-vows-retaliation-as-trump-s-15-year-ban-on-chinese-cars-takes-effect-article-14115034.html",
+                "source": "Moneycontrol.com",
+                "date": "2027-01-01T10:29:00Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Bangladesh PM Tarique Rahman calls for 'reset' in ties with India in New Year wish to PM Modi",
+                "desc": "“Wishing you Excellency Prime Minister of India (PMO India), H.E. Mr Narendra Modi a Happy New Year 2027,\" Rahman said. | India News",
+                "image": "https://www.hindustantimes.com/ht-img/img/2027/01/01/1600x900/india_bdesh_1798799324031_bdVR_1798799324155_lwxV_3a250a2a-29f0-4f8b-9de2-8f04fb1121d4_L4OU.png",
+                "url": "https://www.hindustantimes.com/india-news/bangladesh-pm-tarique-rahman-calls-for-reset-in-ties-with-india-in-new-year-wish-to-pm-narendra-modi-101798798755699.html",
+                "source": "Hindustan Times",
+                "date": "2027-01-01T10:22:55Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "South Africa Publishes List of 7 Banned Items Foreigners Cannot Bring Into Their Country",
+                "desc": "South Africa's Traveller's Guide bans seven goods categories, from narcotics to cigarettes over 2kg per 1,000 and counterfeit items, with no exemption for gifts.",
+                "image": "https://cdn.yen.com.gh/images/1200x675/06f98fe3e788c215.jpeg?v=1",
+                "url": "https://yen.com.gh/world/africa/318374-south-africa-publishes-list-7-banned-items-foreigners-bring-country/",
+                "source": "Yen News",
+                "date": "2027-01-01T10:21:40Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "US Outlines Conditions for Foreigners Travelling With Pets, Explains Rules for Dogs and Cats",
+                "desc": "Dogs, cats and pet birds face distinct US entry rules set by CBP, including a 30-day rabies vaccination window for dogs and a USDA quarantine for most birds.",
+                "image": "https://cdn.yen.com.gh/images/1200x675/7539354d1516cfbd.jpeg?v=1",
+                "url": "https://yen.com.gh/world/318376-us-outlines-conditions-foreigners-travelling-pets-explains-rules-dogs-cats/",
+                "source": "Yen News",
+                "date": "2027-01-01T10:19:02Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Delight as first babies of 2027 arrive",
+                "desc": "As new year celebrations were under way across the country, the first babies of 2027 were making their entrance into the world.",
+                "image": "https://www.rte.ie/images/00228392-1600.jpg",
+                "url": "https://www.rte.ie/news/ireland/2027/0101/1604454-ny-babies/",
+                "source": "RTE.ie",
+                "date": "2027-01-01T10:14:44Z",
+                "priority": "STANDARD"
+            },
+            {
+                "title": "Everything You Need to Know About the D.C. Inauguration",
+                "desc": "Your questions about D.C. government inauguration ceremonies, surrounding events and travel disruptions, answered.",
+                "image": "https://static.washingtonsun.com/dims4/default/4092ebc/2147483647/strip/true/crop/8640x4860+0+656/resize/1440x810!/quality/90/?url=https%3A%2F%2Fk2-prod-aji.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6f%2F4e%2F57dbe35e49c297c4950dd98d8b3c%2Fvoss-jlgwatchparty-35.jpg",
+                "url": "https://www.washingtonsun.com/metro/dc/dc-inauguration-frequently-asked-questions",
+                "source": "NOTUS",
+                "date": "2027-01-01T10:10:17Z",
+                "priority": "STANDARD"
+            },
             {
                 "title": "World welcomes new year with spectacular firework displays",
                 "desc": "The famous ball dropped in New York City, while firework displays from Rio to Sydney and Seoul signal the start of the new year.",
@@ -1806,98 +1896,8 @@
                 "source": "The Independent",
                 "date": "2026-12-30T15:23:00Z",
                 "priority": "STANDARD"
-            },
-            {
-                "title": "China’s support to Pakistan, Yarlung Tsangpo dam undercut efforts to improve ties with India: U.S. report",
-                "desc": "U.S. report says China’s dam on the Brahmaputra and support to Pakistan undermine India ties amid Beijing’s broader global-power strategy.",
-                "image": "https://th-i.thgim.com/public/incoming/8twxgu/article71872444.ece/alternates/LANDSCAPE_1200/20250831261L.jpg",
-                "url": "https://www.thehindu.com/news/international/chinas-support-to-pakistan-yarlung-tsangpo-dam-undercut-efforts-to-improve-ties-with-india-us-report/article71872406.ece",
-                "source": "The Hindu",
-                "date": "2026-12-30T10:55:50Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "34 Christians found beheaded after being abducted during pre-Christmas service",
-                "desc": "Thirty-four Christians were found beheaded after being kidnapped from a church, while 16 others remain missing.",
-                "image": "https://local12.com/resources/media2/16x9/1280/1320/center/90/847bb48f-69b0-4082-8869-789e3de9cab5-Cross.png",
-                "url": "https://local12.com/news/nation-world/34-christians-found-beheaded-after-being-abducted-during-cincinnati-pre-christmas-service-mozambique-christians-beheaded-after-church-kidnapping-niassa-province-attack-militants-islamic-state-violence",
-                "source": "WKRC",
-                "date": "2026-12-30T10:55:40Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Why Iran has warned South Korea over naval operations near Hormuz",
-                "desc": "Iran warns that South Korea will face ‘consequences’ for expanding naval operations to areas nearer its shores.",
-                "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b34359adea2-1798583706_64bd15-1798623538.jpg?resize=1200%2C630&quality=80",
-                "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
-                "source": "Al Jazeera",
-                "date": "2026-12-30T10:52:28Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Confetti fills Times Square ahead of New Year's Eve",
-                "desc": "Confetti tests filled New York’s Times Square ahead of New Year’s Eve, with host Jonathan Bennett leading countdowns and crowds embracing 2027.",
-                "image": "https://s.yimg.com/lo/mysterio/api/d35b376db53f3b800a46055dd18d720729d38b52805134588802030b3d461dad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Feuronews_us_news_articles_566%2F8e9f23409410e3278e7ff26827aad8a7.jpg_up.jpg",
-                "url": "https://www.yahoo.com/news/world/articles/confetti-fills-times-square-ahead-104745012.html",
-                "source": "Yahoo",
-                "date": "2026-12-30T10:47:45Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Confetti fills Times Square ahead of New Year's Eve",
-                "desc": "Confetti tests filled New York’s Times Square ahead of New Year’s Eve, with host Jonathan Bennett leading countdowns and crowds embracing 2027.View on euronews",
-                "image": "https://s.yimg.com/lo/mysterio/api/7e272b57dfaf7f3a0001e3fb39d95f4e1ce72461b4e7e74714dd323870fc6173/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Feuronews_sg_articles_551%2F8e9f23409410e3278e7ff26827aad8a7.jpg_up.jpg",
-                "url": "https://sg.news.yahoo.com/confetti-fills-times-square-ahead-104745392.html",
-                "source": "Yahoo News Singapore",
-                "date": "2026-12-30T10:47:45Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Pope Leo XIV calls for dialogue between US and Cuba",
-                "desc": "Pope Leo XIV urges sincere and constructive dialogue between the US and Cuba, condemns all forms of violence and calls for respect for national sovereignty",
-                "image": "https://cdn.punchng.com/wp-content/uploads/2016/10/17155511/punchlogo.png",
-                "url": "https://punchng.com/pope-calls-for-constructive-dialogue-between-us-cuba/",
-                "source": "Punch Newspapers",
-                "date": "2026-12-30T10:46:08Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Pakistani Tourists Among Visitors Tricked By Fake Google Reviews Of Manchester 'Waterfall'",
-                "desc": "Fake five-star Google reviews lure international tourists to a nonexistent waterfall in Manchester.",
-                "image": "https://c.ndtvimg.com/2026-12/v4mk4wym1_as_625x300_30_December_26.jpeg",
-                "url": "https://www.ndtv.com/offbeat/pakistani-tourists-among-visitors-tricked-by-fake-google-reviews-of-manchester-waterfall-12530473",
-                "source": "NDTV",
-                "date": "2026-12-30T10:45:30Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
-                "desc": "The Houthis have claimed attacks on Saudi energy infrastructure and demanded the evacuation of all Saudi Red Sea ports, threatening a critical oil export route.",
-                "image": "https://d32r1sh890xpii.cloudfront.net/news/1200x675/2026-12-30_dg1dcm8s0u.jpg",
-                "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
-                "source": "Crude Oil Prices Today | OilPrice.com",
-                "date": "2026-12-30T10:45:00Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Russia and Ukraine swap more prisoners against backdrop of strikes",
-                "desc": "A 48-hour ceasefire is due to begin at midnight Moscow time",
-                "image": "https://www.theglobeandmail.com/resizer/v2/CMLWPKITIVGVRJCAC4O4AV3XHU.JPG?auth=e235f78291871c7faf0c082944a2428b6d130065817aefd60b3809f93c0af089&width=1200&height=800&quality=80&smart=true",
-                "url": "https://www.theglobeandmail.com/world/article-russia-attacks-ukraine-ahead-of-truce/",
-                "source": "The Globe and Mail",
-                "date": "2026-12-30T10:44:15Z",
-                "priority": "STANDARD"
-            },
-            {
-                "title": "Lavrov says Russia sees no sign of US retreat from actions threatening its security interests",
-                "desc": "Russian Foreign Minister Sergey Lavrov said Moscow sees no sign of Washington addressing its core security concerns, warning that conditions for restoring trust and resuming strategic stability talks remain unmet.",
-                "image": "https://ia.tmgrup.com.tr/eb2cb5/806/378/0/0/864/404?u=https://i.tmgrup.com.tr/anews/v1/2026/12/30/lavrov-says-russia-sees-no-sign-of-us-retreat-from-actions-threatening-its-security-interests-1798627252446.jpg",
-                "url": "https://www.anews.com.tr/world/2026/12/30/lavrov-says-russia-sees-no-sign-of-us-retreat-from-actions-threatening-its-security-interests",
-                "source": "A News",
-                "date": "2026-12-30T10:43:59Z",
-                "priority": "STANDARD"
             }
         ]
     },
-    "lastGlobalSync": "2027-01-01T16:56:44.712370Z"
+    "lastGlobalSync": "2027-01-01T22:38:49.292115Z"
 }
